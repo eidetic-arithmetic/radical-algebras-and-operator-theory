@@ -1,0 +1,138 @@
+\section{If the witness keeps changing one letter}
+\label{ex:opescape}
+
+Pass from $K_m$ to $K_{m+1}$ by Lemma
+\ref{ex:optreeextension}, writing $X_m,Y_m,D_m$
+for the corresponding maps and trace space
+at $m$, and $\eta_m$ for the chosen padding
+parameter in that step. Use the isometric
+embeddings and write $w^-$ for a tuple put
+just in the old minus slot, with no padding,
+on the step in question. Its norm is unchanged.
+The actual embedding puts equal parts at both
+ends.
+
+Only the tree of natural numbers has infinitely
+many choices at a letter. For a prefix $s$
+on this tree define
+\[
+                 V_m[s]=\bigcap_{x\in B,\ s<x_0} V_m(x)
+                                     \quad\subseteq K_m^k ,
+ \tag{JO48}\label{ex:opcommon}
+\]
+using just type $k$ and writing $x_0$ for
+the path in this tree. Let $l_m>0$ and $L_m$
+be lower and upper bounds for $X_m$ on unit
+vectors, and put
+\[
+             c_m=\frac14\left(
+                    \frac{l_m}{L_m\,\|w^{(0)}\|_2}\right)^2
+\]
+with $w^{(0)}$ the weights on this tree.
+
+\begin{lemma}[The cost of a lost letter]
+\label{ex:opescapeletter}
+Fix $m,d$ and a sequence of distinct prefixes
+$s$ of length $d$. The orthogonal projections
+onto $V_m[s]$ have, on a subsequence, a weak
+operator limit $Q$ satisfying
+\[
+                       Q\ge c_m\,2^{-2d}\,1 .
+ \tag{JO49}\label{ex:oplowerweak}
+\]
+\end{lemma}
+\begin{proof}
+Consider the closed span of the vectors
+$f(x)$ with the indicated prefix. In the
+natural-number tree project onto the subtree
+starting at $s$, including the position $s$.
+This projection, tensored with the identity
+on every other factor, retains at least
+$2^{-d}/\|w^{(0)}\|_2$ of the norm of any
+vector in the span, even after adjoining
+arbitrary multiplicity spaces. Indeed the
+coordinates through depth $d$ along the
+prefix are fixed multiples of one vector,
+and all the remaining coordinates are in
+the subtree.
+
+In each position of a tuple in $V_m[s]^\perp$
+we have a vector in the image under $X_m$
+of this enlarged span. This follows by taking
+closed sums of the spans of the columns
+of $uC$ for $u\in R(x)$, $C\in L_x$ in
+\eqref{ex:opwholepad}. These image spaces
+are closed by the lower bound. For a unit
+tuple $v$ in the perpendicular space, apply
+a left inverse of $X_m$ of norm at most $1/l_m$
+in each position, then the subtree projection,
+then multiply by $l_m$. This contraction
+has image of norm at least
+$2\sqrt{c_m}\,2^{-d}$ on $v$. On any \emph{fixed}
+unit tuple $y$ its image tends to zero since
+the subtrees are disjoint. Thus the distance
+from $y$ to $V_m[s]^\perp$ is asymptotically
+at least $\sqrt{c_m}\,2^{-d}$. Indeed normalizing
+a closest nonzero vector increases its distance
+from $y$ by at most a factor two.
+
+The projections have a weak operator convergent
+subsequence by separability and boundedness.
+Their quadratic forms are the squared distances
+just estimated, proving the assertion.
+\end{proof}
+
+\begin{proposition}[A converging tuple keeps a branch]
+\label{ex:opkeep}
+Choose the parameters of the steps small enough
+also to have $\eta_m/c_m\to0$. Suppose that
+for a sequence $n\to\infty$ there are labels
+$x(n)\in B$ and unit tuples $u(n)\in K_n^k$
+converging in norm in the limit space. Suppose
+for every $m<n$ and each prefix $s$ of $x_0(n)$
+of depth at most $n$,
+\[
+  |\langle u(n),w^-\rangle|
+     \le\bigl(b\sqrt{k}\,\eta_m+1/n\bigr)\|w\|
+                         \qquad(w\in V_m[s]).
+ \tag{JO50}\label{ex:opweakangle}
+\]
+Here $w^-$ is put at step $m$ and then
+embedded up to $n$. Then some subsequence
+of the labels converges in $B$.
+\end{proposition}
+\begin{proof}
+If there is no such subsequence, some fixed
+depth $d$ has infinitely many distinct prefixes
+along the sequence in the natural-number tree.
+Otherwise a diagonal subsequence would suffice
+by finite branching of the other trees and
+closedness of $B$. Pass to distinct such
+prefixes. Write $u$ for the limiting unit tuple
+and $u_m$ for its projection on $K_m^k$.
+
+For fixed $m$ pass to the subsequence of
+Lemma~\ref{ex:opescapeletter}. In
+\eqref{ex:opweakangle} take $w$ to be the
+projection of $Q^{-1}u_m$ onto $V_m[s]$.
+These $w$ converge weakly to $u_m$, and
+their norms are at most $2^{2d}/c_m$.
+Since $u(n)$ converges strongly we obtain
+\[
+             |\langle u,(u_m)^-\rangle|
+                    \le b\sqrt{k}\,2^{2d}\eta_m/c_m .
+\]
+The right hand side tends to zero with $m$.
+The left tends to $1/\sqrt2$, since $u_m\to u$
+and $\langle u_m,(u_m)^-\rangle=\|u_m\|^2/\sqrt2$.
+This is a contradiction.
+\end{proof}
+
+It is essential here that the cost $c_m$
+is computed \emph{before} the padding at
+$m$. A prospective branch can use arbitrarily
+large letters. Its fitted tuple is nevertheless
+one actual vector in the completed space.
+The next argument obtains \eqref{ex:opweakangle}
+from the equations themselves.
+

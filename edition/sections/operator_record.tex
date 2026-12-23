@@ -1,0 +1,189 @@
+\section{What a shared equation remembers}
+\label{ex:opremember}
+
+Let $U,V$ be separable Hilbert spaces.
+We identify trace class operators from
+$\overline{G\otimes V}$ to $G\otimes U$ with
+tensors, so that $u\otimes v$ acts by
+$\bar h\mapsto\langle v,h\rangle u$.
+Equivalently use ordinary matrices and replace
+the test column $y$ by its conjugate $v$.
+Use the same convention for all dual readings
+in this section. Regard a trace class tensor
+also as a Hilbert tensor, with norm bounded
+by its trace norm.
+
+Write $\mathcal D_B(U,V)$ for the trace norm
+closed span of
+\[
+                 (f(x)\otimes r)\otimes(f(x)\otimes s)
+                      \quad(x\in B,\ r\in U,\ s\in V).
+ \tag{JO37}\label{ex:opmatch}
+\]
+The two further vectors can vary freely.
+We require just that the \emph{same} choice
+occurs at both ends. Let $\Delta_l$ and
+$\Delta_r$ act on the respective $G$ factors,
+moving the extra copy to the middle.
+
+\begin{theorem}[One choice on each simple line]
+\label{ex:oplines}
+Consider a sequence of linear pencils with
+values in the trace class,
+\[
+                    Z(z)=\sum_{i=1}^k p_i(z)\,u_i\otimes v_i,
+                         \qquad z\in\mathbb C^t .
+ \tag{JO38}\label{ex:opline}
+\]
+The forms $p_i$ may vary, converging to nonzero
+pairwise nonproportional forms. The two lists
+of vectors are independent, with their singular
+values bounded above and bounded away from
+zero throughout. Suppose the trace norm
+distances of the coefficients of $Z$ to
+$\mathcal D_B(U,V)$ tend to zero. Then there
+are $x_i\in B$ and bounded $r_i\in U,s_i\in V$,
+all allowed to vary, such that
+\[
+               u_i\simeq f(x_i)\otimes r_i,\qquad
+               v_i\simeq f(x_i)\otimes s_i .
+ \tag{JO39}\label{ex:oprecovered}
+\]
+The assertion includes a single term.
+\end{theorem}
+
+\begin{proof}
+The maps $\Delta_l,\Delta_r$ are bounded
+on Hilbert tensors. They agree on
+\eqref{ex:opmatch}. Consequently
+\[
+      \sum_i p_i(z)(\Delta_l u_i)\otimes v_i
+         \simeq \sum_i p_i(z)u_i\otimes(\Delta_r v_i)
+ \tag{JO40}\label{ex:optriple}
+\]
+in the Hilbert tensor product, coefficient
+by coefficient. In this formula $\Delta_l u_i$
+means that only the input vector is used,
+and similarly on the right.
+
+Use the dual coordinate readings on the
+two frames, extended by zero on their
+orthogonal complements. Their norms are
+uniformly bounded. Project the leftmost
+factor onto the complement of the $u_i$
+and read the rightmost at $v_j$. This gives
+an error tending to zero in the complement
+part of $\Delta_l u_j$, since $p_j$ stays
+nonzero. The corresponding assertion holds
+at the other end. Now read on the left at
+$u_i$ and on the right at $v_j$. For $i\ne j$
+we obtain
+\[
+                          p_j(z)a\simeq p_i(z)c
+\]
+for the two middle vectors in question.
+Their norms both tend to zero, by uniform
+linear independence of this pair of forms.
+For $i=j$ they differ by $o(1)$. Hence
+for bounded middle vectors $\psi_i$,
+\[
+             \Delta_l u_i\simeq u_i\otimes\psi_i,\qquad
+             \Delta_r v_i\simeq\psi_i\otimes v_i .
+ \tag{JO41}\label{ex:opmiddle}
+\]
+
+Reading the extra root gives
+$\varepsilon\psi_i\simeq1$. Reading the
+old roots gives
+$u_i\simeq\psi_i\otimes r_i$ and
+$v_i\simeq\psi_i\otimes s_i$, where the
+last factors are the old root readings.
+Their norms stay bounded below. Substitution
+in \eqref{ex:opmiddle} therefore gives
+$\Delta\psi_i\simeq\psi_i\otimes\psi_i$.
+The $u_i$ are within $o(1)$ of the closed
+span of the allowed $f(x)$ tensored with
+$U$. To see this, take a right dual reading
+on \eqref{ex:opline} at a fixed $z$ with
+all limiting forms nonzero. Thus each $\psi_i$
+also has the required closed span property.
+
+\paragraph{Why the trace norm occurs.}
+On a trace class tensor $Z$ copy both end
+choices. In the two new $G$ factors take
+the bilinear contraction over a common
+depth-$d$ coordinate in one tree with root
+coordinates elsewhere, summing over that
+depth. This is bounded in trace norm. Indeed
+for $a\otimes c$ the resulting trace norm
+is at most
+\[
+          \sum_{|s|=d}\|a_s\|\,\|c_s\|
+               \le \|\Delta_l a\|\,\|\Delta_r c\|
+               \le \|\Delta\|^2\|a\|\,\|c\|
+\]
+where $a_s,c_s$ are the corresponding slices
+of the copied vectors. Sum over a singular
+value decomposition. This calculation
+also proves convergence for an infinite
+level.
+
+The result of the operation on
+\eqref{ex:opmatch} is exactly $w_d^2$ times
+the original tensor. On \eqref{ex:opline}
+we may use \eqref{ex:opmiddle} inside each
+of the finitely many terms by the same
+Cauchy--Schwarz estimate. The effect is to
+multiply its $i$th term up to $o(1)$ by
+the sum of squares in \eqref{ex:opmass}
+for $\psi_i$. The original approximation
+was in trace norm. Reading by the two dual
+coordinates at $i$ therefore proves
+\eqref{ex:opmass} separately for each $i$.
+Apply Lemma~\ref{ex:oppath}.
+\end{proof}
+
+\subsection{Further separations on the same lines}
+
+Suppose also that each coefficient of the
+pencil nearly obeys
+\[
+               (P\otimes1)Z=(1\otimes Q)Z
+ \tag{JO42}\label{ex:opprojectors}
+\]
+for corresponding orthogonal coordinate
+projections $P,Q$ on the two ends. The
+projections can even vary along the sequence.
+Exactly the dual readings of
+\eqref{ex:optriple} give
+$P u_i\simeq\alpha_i u_i$ and
+$Q v_i\simeq\alpha_i v_i$ with common
+scalars. Idempotence forces distance from
+$\alpha_i$ to $\{0,1\}$ to tend to zero.
+For a fixed finite decomposition of the
+identity by such projections this assigns
+each line to one matched pair of summands,
+up to errors tending to zero.
+
+Suppose finally the available coefficients
+satisfy a further restriction, given by
+being in the closed span of some subset of
+the tensors with matched choices, allowing
+linear combinations within each choice.
+Multiplication by a joint prefix indicator
+on the left restricts this span to the choices
+with that prefix. After taking subsequences,
+partition the $k$ recovered choices by the
+condition $\|f(x_i)-f(x_j)\|\to0$, arranging
+that every distance has a limit. Distinct
+classes have different prefixes already at
+some fixed finite depth, and within a class
+the prefixes at that depth eventually coincide.
+This follows directly from \eqref{ex:opword}
+and the root readings. Accordingly each whole
+class in \eqref{ex:opline} can be selected
+with error $o(1)$ in trace norm, by multipliers
+of bounded norm, even when the actual prefixes
+keep changing. The assertion holds for any
+larger fixed depth as well.
+

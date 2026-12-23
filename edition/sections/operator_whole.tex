@@ -1,0 +1,239 @@
+\section{What can be specified together?}
+\label{ex:opwhole}
+
+Four points give a large choice of practices.
+But specifying their answers says nothing
+directly about how the answers for other
+systems of equations fit together. For
+instance a Jordan block can prevent a
+decomposition even when every eigenvalue
+is the same. We now return to the whole
+space of specifications of Section
+\ref{ex:oparrays}.
+
+Fix a nonempty finite or countable set of
+sorts. Within each pair of finite shapes
+$a,b$ regard the reduced specifications as
+a subset of the finite union of Grassmannians
+of subspaces of $\mathcal M(a,b)$. Equivalently
+use the matrix entries of the orthogonal
+projection onto the specification in the
+Hilbert--Schmidt inner product. A collection
+is analytic if it is analytic in each of
+these spaces. Call the collection closed
+under arrays if it contains every reduced
+specification embedding in finite rectangular
+arrays from its members, with the empty
+array giving the empty specification.
+
+\begin{theorem}[The complete record of shared equations]
+\label{ex:opwholethm}
+A collection of reduced specifications is
+exactly the record \eqref{ex:opjoint} of a
+unital algebra on separable infinite-dimensional
+complex Hilbert spaces, transitive separately
+on every sort, if and only if
+\begin{enumerate}
+\item it is analytic,
+\item it is closed under arrays,
+\item none of its members contains a matrix
+tuple of unit rank vector.
+\end{enumerate}
+One can require weak operator closure. The
+same records are obtained by the positive
+words of the two-letter construction of
+Theorem~\ref{ex:optwo}.
+
+In particular for \emph{any analytic family}
+of original requirements satisfying the last
+condition one practice realizes precisely
+the specifications embedding in their finite
+arrays.
+\end{theorem}
+
+\begin{proof}[Necessity and reduction of the assertion]
+Use the vector variables of Proposition
+\ref{ex:opdescriptive} and test a continuous
+list spanning the specification, for example
+the projections of a fixed matrix basis.
+The projection theorem gives analyticity.
+The proof of necessity in Theorem
+\ref{ex:oparraytheorem} only used finite
+subfamilies and gives the other two conditions.
+The finite array consequences of an analytic
+family are themselves analytic. For each
+choice of the sizes, take a finite product
+of the family with the spaces of the injections,
+impose the array equations and project.
+Use the classical closure properties of
+analytic sets \cite{ex:opkechris}. Closure
+under a second array construction follows
+by substituting blocks, grouping equal labels
+and using zeros at missing positions. Equivalently
+one can use the finite case of Theorem
+\ref{ex:oparraytheorem} on the finitely many
+original specifications involved. A unit
+rank vector in a block diagonal array would
+already occur in a nonzero entry. It remains
+to prove the last assertion.
+\end{proof}
+
+\subsection{Why an extra equation is needed in the proof}
+
+There is a difficulty even after the catalogue
+theorem. The injections witnessing that one
+specification embeds in arrays of another
+can lose rank in the limit. The singular
+values one bounds on the actual input
+vectors give no uniform control on the
+coordinates in \eqref{ex:opfeaturemaps} as
+the stage grows.
+
+We will obtain one further true equation of
+the limiting practice. It uses the same input
+vectors as the proposed specification, and
+the \emph{original test tuple of one branch}.
+On a second application of the approximation
+argument this test tuple stays fixed all the
+way down to any stage after its introduction.
+It will oblige the entire indecomposable
+part of the specification to use that particular
+branch. Then the finite array test can be
+applied \emph{before} passing to the limit
+over stages.
+
+\subsection{Decomposing the question}
+
+Write $C^1,\ldots,C^h$ for a basis of the
+proposed nonzero reduced specification $L$.
+Use block diagonal matrices over the sorts,
+omitting zero spaces. Take pairs of sort
+preserving matrices $P,Q$ on the two coordinate
+spaces satisfying
+\[
+                         P C^j=C^j Q\qquad(1\le j\le h).
+ \tag{JO59}\label{ex:opendo}
+\]
+The endomorphism algebra of the family of
+linear maps $C^j$ by itself would be too
+large. A simultaneous splitting of these
+maps need not split a true equation into
+true equations. For instance $I_2$ splits
+into two diagonal blocks of size one. The
+sum of the two pairings can vanish throughout
+a transitive practice. Neither pairing can
+vanish throughout it.
+
+Require also
+\[
+                           P L\subseteq L .
+ \tag{JO60}\label{ex:opcentroid}
+\]
+The pairs satisfying both conditions form a
+unital algebra, denoted by $\mathcal Z(L)$.
+A pair with either entry zero has both entries
+zero by reduction. In fact each such pair
+commutes with every pair $D,E$ satisfying
+\eqref{ex:opendo} alone. For $C\in L$,
+\[
+             D P C=P C E=P D C .
+\]
+The common images of $L$ span the input
+coordinate spaces, giving $DP=PD$, and
+the adjoint image condition gives $EQ=QE$.
+In particular $\mathcal Z(L)$ is commutative.
+This is the classical centroid calculation
+for a tensor, here restricted to sort
+preserving changes. Indeed the action on
+the third position is the induced action
+on the space of equations itself.
+
+Call $L$ indecomposable in what follows if
+$\mathcal Z(L)$ has no idempotent other than
+zero and the identity. In the other case
+use the images and kernels of the two
+idempotents in a splitting pair as coordinate
+spaces. By \eqref{ex:opendo} every matrix
+is block diagonal. By \eqref{ex:opcentroid}
+each of its blocks \emph{separately} belongs
+to $L$ when extended by zero. Thus $L$ is
+the direct sum of the resulting two specifications.
+The converse is immediate by projections.
+Changing bases on both sides is allowed
+throughout, with inverse adjoint changes for
+the test lists as appropriate.
+
+\begin{lemma}[Complete the equations before splitting]
+\label{ex:opfull}
+To show that every realized specification
+embeds in the arrays, it suffices to show
+this for indecomposable specifications realized
+by frames $A,H$ such that
+\[
+       L=\{ C:(A_i C_i H_i^*)_i\in\mathcal A^\circ\}.
+ \tag{JO61}\label{ex:opcomplete}
+\]
+\end{lemma}
+\begin{proof}
+Enlarge a realized specification to the whole
+right hand side on its actual frames. It
+remains reduced since the smaller subspace
+was reduced. Split as just described. Each
+block is realized on the corresponding
+subframes and satisfies \eqref{ex:opcomplete}
+there, since any extra equation could have
+been extended by zero. Each is reduced on
+its coordinate spaces. Iterate, with strictly
+decreasing total size on each descending
+path. The direct sum of the resulting array
+embeddings is an array embedding on the
+whole, by putting the arrays together.
+Restrict to the original specification.
+\end{proof}
+
+Here it is the act of gathering all the true
+equations on one pair of frames that tells
+us exactly which parts of an equation have
+separate standing.
+
+\subsection{How to retain completeness under approximation}
+
+At a stage $n$ form
+\[
+        Z(C)=(A_i C_i H_i^*)_i,\qquad
+        d_n(C)=\operatorname{dist}_1(Z(C),D_n)
+\]
+where $\operatorname{dist}_1$ is trace norm
+distance. In addition to testing small $d_n$
+on an orthonormal basis of $L$, impose
+\[
+              d_n(C)\ge 1/n
+                   \quad(C\in L^\perp,\ \|C\|_2=1)
+ \tag{JO62}\label{ex:opfullgap}
+\]
+using the Hilbert--Schmidt norm and perpendicular
+in the coefficient space $\mathcal M(a,b)$.
+This is vacuous when the perpendicular is zero.
+For the constructed limit algebra let
+\eqref{ex:opcomplete} hold. Then at all
+sufficiently large $n$, \eqref{ex:opfullgap}
+holds for \emph{any} approximations of these
+frames converging in norm on the stage spaces.
+Indeed every point of the unit sphere in question
+is detected by some contraction from the unital
+span of the increasing union of the stage
+algebras. Compactness gives finitely many such
+operators with a uniform positive lower bound
+on the maximum absolute pairing. At all later
+stages they annihilate $D_n$, by invariance
+and the trace conditions including that for
+the identity. Continuity gives the assertion
+for the approximations.
+
+This argument requires a fixed support of
+sorts. With countably many sorts take operators
+from the unital span, rescaled to contractions
+in all sorts. They are uniformly bounded
+families by construction, and only the fixed
+support is used in the estimate.
+

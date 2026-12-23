@@ -1,0 +1,271 @@
+\section{Changing the multiplication while retaining the ideal theorem}
+\label{ex:qhomotopes}
+
+The obstruction defeats the multiplication already constructed.
+There is a different way to use its successful part.  Retain the
+Banach space and its regular representation, but change which state
+names which multiplication operator.  The reduction below preserves
+ideal simplicity exactly.  It demands a nonzero ideal of generators,
+which is more than the existing closed space or dense subalgebra of
+generators provides.
+
+Throughout this section $A$ is an infinite-dimensional commutative
+complex radical Banach algebra with nonzero product and no proper
+nonzero closed ideals.  Theorem~\ref{ex:simain} supplies such an $A$.
+Write
+\[
+ G(A)=\left\{x\in A:
+   \overline{\operatorname{span}}\{x^k:k\ge1\}=A\right\}.
+\]
+Every nonzero multiplication is injective and has dense range.
+In particular $A$ is an integral domain, and the linear span of
+products is dense.  A bounded multiplier is a bounded linear map
+$T:A\to A$ satisfying $T(xy)=xT(y)=T(x)y$.
+
+The elementary operation $x\star y=bxy$ is the classical associative
+homotope construction; see \cite[\S15.1]{ex:qhomotopecite}.  We do
+not claim that operation as new.  What matters here is the exact
+effect on topological generation when its twisting multiplier has
+dense, nonclosed range.
+
+\begin{theorem}[Exact transport of generators by a multiplier]
+\label{ex:qhomotope}
+Let $T$ be a nonzero bounded multiplier of $A$, and define
+\[
+                         x\star y=T(xy).
+ \tag{QH1}\label{ex:qhomotopeproduct}
+\]
+On the same Banach space this gives a commutative associative radical
+Banach algebra $A_T$, after an equivalent scalar rescaling of the norm
+if necessary.  Every nonzero multiplication in $A_T$ is injective
+with dense range, and $A_T$ has no proper nonzero closed ideals.
+The powers and multiplication operators satisfy
+\[
+ \begin{split}
+ x_1\star\cdots\star x_n&=T^{n-1}(x_1\cdots x_n),\\
+ x^{\star n}&=x(Tx)^{n-1},\qquad
+                   T(x^{\star n})=(Tx)^n,\\
+ M_x^{A_T}&=M_{Tx}^{A},\qquad
+                   G(A_T)=T^{-1}(G(A)).
+ \end{split}
+ \tag{QH2}\label{ex:qhomotopeexact}
+\]
+Consequently $A_T$ answers Q13 if and only if
+$T(A)\setminus\{0\}\subseteq G(A)$.
+In the original norm the $n$-fold product bound satisfies
+\[
+                         s_n(A_T)\le\|T\|^{n-1}s_n(A).
+ \tag{QH3}\label{ex:qhomotopebound}
+\]
+\end{theorem}
+
+\begin{proof}
+The kernel of $T$ and the closure of its range are closed ideals.
+Since $T\ne0$, simplicity makes $T$ injective with dense range.
+The multiplier identity gives
+\[
+                  T(T(xy)z)=T^2(xyz)=T(xT(yz)),
+\]
+which proves associativity.  The power identities follow by induction.
+In particular $x\star y=(Tx)y$, so the new multiplication by $x\ne0$
+is the old multiplication by $Tx\ne0$.  It is injective and has
+dense range.  A nonzero closed ideal for the new product therefore
+contains a dense principal ideal and is the whole space.
+
+The first line of \eqref{ex:qhomotopeexact} proves
+\eqref{ex:qhomotopebound}.  It also gives
+\[
+ \|x^{\star n}\|^{1/n}
+       \le\|T\|^{1-1/n}\|x^n\|^{1/n}\longrightarrow0.
+\]
+Thus the new algebra is radical.  Replacing the norm by
+$\max(1,\|T\|)$ times itself makes it submultiplicative and
+does not change closed subspaces or generation.  Alternatively
+one may first rescale $T$ to be contractive; this preserves its
+range and all the generator assertions.
+
+Suppose $Tx\in G(A)$.  Then $x\ne0$.  The identity
+$x^{\star n}=x(Tx)^{n-1}$ shows that the closed span of the new
+powers contains $xA$: approximate any old input by polynomials
+without constant term in $Tx$ and multiply by $x$.
+Since $xA$ is dense, $x$ generates $A_T$.
+
+Conversely $T:A_T\to A$ is a continuous homomorphism, because
+$T(x\star y)=T(x)T(y)$.  If the new powers of $x$ span a dense
+subspace, their images $(Tx)^n$ have closed span containing
+$T(A)$.  This range is dense in $A$.  Hence $Tx\in G(A)$.
+\end{proof}
+
+For completeness the operator assertion also gives an invariant
+subspace interpretation.  In a simple commutative Banach algebra,
+$y\in G(A)$ if and only if $M_y$ has no proper nonzero closed
+invariant linear subspace.  In one direction invariance under
+$M_y$ implies invariance under every multiplier $M_a$ by polynomial
+density, hence the invariant subspace is a closed ideal.  In the
+other direction the closed span of the positive powers of $y$
+is a nonzero invariant subspace.  The homotope retains the operators
+$M_{Tx}$ themselves; it changes their names and the powers by
+which they are reached.
+
+\subsection{A nonzero ideal is enough}
+
+Taking $T=M_b$ makes the new target concrete:
+\[
+ 0\ne b\in A,\qquad bA\setminus\{0\}\subseteq G(A),
+                  \qquad x\star y=bxy.
+ \tag{QH4}\label{ex:qprincipalreceiver}
+\]
+It suffices more generally that $A$ contain any nonzero algebraic
+ideal $I$ all of whose nonzero elements generate $A$.  Choose
+$0\ne b\in I$ and use $bA\subseteq I$.  Such an ideal would be
+dense by simplicity, but need not be complete in the ambient norm.
+Section~\ref{ex:weighted} will show that no such ideal
+exists anywhere in the interpolation towers.
+
+The multiplication $M_b$ is never onto.  Indeed $b=bc$ would
+give $b(1-c)=0$ in the unitization, where $1-c$ is invertible
+by radicality.  Thus the useful case of \eqref{ex:qprincipalreceiver}
+automatically involves a dense, nonclosed operator range.
+If an arbitrary $T$ in the theorem is invertible, its homomorphism
+$T:A_T\to A$ is an isomorphism and supplies no new answer.
+The substantive case of the reduction is precisely the one
+where this inverse is not bounded on the old range.
+
+There are already many choices which retain the known positive
+generation statements.  In Theorem~\ref{ex:zmain}, let $a$ be the
+specified generator and take $b=h(a)$ for a nonzero convergent
+germ $h$ vanishing at zero.  Then $ba$ is a nonzero convergent
+germ in $a$, so $a$ generates the principal homotope $A_{M_b}$.
+More generally, for any nonzero convergent germ $f$ vanishing
+at zero, evaluated using the new product,
+\[
+                         b f_{\star}(a)=f(ba).
+\]
+The right side is a nonzero convergent germ in $a$ and generates
+the old algebra.  The generator identity in
+\eqref{ex:qhomotopeexact} makes $f_{\star}(a)$ a generator
+of the new algebra.  Thus this family retains a dense
+subalgebra of analytic generators as well as ideal simplicity.
+What it does not yet establish is generation for the rest of
+the completion.
+
+\begin{corollary}[A bounded factorization that would complete Q13]
+\label{ex:qfactorreceiver}
+Let $B$ be a Banach space and let $V:B\to A$ be bounded, linear
+and injective, with $V(B)\setminus\{0\}\subseteq G(A)$.
+If for some $0\ne b\in A$ there is a bounded linear map
+$L:A\to B$ such that
+\[
+                              M_b=V L,
+ \tag{QH5}\label{ex:qprincipalfactor}
+\]
+then the product $x\star y=bxy$ on $A$ answers Q13.
+Conversely the inclusion $bA\subseteq V(B)$ already implies
+the existence of this unique bounded $L$.
+\end{corollary}
+
+\begin{proof}
+The factorization puts every nonzero $bx$ in $G(A)$, and
+Theorem~\ref{ex:qhomotope} applies.  For the converse define
+$L=V^{-1}M_b$.  If $x_j\to x$ in $A$ and $Lx_j\to y$ in
+$B$, continuity gives $Vy=bx$; injectivity identifies $y=Lx$.
+The closed graph theorem gives boundedness.
+\end{proof}
+
+No such $b$ or factorization has been constructed here.  The
+corollary replaces an unspecified change of completion by a
+particular operator equation.  Its left side already belongs
+to the successful regular representation, and its right side
+must receive an entire principal ideal, not only a prescribed
+countable or compact family.
+
+Bounded multipliers commute: on products,
+$ST(xy)=S(x)T(y)=TS(xy)$, and products have dense span.
+Every old multiplier $S$ remains a multiplier for $A_T$, and
+\[
+                       (A_T)_S=A_{ST},\qquad
+                       G(A_{ST})=(ST)^{-1}(G(A)).
+ \tag{QH6}\label{ex:qhomotopesemigroup}
+\]
+Thus repeated changes of this kind are controlled by one
+multiplier product.  None of these identities provides the
+ideal inclusion in \eqref{ex:qprincipalreceiver}.
+
+\subsection{Why an arbitrary change of coordinates cannot do this}
+
+The range theorem moves large prescribed linear spaces into
+generators by a Banach space isomorphism.  Associativity prevents
+simply placing that isomorphism after the old product.
+
+\begin{proposition}[Rigidity of postcomposition]
+\label{ex:qpostrigid}
+Let $A$ be a commutative Banach integral domain with dense
+linear span of products, and let $S:A\to A$ be bounded,
+linear and injective.  The product $x\star y=S(xy)$ is
+associative if and only if $S$ is a multiplier.  If $S$ is
+a Banach space isomorphism, an associative product of this
+form is isomorphic to the original algebra.
+\end{proposition}
+
+\begin{proof}
+Only necessity needs proof.  Associativity and injectivity give
+\[
+                              S(xy)z=xS(yz).
+\]
+Fix $c\ne0$.  Applying this identity twice gives
+$c^2S(xy)=xyS(c^2)$.  By linearity, continuity and density of
+products, $c^2S(u)=uS(c^2)$ for every $u\in A$.
+Consequently
+\[
+                           c^2\bigl(S(xy)-xS(y)\bigr)=0.
+\]
+The domain property gives $S(xy)=xS(y)$.  Conversely the
+multiplier identity gives associativity as above.  When $S$
+is invertible, $S:A_S\to A$ is an invertible continuous
+homomorphism.
+\end{proof}
+
+In particular, a geometric placement of an old product range
+inside a good receiving space does not transport the algebra
+law in the required way.  If one insists on a single injective
+linear map after the product, the preceding proposition gives
+the exact algebraic condition that map must satisfy.
+
+\subsection{The required ideal cannot be received compactly}
+
+We use the classical consequence of Lomonosov's lemma
+\cite{ex:qlomonosov}: no nonzero multiplication operator of
+$A$ is compact.  The fixed-point argument is recalled in the
+proof concerning the individual Banach completions.  A compact
+nonzero multiplier commutes with the transitive algebra of
+multiplications; the fixed point produces an eigenvalue one
+for a multiplication, contrary to radicality.
+
+\begin{proposition}\label{ex:qidealnoncompact}
+No nonzero algebraic ideal $I\subseteq A$ has its family
+$\{M_x:x\in I\}$ contained in a countable union of norm
+compact subsets of $B(A)$.
+\end{proposition}
+
+\begin{proof}
+Suppose otherwise and choose $0\ne b\in I$.
+The bounded linear map $F:A\to B(A)$ defined by
+$F(x)=M_{bx}$ has range in this countable union.
+The inverse images of the compact pieces are closed and
+cover $A$.  Baire's theorem gives one containing a ball.
+Taking differences and rescaling shows that $F$ maps the
+unit ball into a relatively compact set.
+For $c\ne0$, evaluation at $c$ now makes
+\[
+                              x\longmapsto bcx
+\]
+a nonzero compact multiplication operator, a contradiction.
+\end{proof}
+
+The receiving families used earlier, whose multiplication
+operators lie in a countable union of compact sets, therefore
+cannot contain the ideal required in \eqref{ex:qprincipalreceiver}.
+This includes their stated analytic closures.  A successful
+factorization \eqref{ex:qprincipalfactor} must use noncompact
+multiplication data.  Section~\ref{ex:weighted} removes this compactness
+restriction in the two-copy interpolation towers.

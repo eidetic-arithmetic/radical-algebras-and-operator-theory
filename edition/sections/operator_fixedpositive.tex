@@ -1,0 +1,130 @@
+\section{Setting the inputs before hearing the premises}
+\label{ex:opfixedpositive}
+
+The distinction established in the investigation
+\emph{When every answer can become a premise}
+has an exact form for positive words. We give
+the argument here using the compact version
+of \eqref{ex:opmodels}. Its parameter is a
+compact metric space, its incidence jointly
+closed. One can take Cantor space by continuous
+surjection. Equivalently there are opens $O_x$
+in Cantor space, jointly open in $x$ and the
+point of Cantor space, such that $y\in C(S)$
+exactly when $O_y\subseteq\bigcup_{x\in S} O_x$.
+
+\begin{theorem}[A fixed input and additive generation]
+\label{ex:opfixedpositivethm}
+The compact criterion holds if and only if the
+law has a realization as in \eqref{ex:oplaw} in
+which the following two requirements hold.
+\begin{enumerate}
+\item The closed linear span in the weak operator
+topology of $\mathcal A(\varnothing)$ and the
+$\mathcal A(\{x\})$, $x\in S$, is $\mathcal A(S)$.
+\item Every failure is detected on some member
+of a countable family of fixed finite input
+tuples. That is, the image of this tuple under
+the target is outside the closed orbit under
+$\mathcal A(S)$.
+\end{enumerate}
+In every positive case \emph{one} input tuple
+suffices. One may prescribe its length $m\ge2$
+and retain all the positive word, smallness,
+width and common background conclusions of
+Theorem~\ref{ex:oplawthm}, with a pair of
+background letters fixed for this class.
+\end{theorem}
+
+\begin{proof}
+For necessity let $v$ run over the fixed tuples.
+For each $v$ use the weakly compact metrizable
+unit ball of the tuple space perpendicular to
+the orbit of $v$ under the background algebra.
+For a point $w$ in that ball put $x$ in its
+section if $w$ is perpendicular to
+$\mathcal A(\{x\})v$, using diagonal actions.
+This is jointly closed. It suffices to test
+all words with the one variable operator and
+any fixed background acts, using continuity
+in norm for the first and the unit bound on
+$w$. Each section containing $S$ contains $C(S)$
+by the first requirement. The second and
+orthogonal separation give equality after
+intersection. Use the disjoint union of these
+compact spaces, adding one point at infinity
+with section $X$ for a countably infinite
+family. The result is compact metrizable,
+with incidence still closed.
+
+For sufficiency use the binary-tree vectors
+of the compact criterion. Briefly, in a complex
+Hilbert space $J$ on an orthonormal basis
+$e_*$ and $e_s$ for finite binary strings put
+\[
+       u_o=e_*,\qquad u_{s0}=2^{|s|} e_s,\qquad
+                       u_{s1}=u_s-u_{s0}.
+\]
+Write $v_n(x)$ for $u_s$ times the clipped
+distance to the complement of the open set
+$\{x:[s]\subseteq O_x\}$, divided by $1+\|u_s\|$,
+with $s$ the $n$th string. Use one as distance
+to the empty set. Then
+\[
+      y\in C(S)\quad\Longleftrightarrow\quad
+       v_n(y)\in J_S=
+        \overline{\operatorname{span}}\{v_r(x):x\in S,\ r\ge1\}
+                           \quad\text{for all }n.
+\]
+Indeed a covered cylinder is a finite disjoint
+union of supplied subcylinders by compactness,
+and a missing point $b$ is detected by
+$e_*+\sum_{s:\,b\in[s0]}2^{-|s|}e_s$.
+To keep the names distinct one may include
+one extra basis vector permanently in $J_S$,
+and interleave extra positions carrying that
+vector times the clipped distances of $x$ to
+a dense sequence. These positions supply no
+further implications.
+
+Use $G=(\ell^2\otimes J)\oplus\mathbb C$.
+With $e$ the unit vector in the last summand put
+\[
+        \mathcal B_S=
+         \begin{pmatrix}
+               B(\ell^2)\otimes1_J&\ell^2\otimes J_S\\
+                      0&\mathbb C
+         \end{pmatrix},\qquad
+          H_x=\left(\sum_{n\ge1}2^{-n}e_n\otimes v_n(x)\right)e^* .
+ \tag{JO119}\label{ex:opfixedcolumn}
+\]
+The common algebra $\mathcal B_\varnothing$
+and the single columns $H_x$, $x\in S$, generate
+$\mathcal B_S$. Left multiplication by matrix
+units isolates any coordinate in any row.
+The sum condition of the theorem holds, and
+the fixed input $e$ detects every missing column.
+The algebra is determined at rank one. Indeed
+the upper left can be tested one block at a time,
+each required to be scalar on $J$. All remaining
+conditions are also rank-one tests.
+
+Lift and amplify as in Section~\ref{ex:opcommonletters}.
+The sum condition is preserved by the quotient
+correspondence for closed linear spaces, since
+all the algebras contain the kernel. It is then
+preserved by block amplification by finite block
+truncation. In \eqref{ex:opcommonletter} use
+the columns of \eqref{ex:opfixedcolumn}. At
+the source position $j$ use the $m$ inputs
+$e\otimes e_{1l}$, $1\le l\le m$, from the one
+original tuple (suppressing the colour index) in \eqref{ex:opcollift}. At the
+destination $i$ read against $w\otimes e_{1l}$
+for a separating vector $w$ in the column
+space, summing and dividing by $m$. This
+detects every failure, with no change of inputs.
+The summable weights in \eqref{ex:opfixedcolumn}
+give the required common compact range and
+Lipschitz property. The rest follows from the
+same two-letter proof.
+\end{proof}

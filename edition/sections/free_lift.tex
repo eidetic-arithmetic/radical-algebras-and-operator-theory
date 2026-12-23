@@ -1,0 +1,91 @@
+\section{The cost of passing from a finite expression to a bounded operation}
+\label{ex:frtransfer}
+
+There is a problem with estimating an
+operation just by its norm on the current
+block. The future row operators need not
+be small on new directions. Even a bounded
+compression of a free polynomial need not
+bound the norm of that polynomial on the
+full Fock space. This is where the fresh
+copies in \eqref{ex:frframes} have another use.
+
+\begin{lemma}[Lifting with uniformly controlled coefficients]
+\label{ex:frtransferlemma}
+At the fixed block $n$ and for $\delta>0$,
+every member $A$ of the unit ball of
+$M_k(\mathcal D_{\mathcal P})$, $k\le n$,
+can be represented at $(t,B)$ by a matrix
+polynomial
+\[
+                     P(z,u)=q(u)+
+                            \sum_{i=1}^{d-1}z^i a_i(u),
+                \qquad \|q(L)\|\le1+\delta .
+ \tag{F30}\label{ex:frpolylift}
+\]
+Use only the first $r$ letters, only $b(u)$
+for the one-test case, and no letters for
+the two-test case. The degrees and the norms
+of all matrix coefficients have common
+finite bounds depending only on $n$, its
+block and $\delta$. They are uniform over
+the scheduled parameters.
+\end{lemma}
+\begin{proof}
+By \eqref{ex:frfaithful} write $A$ uniquely
+as $\sum_{i<d}t^i B(a_i)$ with coefficients
+in the finite word space through $m$.
+The coordinate maps are bounded in each
+of the finitely many matrix sizes. For
+$A$ in the one-test target the $a_i$ are
+polynomials in $b$ truncated by word length,
+and in the two-test target they are scalars
+entrywise. This follows by reducing any
+expression for $A$ and using uniqueness.
+
+On one fresh summand the compression is
+$a_0(L^{r,m})$, a contraction. Apply
+the interpolation argument of
+Section~\ref{ex:frclassical} to obtain $q$.
+Its coefficients through $m$ are those
+of $a_0$, so its evaluation at $B$ is
+unchanged. For the one-test case use the
+one-letter version there. Its degree after
+substitution of $b$ is bounded since
+$\deg b\le n$. In the scalar case simply
+take $a_0$. This proves all the bounds.
+\end{proof}
+
+Consequently we can choose a number
+$\omega_n>0$ with the following property.
+Here and below take $\delta=2^{-n}$
+in Lemma~\ref{ex:frtransferlemma}.
+Compare two systems of contractions on
+the same Hilbert space, each consisting
+of one operator and a row contraction.
+If both the operator distance and the row
+distance are at most $\omega_n$, all the
+lifted evaluations differ in norm by
+at most $2^{-n}$. This follows by telescoping
+each word with the coefficient bounds.
+We fix the convention of writing powers
+of $z$ on the left, even if a comparison
+uses operators that do not commute. We may
+require also the same estimate for lifts
+of elements of norm at most two by scaling,
+and for the compact lists of word tests.
+For polynomials of $t$ alone used in the
+placement argument take the ordinary
+degree below $d$ representatives, with
+constant term zero for $\mathcal I(t)$.
+These too have uniform coefficient bounds
+and are included in the choice of $\omega_n$.
+
+The point of \eqref{ex:frpolylift} is that
+on any new part where the first operator
+is zero, the comparison has norm at most
+$1+2^{-n}$ by the row contraction inequality.
+All the costly coefficients of the terms
+involving $z$ only enter the choice of
+the next tolerance.
+

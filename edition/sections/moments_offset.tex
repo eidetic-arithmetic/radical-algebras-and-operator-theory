@@ -1,0 +1,179 @@
+\section{A change that would have to be both visible and invisible}
+\label{ex:mmoffsetsec}
+
+Assume $P_J\ne P$ in \eqref{ex:mmchain}.
+The aim is to modify the graph only in
+orders tending to infinity, and obtain a
+finite limiting variation which is detected
+by one of its own annihilators. The changes
+we already know how to make must be subtracted
+at the right point.
+
+\paragraph{A controlled extension of a restricted reading.}
+For each $j$ take a basis of $P_j$ in the
+Smith form
+\[
+     p_{j,s}=z^{a_{j,s}} M_j e_s,\qquad
+       1\le s\le d_j,\qquad M_j\in{\rm GL}_d(\mathcal O).
+\]
+Use the same choices from $J$ on and let
+$a$ bound the finitely many exponents used.
+The empty basis is allowed. Define restriction by
+\[
+      (\pi_j\lambda)_{s,i}=\lambda(z^i p_{j,s}),
+               \qquad \lambda\in E_0^d .
+\]
+Its kernel is $W_j$, since a reading vanishing
+on the indicated monomials vanishes on all
+convergent series in their span over
+$\mathcal O$. It has a continuous linear right
+inverse $R_j$. Given $\gamma$, first make a
+$d$-channel reading by putting its $s$-th
+channel at indices $i+a_{j,s}$ with values
+$\gamma_{s,i}$ and zero elsewhere. Then
+precompose that reading by multiplication
+of vector germs by $M_j^{-1}$.
+All these operations use only finitely many
+different matrices and shifts.
+
+In particular, if for $0<\tau$ sufficiently
+small
+$|\gamma_{s,i}|\le L\tau^{i-u}$, then
+\[
+             \|(R_j\gamma)_i\|\le C L\tau^{i-u-a}
+ \tag{M31}\label{ex:mmextension}
+\]
+uniformly in $j$. In fact precomposition
+by $M_j^{-1}$ sums later coefficients
+against a fixed exponentially bounded series,
+so the bound follows by a geometric sum.
+
+\paragraph{A normalization shared by all degrees.}
+Put
+\[
+  b_{j,n}=\max_s|\Lambda(z^n p_{j,s})|,
+       \qquad
+  D_N=\max_{\substack{1\le j\le J\\0\le i<j}}
+                         b_{j,jN+i}^{1/j},
+\]
+using zero for the empty maximum.
+Each sequence $b_{j,n}$ has root limit zero
+in $n$. Since $P_J\ne P$, at least one of
+its basis vectors lies outside $P$, and
+$b_{J,n}$ has infinite support. Thus $D_N$
+also has infinite support and root limit zero.
+
+Fix an integer $A>a+3J+3$. Choose arbitrarily
+late $N>A$ with
+$\tau=D_N^{1/(N-A)}>0$ at least as large
+as every later such root. Put $t=D_N^{-1}$
+and $h=t z^N$. Write
+\[
+    \gamma_j=\pi_j\big(G(-h)_j\big),
+     \qquad
+    (\gamma_j)_{s,i}=(-t)^j\Lambda(z^{jN+i}p_{j,s}).
+\]
+For $j\le J$ and $i\ge0$, the block defining
+$D_{N+\lfloor i/j\rfloor}$ gives
+\[
+      |(\gamma_j)_{s,i}|\le\tau^{j\lfloor i/j\rfloor}.
+ \tag{M32}\label{ex:mmfirstlevels}
+\]
+At least one entry with $i<j\le J$ has
+modulus one. For $j>J$ use $P_j=P_J$ with
+the very same basis and the block at
+$\lfloor(jN+i)/J\rfloor$. Then
+\begin{align*}
+      |(\gamma_j)_{s,i}|
+       &\le \tau^{J(\lfloor(jN+i)/J\rfloor-A)-j(N-A)}\\
+       &\le \tau^{i+A(j-J)-J}\le\tau^{i+j}.
+\end{align*}
+The offset $A$ has paid both for rounding
+and for the scaling at the higher powers.
+
+Lift these restrictions to an array $E$
+with $E_0=0$ and $E_j=R_j\gamma_j$.
+It belongs to $E_1^d$ since only finitely
+many continuous restrictions and extensions
+act on its separate rows. More explicitly,
+each output norm of weight $R$ on a row is
+bounded by a common constant times an input
+norm of weight $R'\ge R$, so one can sum over
+$j$ with weights $R^j$.
+From \eqref{ex:mmextension} one has
+\[
+  \|E_{j,i}\|\le
+  \begin{cases}
+     C\tau^{i-J-a} & 1\le j\le J,\\
+     C\tau^{i+j-a} & j>J .
+  \end{cases}
+ \tag{M33}\label{ex:mmE}
+\]
+Here $E_{j,i}$ denotes index $i$ within
+row $j$. All entries with small $i$ are also
+bounded independently of $\tau$, by the
+explicit formula for $R_j$ and
+\eqref{ex:mmfirstlevels}. For $j>J$ they
+are bounded by $C'\tau^j$ by that same formula.
+
+Consequently a subsequence converges in
+$E_1^d$ to a finite array $E^*$. Indeed
+outside finitely many indices the geometric
+bounds in \eqref{ex:mmE} tend to zero in
+each fixed weighted sum, leaving only a
+bounded finite set of coordinates to select.
+Pass to a subsequence on which the entry of
+modulus one among the restrictions has a
+fixed index. By continuity of restriction,
+some $\pi_j E^*_j$ is nonzero.
+
+\paragraph{Translating the error back.}
+We have $G(-h)-E\in\mathcal A$ since its
+difference from $G(0)$ has each row in $W_j$.
+Translating by $h$ gives
+\[
+                    G(0)-\tau_h E\in\mathcal A_N .
+\]
+The operator $\tau_h$ depends on $N$ and has
+no assumed uniform bound. Its effect here
+can be estimated exactly. At row $q$ and
+index $i$ the difference from $E$ is
+\[
+          \sum_{1\le j<q}\binom qj t^{q-j}
+                              E_{j,i+(q-j)N}.
+\]
+By \eqref{ex:mmE} before the binomial factor
+each term is bounded by $C$ times
+\[
+  \begin{cases}
+       \tau^{i+A(q-j)-J-a}&j\le J,\\
+       \tau^{i+A(q-j)+j-a}&j>J.
+  \end{cases}
+\]
+Both exponents are at least $i+q$ by the
+choice of $A$. Hence the total bound
+$C2^q\tau^{i+q}$ tends to zero in every
+fixed weighted sum. We obtain
+$G(0)-E^*\in\mathcal A$ because the closed
+sets $\mathcal A_N$ decrease.
+But $-E^*$ is now a finite variation, so
+$E^*_j\in V_j$ for every $j$, contrary to
+the nonzero restriction. This proves $P_J=P$
+and therefore $P_j=P$ for all $j$.
+
+\begin{proof}[Completion of Theorem~\ref{ex:mmfullvar}]
+For one auxiliary variable the proof is
+complete by \eqref{ex:mmchain}.
+For several variables substitute $U=c u$
+for a constant vector $c$. A scalar graph
+then gives the tuple $c h$ and a variation
+of degree $j$ gives evaluation at $c$ on
+the homogeneous part of degree $j$.
+These evaluations span its dual. The finite
+variation addition proof \eqref{ex:mmadd}
+is unchanged for tuples. Thus by polarization
+all the required finite variations are
+available, first with rows in $V_j$ and
+then by closure with rows in $W_j$. Truncate
+degrees and pass to the limit as before.
+\end{proof}

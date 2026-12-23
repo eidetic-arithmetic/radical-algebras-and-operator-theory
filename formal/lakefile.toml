@@ -1,0 +1,11 @@
+name = "RadicalOperatorDrafts"
+defaultTargets = ["RadicalOperatorDrafts"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "RadicalOperatorDrafts"
+roots = ["EideticStage", "EideticChoice", "EideticTable", "EideticPowers", "EideticDigits", "EideticScale", "EideticCoordinates", "EideticThreads", "EideticProduct", "EideticDetection", "EideticRange", "EideticConstruction", "EideticRadical", "DenseThreads", "ClosedPrime", "PrimeChains", "Closability", "Audit"]

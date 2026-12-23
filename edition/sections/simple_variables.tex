@@ -1,0 +1,169 @@
+\section{Countably many independent variables in a proper closed subalgebra}
+\label{ex:zvariables}
+
+The many samples used to preserve the finite
+algebra can also distinguish formal variables.
+This gives two closed copies of $c_0$ with
+opposite behavior in a single algebra.
+
+\begin{theorem}[A closed algebra with independent coefficients]
+\label{ex:zcount}
+Under the hypotheses of Theorem~\ref{ex:znegative}
+there is a proper closed subalgebra $B\subset A$
+generated topologically by a complemented copy
+of $c_0$ in $A$, with basis $(v_i)_{i\ge1}$.
+The assignment $v_i\mapsto z_i$ extends to
+a continuous injective homomorphism
+\[
+          B\longrightarrow
+          \mathbb C[[z_1,z_2,\ldots]]_+ .
+ \tag{Z19}\label{ex:zformal}
+\]
+Here the target allows arbitrary arrays on
+nonconstant monomials of finite support, with
+the coefficientwise topology. The image contains
+$\sum_i c_i z_i$ for every $(c_i)\in c_0$.
+Every $0\ne b\in B$ generates a Banach algebra
+of formal power series in one variable, with
+$b$ itself as the variable. In the construction
+of Theorem~\ref{ex:zlinear} the closed algebra
+$B$ and the dense algebra $E$ have zero
+intersection.
+\end{theorem}
+
+\begin{proof}
+Use the recursion of Theorem~\ref{ex:znegative}
+with domain $c_0$ and start at a large $s$ with
+$X_s=0$. Reserve the same samples as before.
+We keep $\|X_j\|_{c_0\to p_j}\le1$ throughout.
+At the unreserved steps $k>s$ use alternately
+the following two choices, starting with the
+first. Put $Y_s=0$.
+\begin{enumerate}
+\item Introduce the next unused coordinate $i$.
+Choose $w_k\in U_{k-1}E_{k-1}$ of secondary
+norm one. Set
+\[
+         Y_k b=U_{k-1}X_{k-1}b+\tfrac14 b_i w_k .
+\]
+\item Choose a functional $\phi$ of norm at most
+one supported on the coordinates already
+introduced and put
+\[
+         Y_k b=U_{k-1}X_{k-1}b+\sigma_k\phi(b)a_k .
+\]
+Use $\sigma_k>0$ sufficiently small as in
+the previous proof. Arrange that each finitely
+supported functional of norm at most one
+with rational real and imaginary parts occurs
+infinitely often. This is a countable list
+and each entry is eventually eligible.
+\end{enumerate}
+At the first kind of step the image lies
+on the plus slot and the secondary norm is
+at most $3/4$. At the second kind the previous
+estimates apply unchanged. Thus the bounds
+on $Y_k$ in both norms hold by induction,
+including at the reserved samples. Each
+$X_j$ uses only finitely many coordinates.
+
+At the steps introducing a coordinate the
+new term need not tend to zero in operator
+norm. It tends to zero on each fixed input
+since $b_i\to0$. Consequently the successive
+errors from $J_k X_k$ tend to zero on each
+input, and the $c_0$ description again gives
+a contraction $L:c_0\to A$ with $P_j L=X_j$.
+Write $v_i=L e_i$.
+
+In the $c_0$ coordinates of Section~\ref{ex:sispace},
+retain only the increments at the steps of
+introduction. On $L b$ the minus component of
+the retained increment is
+\[
+      Y_k b-X_k b=\tfrac14 b_i w_k-H_{k-1}b .
+\]
+Here $H_{k-1}$ lies in the minus slot of
+$E_k$, whereas $w_k$ lies in the plus slot.
+Take $\psi_k$ supported on that plus slot
+with secondary dual norm one and
+$\psi_k(w_k)=1$, possible by the maximum norm. Thus applying
+$4\psi_k$ to the minus component of each
+retained increment gives a bounded map
+$A\to c_0$ left inverse to $L$. This proves
+complementability.
+
+Let $B$ be the closed subalgebra generated
+by the $v_i$. Equations \eqref{ex:zsample}
+through \eqref{ex:zabsorb} use only the
+sample equations, convergence on each input
+and the two norm bounds. They therefore give
+homomorphisms $T_n:B\to E_n$, $n\ge s$, with
+$T_n L=X_n$ and $\|T_n-P_n|_B\|\to0$.
+They separate points and at least one is
+nonzero. The closed ideal theorem gives
+$B\ne A$.
+
+\paragraph{Recovery one degree at a time.}
+For a polynomial $F$ in finitely many of
+the variables, write $F_l$ for its homogeneous
+part of degree $l$. Suppose by induction
+that each coefficient of positive degree
+less than $l$ is a continuous linear reading
+of $F(v_1,v_2,\ldots)$, with no hypothesis
+needed when $l=1$. Fix one of the listed
+functionals $\phi$ and take a step of the
+second kind with $d_{k+1}\ge l$. In the
+generator $a_{k+1}$ the linear coefficient
+of $X_{k+1} e_i$ is $\sigma_k\phi(e_i)$.
+Therefore the coefficient of degree $l$ in
+$T_{k+1}F(v_1,v_2,\ldots)$ is
+\[
+        \sigma_k^l F_l\big((\phi(e_i))_i\big)
+           +\text{a finite linear combination of lower coefficients}.
+\]
+Finiteness follows from the finite coordinate
+support of $X_{k+1}$, even as $F$ varies.
+Hence the displayed evaluation of $F_l$
+is continuous. On any finite set of variables
+such rational evaluations supported there
+span the dual of the degree $l$ homogeneous
+polynomials. Indeed a polynomial vanishing
+on this dense subset of the dual unit ball
+vanishes identically. This recovers every
+individual coefficient and proves the induction.
+
+Each monomial has only finitely many
+factorizations into two monomials. Thus
+multiplication in the target of
+\eqref{ex:zformal} is continuous and the
+coefficient readings give a homomorphism
+by density. Each $T_n$ factors through
+finitely many coefficients, since only
+finitely many variables occur in $X_n$
+and the range is nilpotent. Separation
+proves injectivity. Continuity on $L c_0$
+gives the assertion about linear series.
+
+Finally take a nonzero image series $g$.
+Some restriction to finitely many variables
+has nonzero leading homogeneous part, say
+of degree $l$. Substituting scalar multiples
+of one variable $t$ for these variables and
+zero for the others gives a series $h(t)$
+of order $l$ for a suitable choice of the
+scalars. This substitution is continuous.
+In any polynomial in $h$, successive readings
+at degrees $l,2l,3l,\ldots$ recover its
+coefficients by triangular inversion.
+They extend by continuity to $[b]$ when
+$g$ is the image of $b$. If all readings
+vanish, every coefficient of the original
+multivariate image vanishes, since the
+coefficient of any fixed monomial in a
+polynomial in $g$ uses only finitely many
+of the recovered coefficients. This proves
+the last injectivity assertion. The intersection
+claim follows from properness and generation.
+\end{proof}
+

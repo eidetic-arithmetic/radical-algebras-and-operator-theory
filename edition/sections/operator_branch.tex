@@ -1,0 +1,222 @@
+\section{A separate set of tuples for every branch}
+\label{ex:opbranch}
+
+We now give the extension on which the answer
+to the catalogue question will depend. The
+spaces in a stage may already be separable
+infinite dimensional. In return we can carry
+all the choices from the start.
+
+\subsection{Coding the parameters}
+
+Assume a nonempty analytic catalogue in
+$\Omega$, invariant under the finite changes
+of order. Choose the forms $q_1,\ldots,q_k$
+at each point of $\Omega$ as before except
+that we normalize them to unit norm, keeping
+the first $t$ coordinate forms. Row scaling
+is immaterial to realization. Realize the
+catalogue as the projection of a closed set
+in $\Omega\times\mathbb N^{\mathbb N}$.
+Represent each real and imaginary coefficient
+in $[-1,1]$ by twice a binary expansion minus
+one. Either expansion is allowed at a double
+representation.
+
+We use a closed set $B$ in the product of
+\emph{one} Baire space and finitely many
+bit spaces, with the bit coordinates giving
+the normalized forms and the image exactly
+the prescribed catalogue. For detail, use
+the classical continuous image representation
+of a nonempty analytic set by Baire space
+\cite{ex:opkechris}. Equate the bit readings
+to the normalized coefficients of that
+continuous map. This is a closed condition
+in the full product. In particular a converging
+sequence of labels in $B$ still gives a
+legitimate configuration, even though general
+position is an open condition. Use the vectors
+$f(x)$ of Section~\ref{ex:opcopy}. Each
+$q_{lj}(x)$, the $j$th coefficient of the
+$l$th form, has a bounded multiplier on $G$.
+
+Use three types of requirements, of respective
+sizes $k,2,3$. At size $k$ use all $x\in B$
+and $L_x=L(Q(x))$ for the resulting configuration.
+At either other size $a$ use one fixed
+$x_*\in B$ and the line of $I_a$. The type
+is understood in the subscript $x$. Keeping
+the three types in distinct summands permits
+the use of the same $G$ throughout.
+
+\subsection{The data to be kept in a stage}
+
+On a separable space $K$ keep a nilpotent
+algebra $E\subset B(K)$ of bounded operators.
+Here nilpotence still has a single finite
+exponent, even if $E$ has infinite dimension.
+For each type $a$ take two separable Hilbert
+spaces $R_a,S_a$ and closed subspaces
+$\widehat R_x\subseteq R_a$,
+$\widehat S_x\subseteq S_a$ for each label
+of this type. Require bounded maps
+\[
+ \begin{split}
+       X &: G\otimes\bigoplus_a(R_a\otimes\mathbb C^a)\to K,\\
+       Y &: G\otimes\bigoplus_a(S_a\otimes\mathbb C^a)\to K
+ \end{split}
+ \tag{JO43}\label{ex:opfeaturemaps}
+\]
+both bounded below. Use them to form the
+actual input and test spaces in $K^a$,
+\[
+ \begin{split}
+  R(x)&=\{X_x r=(X(f(x)\otimes r\otimes e_j))_{j=1}^a:
+                                      r\in\widehat R_x\},\\
+  S(x)&=\{Y_x s=(Y(f(x)\otimes s\otimes e_j))_{j=1}^a:
+                                      s\in\widehat S_x\}.
+ \end{split}
+ \tag{JO44}\label{ex:opfeaturespaces}
+\]
+As before read a tuple as a matrix of columns.
+We require that $R(x)$ be invariant under
+$E$ acting on tuples, $S(x)$ invariant under
+its adjoint, and
+\[
+                \operatorname{tr}(u C v^*)=0
+          \qquad(u\in R(x),\ v\in S(x),\ C\in L_x).
+\]
+For $D$ take the trace norm closed span of
+all $u C v^*$ as here. To start take the
+multiplicity spaces $R_a,S_a$ and their
+indicated subspaces all one dimensional.
+Take the two maps in \eqref{ex:opfeaturemaps}
+to be isometries into orthogonal summands
+and the algebra zero.
+
+\begin{lemma}[Simultaneous extension over all branches]
+\label{ex:optreeextension}
+The two conclusions of Lemma~\ref{ex:opstep}
+hold for these stages, using $D^\perp$ in
+$B(K)$ under trace duality. Every old input
+and test space embeds into the corresponding
+new one. One may choose the size of the
+padding in the proof arbitrarily small.
+\end{lemma}
+\begin{proof}
+For a label of size $a$ set
+\[
+ \begin{split}
+ U(x)&=\{w\in K^a:\operatorname{tr}(w C v^*)=0
+                          \quad (v\in S(x),\ C\in L_x)\},\\
+ V(x)&=\{w\in K^a:\operatorname{tr}(u C w^*)=0
+                          \quad (u\in R(x),\ C\in L_x)\}.
+ \end{split}
+ \tag{JO45}\label{ex:opwholepad}
+\]
+These are invariant under the respective
+actions as before. This time use the whole
+$U(x),V(x)$ for padding, including even the
+parts already present. We need one ambient
+space for all labels of a type.
+
+Supply each end with the old space $K$ and
+the padding
+\[
+              \bigoplus_a G\otimes (K^a)^\pm
+                                      \otimes\mathbb C^a .
+\]
+The two new Hilbert norms on $K^a$ make the
+actions of $A$ on tuples at the plus end
+and of $A^*$ on tuples at the minus end
+have norm at most $\delta\|A\|$ for $A\in E$.
+They may be chosen with norm at most the old
+norm. Indeed in \eqref{ex:opsmall} take closed
+spans in the powers filtration. The finite
+number of layers still suffices. For $w\in K^a$
+write
+\[
+              D^\pm_x w=(f(x)\otimes w\otimes e_j)_{j=1}^a
+\]
+in these new summands.
+
+At both ends retain the old $R(x),S(x)$.
+At the plus end add to $R(x)$ the graph
+$(w,\eta D^+_x w)$ for $w\in U(x)$, and
+at the minus end add to $S(x)$ the graph
+\[
+                    (w,\eta D^-_x w),\qquad w\in V(x).
+ \tag{JO46}\label{ex:opminusgraph}
+\]
+Use direct sums over the ends. The required
+trace orthogonality follows from
+\eqref{ex:opwholepad}. In
+\eqref{ex:opfeaturemaps} use
+$R'_a=R_a\oplus R_a\oplus K^a$ and
+$\widehat R'_x=\widehat R_x\oplus\widehat R_x
+\oplus U(x)$. The old summands use the old
+map at their respective ends. For the last
+one the new map at position $j$ takes
+$g\otimes w\otimes e_j$ to the old plus
+coordinate $(\varepsilon g) w_j$ together
+with the padding $\eta\, g\otimes w\otimes e_j$.
+This is bounded on the Hilbert tensor product.
+It is bounded below jointly with all the
+old summands. Read the last argument first
+from the padding, using equivalence of the
+two norms, then subtract its old contribution
+and use the old lower bound. The test maps
+are obtained in exactly this way at the
+minus end with $V(x)$.
+
+On the plus padding use the tuple action
+in its new norm with identity operators
+on the other factors. At the minus end
+use the adjoint in the minus norm of the
+tuple action of the old adjoint. The graph
+preservations follow directly by invariance
+of $U(x),V(x)$. Form the triangular algebra
+\eqref{ex:optriangle} with these diagonal
+lifts and all bounded cross maps preserving
+the required inclusions for every label.
+The nilpotence, equal-diagonal embedding
+and independent diagonal estimates follow
+as in Lemma~\ref{ex:opstep}.
+
+For a contraction $T\in D^\perp$ retain $T$
+as the old part of the cross map, with the
+padding-to-padding part zero. From the old
+space to plus padding we require the values
+\[
+ X(f(x)\otimes r\otimes e_j)
+    \longmapsto
+ \eta\, f(x)\otimes (T^{\oplus a} X_x r)\otimes e_j .
+ \tag{JO47}\label{ex:optreefill}
+\]
+The tuple in parentheses belongs to $U(x)$
+when $r\in\widehat R_x$. To realize the
+display by one bounded operator take the
+bounded left inverse of $X$, then copy the
+$G$ factor by $\Delta$. Keep the first copy
+and the position $j$. With the second copy
+and $r$ form the full list of $a$ entries
+using $X$, then apply $T$ at every position.
+All these operations are bounded on Hilbert
+tensor products. There are only finitely many
+types and positions. Thus the bound is
+$C\eta$ independently of $T$ and the labels.
+Construct the adjoint of the other missing
+part by the same procedure with $Y,T^*$,
+using minus padding and $V(x)$. The images
+land on the stipulated graphs. Taking
+$\eta$ small proves the second estimate.
+\end{proof}
+
+The use of the full graph has a price. Some
+work already done has to be represented
+twice over at one end. In exchange the same
+linear operation supplies all the new entries
+for an uncountable family, including their
+exact dependence on the original choice.
+

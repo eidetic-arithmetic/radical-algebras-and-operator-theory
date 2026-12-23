@@ -1,0 +1,196 @@
+\section{Every countable list in two uses of the same commutant}
+\label{ex:fruniversal}
+
+The word readings allow an observation
+whose target is chosen only after the
+entire practice has been fixed. There
+is an issue of metric here. A bounded
+linear quotient can realize the requested
+operations up to similarity while changing
+all the prices of maps between them.
+We correct the metric as part of the
+construction.
+
+\begin{theorem}[Universal invariant intervals]
+\label{ex:frinterval}
+For the same $T,\mathcal C,U$ there exist
+a single closed $\mathcal C^{\oplus2}$-invariant
+subspace $M\subset H^2$ and positive
+numbers $\alpha_i$ with the following
+property. Use $\mathcal C^{\oplus2}$ for the
+algebra acting by the same member in both
+places. For every countable list $D=(D_i)$
+of contractions on a separable complex
+Hilbert space $G$, there is an invariant
+$N_D\subseteq M$ and a unitary identification
+$M/N_D\simeq G$ under which
+\[
+                           T\mapsto0,\qquad
+                           U_i\mapsto\alpha_i D_i .
+ \tag{F40}\label{ex:frreadlist}
+\]
+On this quotient the entire commutant
+acts through $\sigma$ followed by evaluation
+at $(\alpha_i D_i)$.
+\begin{enumerate}
+\item The invariant subspaces of $\mathcal C^{\oplus2}$
+between $N_D$ and $M$ are precisely those
+given by the common invariant subspaces of
+the $D_i$.
+\item Between any two such quotients all
+bounded maps intertwining the actions of
+$\mathcal C$ correspond precisely to the
+bounded maps intertwining the lists. The
+correspondence preserves identities,
+compositions, and all matrix norms.
+\end{enumerate}
+\end{theorem}
+
+In particular one doubled commutant of
+one transitive operator suffices even
+when the collection of lists to be recovered
+is uncountable. A single copy would have
+no nonzero proper closed invariant subspace.
+
+\begin{proof}
+Use the basis of $E=\ell^2(\mathbb N)$
+as multiplicity labels and realize each
+$G$ as a coordinate subspace, with projection
+$P_G$ onto it. For every word $w$ and every
+label $j$ allocate a distinct birth $p(w,j)$
+large enough for that word. Use the empty
+word as $v_p$ and the coordinate of $w$ as
+$f_p$ in Section~\ref{ex:frlimit}. The
+resulting vectors and readings give maps
+$J_w:E\to H^2$ and $F_w:H^2\to E$ by
+synthesis of the vectors and analysis by
+the readings. Specifically $J_w e_j=x_{p(w,j)}$
+and $(F_w z)_j=y_{p(w,j)}(z)$. The row of
+all $J_w$ and the column of all $F_w$ have
+norm at most $11/10$ if all births are
+sufficiently late. For $A\in\mathcal C$
+write $a_w(A)$ for the word coefficient of
+$\sigma(A)$. Then
+\[
+                F_w A^{\oplus2} J_v=
+                             \mathbf 1_{w=v}\, a_w(A) I_E .
+ \tag{F41}\label{ex:frwordpair}
+\]
+This follows entry by entry from
+\eqref{ex:frold} and generation.
+
+\paragraph{One input map for all lists.}
+Set
+\[
+         c_i=2^{-i-2},\qquad r_i=2^{-i-10},
+                   \qquad \alpha_i=c_i r_i\qquad(i\ge1).
+\]
+Extend all three sequences multiplicatively
+to words, using value one on the empty word.
+Put
+\[
+            J=\sum_w c_w J_w,\qquad
+            M=\overline{\operatorname{span}}
+                     \{A^{\oplus2}J E:A\in\mathcal C\}.
+ \tag{F42}\label{ex:frM}
+\]
+Since $\sum_w c_w=4/3$, $\|J\|\le22/15<2$.
+Indeed the row bound also gives
+$\|J\|\le(11/10)(1-\sum_i c_i^2)^{-1/2}$.
+We have $\sum_{w\ne\varnothing}r_w=1/1023$.
+
+Suppose $G\ne0$. For a positive operator
+$Z$ on $G$ with $\frac12 I\le Z\le2I$
+write
+\[
+       Q_Z=\left.\sum_w r_w ZD_w Z^{-1} P_G F_w\right|_M
+                              : M\longrightarrow G .
+ \tag{F43}\label{ex:frQ}
+\]
+The empty term uses $D_\varnothing=I$.
+This is a norm convergent sum of norm
+less than $3/2$ by the column bound and
+$\|ZD_w Z^{-1}\|\le4$. Equation
+\eqref{ex:frwordpair} gives
+\[
+     Q_Z A^{\oplus2}J=Z\,\rho_D(A)\,Z^{-1} P_G,
+       \qquad
+     \rho_D(A)=\sum_w a_w(A)\alpha_w D_w .
+ \tag{F44}\label{ex:frquot}
+\]
+The latter series is norm convergent since
+$|a_w(A)|\le\|A\|$ and $\sum_i\alpha_i<1$.
+It is a homomorphism by the coefficient
+rule for products, or by \eqref{ex:frpoisson}.
+Thus $Q_Z J=P_G$, and on $M$ we have
+\[
+             Q_Z A^{\oplus2}=Z\rho_D(A)Z^{-1} Q_Z
+\]
+by applying \eqref{ex:frquot} to products
+and using the defining span. This obtains
+the whole list up to similarity for any
+of the permitted $Z$.
+
+\paragraph{Correcting the Hilbert norm.}
+We want $Z^{-1}Q_Z$ to be a coisometry.
+Consider
+\[
+                     \Phi(Z)=(Q_Z Q_Z^*)^{1/2}.
+ \tag{F45}\label{ex:frmetric}
+\]
+Since $Q_Z J|_G=I_G$, the lower bound
+on $\Phi(Z)$ is $\|J\|^{-1} I$, and the
+upper bound is $(3/2)I$. This maps the
+closed order interval into itself. On
+this interval inversion is Lipschitz
+with constant four. Thus
+\[
+       \|Z D_w Z^{-1}-Z' D_w (Z')^{-1}\|
+                                   \le10\|Z-Z'\|.
+\]
+The empty term is constant. Consequently
+$\|Q_Z-Q_{Z'}\|\le(11/1023)\|Z-Z'\|$.
+For positive $B,C\ge\frac12 I$ one has
+$\|B-C\|\le\|B^2-C^2\|$, by integrating
+$e^{-tB}(B^2-C^2)e^{-tC}$ from zero to
+infinity. Hence $\Phi$ is a contraction
+with constant at most $33/1023$.
+
+At its fixed point $Z$, the operator
+$Z^{-1}Q_Z$ is the required coisometry
+intertwining $\mathcal C$ with $\rho_D$.
+Take its kernel for $N_D$. If $G=0$ simply
+take $N_D=M$. On the quotient the generators
+act as in \eqref{ex:frreadlist}. The
+assertions about invariant subspaces and
+maps now follow from the nonzero factors
+$\alpha_i$, the series in \eqref{ex:frquot}
+and the unitary quotient identifications.
+\end{proof}
+
+For example, a representation of a countable
+category by contractions on separable Hilbert
+spaces gives such a list. On the Hilbert
+sum list the individual object projections
+and the arrows extended by zero outside
+their sources. One can use the same positions
+for all representations of this category.
+Intertwining the projections forces the map
+to be diagonal in objects. The remaining
+conditions say that the family of blocks
+is a natural transformation, with the
+operator norm equal to the supremum of
+their norms.
+
+For comparison, the earlier construction
+with a fixed pair of generators obtained
+a similar observation by choosing a larger
+algebra with a prescribed scalar quotient
+and adjoining a practice on its multiplicities.
+Here the algebra has to be the \emph{full
+commutant} of an individual transitive act.
+The same equalities on the two positions
+that permit the observation also enter the
+proof that no other bounded commuting
+operations have been missed.
+

@@ -1,0 +1,11 @@
+Positive test rank 4 read by 2 positions, trace norm 30
+Positive test rank 3 read by 3 positions, trace norm 14
+Positive test rank 4 read by 5 positions, trace norm 30
+Positive test rank 17 read by 2 positions, trace norm 1785
+Matrix entries compared with the scalar-block constraints 344349
+Nonsymmetric readings and their squares 3
+Balanced identity and adjoint tested on 128 coordinates
+Steps 10 squared error divided by lower bound 1.105407652
+Steps 100 squared error divided by lower bound 1.045178784
+Steps 1000 squared error divided by lower bound 1.010668888
+Steps 10000 squared error divided by lower bound 1.001946521

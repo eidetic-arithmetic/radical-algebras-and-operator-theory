@@ -1,0 +1,153 @@
+\section{Forgetting the original act retains all bounded free series}
+\label{ex:frretractproof}
+
+\begin{proof}[Completion of Theorem~\ref{ex:frmain}]
+For $A\in\mathcal C$ define
+$\sigma_p(A)$ on $\mathcal F_{r_p,m_p}$
+by the left side of \eqref{ex:frold}
+at $s=p$, using $A$ in place of the
+polynomial. These maps satisfy at every
+matrix size
+\[
+                   \|\sigma_p(A)\|\le
+                                 (1+2^{-p})^2\|A\|.
+ \tag{F36}\label{ex:frsigma}
+\]
+They are compressions using different
+maps on the two sides, the second one
+obtained by transposing the reading map.
+Their scalar entries are weak operator
+continuous. On polynomials they are
+consistent under further compression to
+an earlier alphabet and length, they give
+truncated left multiplication, and all
+cross readings with $s\ne p$ vanish.
+These linear identities hold on the
+whole commutant by \eqref{ex:frcommutant}.
+
+It follows that the $\sigma_p(A)$ are the
+compressions of a unique $\sigma(A)$ of
+the form \eqref{ex:frmultiply}. First use
+them to define the form on finite word
+vectors and then apply \eqref{ex:frsigma}
+with $p\to\infty$. The bound is $\|A\|$
+also for matrix inputs. Thus $\sigma$ is
+a complete contraction into $\mathcal L_\infty$.
+It is ultraweakly continuous. Indeed finite
+word entries are normal and their linear
+span is norm dense among normal functionals,
+by trace-class approximation. Normal
+functionals on the weak operator closed
+space $\mathcal C$ form a norm closed
+space, its trace-class quotient predual.
+
+On polynomials the map is the homomorphism
+$P(T,U)\mapsto P(0,L)$. By separate ultraweak
+continuity of multiplication and bounded
+polynomial approximation, it is multiplicative
+everywhere. The same argument on
+$\mathcal L_\infty$ gives $\sigma\pi=I$.
+Here the range of $\pi$ is in $\mathcal C$
+since this holds for polynomials.
+In particular $\pi$ is a completely isometric
+ultraweak homeomorphism onto its range,
+which is the range of the normal projection
+$\pi\sigma$.
+
+The kernel is weak operator closed by the
+individual word readings, and contains
+$T\mathcal C$. If $A$ is in the kernel,
+take a bounded net of polynomials
+$P(T,U)$ tending to $A$ strongly$^*$.
+Then
+\[
+         P(T,U)-\pi\sigma(P(T,U))
+                        =P(T,U)-P(0,U)\in T\mathcal C
+ \tag{F37}\label{ex:frker}
+\]
+tends to $A$ ultraweakly, giving equality
+after weak operator closure.
+
+\paragraph{The price of an arbitrary normal reading.}
+Let $\ell$ be a normal functional on
+$\mathcal L_\infty$ and fix $\epsilon>0$.
+Write
+\[
+       \ell(B)=\sum_j c_j f_j(Bv_j),
+       \qquad c_j>0,\quad
+             \sum_j c_j<\|\ell\|+\epsilon .
+ \tag{F38}\label{ex:frtrace}
+\]
+Here the $v_j,f_j$ are unit vectors and
+unit linear functionals of finite word
+support. To obtain this use a trace-class
+representative of norm within $\epsilon/2$
+of the quotient norm. Approximate in
+trace norm by finite word matrices with
+summably small errors, telescope, and take
+the singular value decomposition of each
+difference. The sum of the norms increases
+by at most twice the sum of the errors.
+
+Use distinct births $p_j\ge h$ large enough
+for both supports of term $j$. Take $x_{p_j}$
+and $y_{p_j}$ from Section~\ref{ex:frlimit}
+using $v_j,f_j$ there. Set
+\[
+             x=\sum_j\sqrt{c_j}\,x_{p_j},
+                \qquad y=\sum_j\sqrt{c_j}\,y_{p_j}.
+\]
+The two series converge, and
+$\|x\|\|y\|\le C_h^2(\|\ell\|+\epsilon)$.
+All terms with distinct births vanish,
+so that
+\[
+                    \ell(\sigma(A))=y(A^{\oplus2}x)
+                         \qquad(A\in\mathcal C).
+ \tag{F39}\label{ex:frtwo}
+\]
+Let $h\to\infty$ and $\epsilon\downarrow0$.
+The product of the norms is at least
+$\|\ell\|$ since $\sigma$ has the contractive
+section $\pi$.
+
+For $\ell\ne0$ a single pairing $f(Au)$
+would require $f(TA u)=0$ for every
+$A\in\mathcal C$. The span of
+$\{T^{j+1}u:j\ge0\}$ is dense for $u\ne0$
+since $Tu\ne0$ and $T$ is transitive.
+Thus this pairing would be zero.
+\end{proof}
+
+\begin{corollary}[Finite algebras]
+\label{ex:frfinite}
+Every finite-dimensional complex unital
+associative algebra is a quotient of the
+same $\mathcal C$ by a weak operator closed
+two-sided ideal. Every nonzero linear reading
+of the quotient costs exactly two pairings.
+\end{corollary}
+\begin{proof}
+Represent the algebra faithfully by left
+multiplication on itself with any Hilbert
+norm. Multiply a finite basis by small
+positive scalars to obtain a strict row
+contraction, and append zeros. This row
+is pure. Evaluate by \eqref{ex:frpoisson}
+after $\sigma$. The image contains the
+basis and lies in the finite-dimensional
+algebra by ultraweak continuity and bounded
+polynomial approximation. All the linear
+readings have the asserted price by
+\eqref{ex:frtwo}, which also gives the
+closed kernel.
+\end{proof}
+
+The necessity of passing to a quotient is
+particularly visible here. The algebra
+$\mathcal C$ itself has no zero divisors,
+since each of its nonzero members is
+injective with dense range. The finite
+quotients may have arbitrary zero products
+and arbitrary idempotents.
+

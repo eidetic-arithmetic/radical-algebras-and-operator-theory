@@ -1,0 +1,3 @@
+CI2 module pairs, minus products, independent tensor columns 623 4403 91
+Z2 module pairs, minus products, independent tensor columns 2429 23132 273
+Finite ring checks only. No limiting estimate or completeness claim is tested.

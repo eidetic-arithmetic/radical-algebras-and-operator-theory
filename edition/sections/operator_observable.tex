@@ -1,0 +1,170 @@
+\section{An observer at the first failure of independence}
+\label{ex:opobservable}
+
+Can a practice which is transitive on every
+list of length less than $m$ have even a
+scalar observation respecting all sums and
+products? If it can, how long must the
+comparison be that gives this observation?
+
+\begin{lemma}[Price of detecting a proper quotient]
+\label{ex:opquotprice}
+Let $\mathcal A$ be a unital $k$-transitive
+algebra on one infinite-dimensional Hilbert
+space, $k\ge1$. Every nonzero two-sided ideal
+$\mathcal J$ is itself $k$-transitive. Thus
+a nonzero functional on $\mathcal A$ vanishing
+on $\mathcal J$ needs at least $k+1$ vector
+pairings if it is to be read by a finite
+trace test.
+\end{lemma}
+\begin{proof}
+For an independent input tuple $x$ of length
+$k$, the closure of $\mathcal J x$ contains
+$(\operatorname{im}B)^k$ for each
+$B\in\mathcal J$. Indeed first use all of
+$\mathcal A$ on $x$, then apply $B$.
+The span of the images is dense by one-place
+transitivity and left ideal stability. Since
+the orbit under the ideal is linear, this
+proves the first assertion. The second is
+the finite-rank test of Section
+\ref{ex:opnecessity} applied to the ideal.
+\end{proof}
+
+\begin{proposition}[A scalar observation of minimum length]
+\label{ex:opscalar}
+For every $m\ge2$ there are a separable
+infinite-dimensional Hilbert space $K$,
+a weak operator closed unital algebra
+$\mathcal P\subseteq B(K)$ and a character
+$\chi:\mathcal P\to\mathbb C$ with kernel
+$\mathcal J$ satisfying the following.
+\begin{enumerate}
+\item Both $\mathcal J$ and $\mathcal P$
+are $(m-1)$-transitive. For either, the
+affirmative specifications are exactly those
+embedding in the rectangular arrays of the
+line of $I_m$.
+\item There is an orthonormal family
+$e_{\alpha j}$, $\alpha\ge1$, $1\le j\le m$,
+with
+\[
+        \frac1m\sum_{j=1}^m
+               \langle T e_{\alpha j},e_{\beta j}\rangle
+                     =\delta_{\alpha\beta}\chi(T)
+                               \qquad(T\in\mathcal P).
+ \tag{JO80}\label{ex:opcharacter}
+\]
+In particular $\chi$ is weak operator continuous
+and contractive, and exactly $m$ vector
+pairings are necessary and sufficient to
+read it.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Use one label of size $m$ and the line of
+$I_m$ in the finite construction. We change
+the orthogonality requirement to
+\[
+                   E^{\oplus m} R\perp S
+ \tag{JO81}\label{ex:opidealorth}
+\]
+where the left side denotes the tuple images
+under individual members of the stage algebra.
+Retain the two invariances and separate
+independences. On $K_1=\mathbb C^m$ start
+$R=S$ as the line of the tuple of standard
+basis vectors, with zero stage algebra.
+Thus the trace of a generator of $D$ need
+no longer vanish, although $E\subseteq D^\perp$.
+
+Here is the verification of the changed step.
+Use the full graphs of Section
+\ref{ex:opbranch} for a single label with
+$G=\mathbb C$, $f=1$. On the plus side add
+the graph on all of $S^\perp$ to $R$, and
+on the minus side the graph on all of
+$R^\perp$ to $S$. The old $R$ is not assumed
+to be in $S^\perp$. Independence still follows
+by reading the padding first. The diagonal
+lifts preserve both required spaces.
+On the plus side the old action takes $R$
+into $S^\perp$ by \eqref{ex:opidealorth},
+and preserves $S^\perp$ by adjoint invariance.
+The dual statement holds at minus.
+To the two invariances for the cross map
+$L$ in \eqref{ex:optriangle} add explicitly
+\[
+                    L^{\oplus m} R^-\perp S^+ .
+\]
+This condition is preserved by left and
+right composition with the diagonal lifts,
+since $S^+$ and $R^-$ have the indicated
+invariances. The cross extension of a
+contraction $T\in D^\perp$ still works.
+The old part of its image on $R^-$ is
+$T^{\oplus m} R\subseteq S^\perp$, and
+$S^+$ is unpadded. Use the two full graphs
+for the rest. This proves both step estimates
+and \eqref{ex:opidealorth}.
+
+Take $\mathcal J$ to be the weak operator
+closure of the increasing union \emph{without}
+adjoining the identity. All required equations
+persist by \eqref{ex:opidealorth}. The proof
+of Proposition~\ref{ex:opomit} excludes
+every specification failing the finite array
+test by the compact exhaustion for a single
+label. It uses $D^\perp$, separate independence,
+the two step estimates and persistent equations,
+all just verified. No vanishing on the identity
+is required for that argument. Thus $\mathcal J$
+is $(m-1)$-transitive.
+
+At each step the original tuple on every
+preserved slot is copied on both old slots
+in both $R$ and $S$. There are arbitrarily
+many copies with all the individual entries
+orthonormal. We may keep the previously
+chosen ones. Indeed replace the two copies
+of each by their normalized sum and difference.
+The sum is the old embedding and the difference
+adds a new orthogonal tuple. This gives the
+infinite family in the assertion, with left
+side of \eqref{ex:opcharacter} zero throughout
+$\mathcal J$.
+
+Consequently $\mathcal P=\mathcal J+\mathbb C1$
+is a direct sum of vector spaces and is weak
+operator closed, since the scalar coefficient
+is read continuously by any one of the
+diagonal tests. Projection onto this coefficient
+is multiplicative. This proves
+\eqref{ex:opcharacter}. With $\alpha\ne\beta$
+the same test gives the required equation
+of rank $m$ even for $\mathcal P$. By
+composition all its array consequences hold,
+and there can be no more affirmative
+specifications than for $\mathcal J$.
+Lemma~\ref{ex:opquotprice} proves minimality.
+\end{proof}
+
+There is also a visible cost to the scalar
+observation in the complete record. Use
+$e_{1j},e_{2j}$ at both ends. The entire space
+of equations for $\mathcal J$ on these frames
+is $\operatorname{Mat}_2(\mathbb C)\otimes I_m$
+by \eqref{ex:opcompression} applied to the
+nonunital construction. For $\mathcal P$
+it is the three-dimensional subspace
+$\{B\otimes I_m:\operatorname{tr}B=0\}$.
+This space contains an invertible member
+but cannot be induced from one array of
+$I_m$ by \eqref{ex:opnormalfull}. Thus the
+absence of finite-dimensional observations
+in Theorem~\ref{ex:opindependence} has
+consequences even on the support of two
+placements of a single equation.
+

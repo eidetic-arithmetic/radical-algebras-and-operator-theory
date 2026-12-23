@@ -1,0 +1,140 @@
+\section{The least price of carrying}
+\label{ex:sidigits}
+
+There is a version of the construction in which
+one parameter suffices at each step. We can then
+ask what exponent is forced on the new generator
+by all the other products. Here we keep a raw
+power basis at each stage. A generator inherited
+from an earlier stage need not be the first vector
+of this basis.
+
+Write $D=d+1$. The powers of $t$ of degrees
+$1,\ldots,D^2-1$ occupy the places
+\[
+          (i,j)\longleftrightarrow i+Dj,\qquad
+   0\le i,j\le d,\quad i+j>0.
+\]
+A positive weight $w_k$ means that the raw power
+$t^k$ is $w_k$ times a normalized coordinate vector.
+For an input pair of degrees $k,l$ the nonzero
+structure constant, if present, is
+$w_{k+l}/(w_k w_l)$. Give each place a fixed
+positive weight times $\rho^{e(i,j)}$, where
+$0<\rho<1$. The exponents can be real.
+
+Require $e(1,0)=0$. For products within either
+axis that stay on that axis without a carry,
+require the exponents to add. For \emph{every}
+other nonzero product require the output exponent
+to exceed the sum of the input exponents by at
+least one. These are precisely the requirements
+on the orders in $\rho$ for keeping the two old
+tables and suppressing the other entries to
+$O(\rho)$, among such monomial weights.
+
+\begin{proposition}[Least exponents]
+\label{ex:sileast}
+The componentwise least solution is given by
+\[
+ e(i,j)=(2d-1)j+
+ \begin{cases}
+    i+j-1 & i,j>0,\\
+    0 & ij=0 .
+ \end{cases}
+\]
+\end{proposition}
+\begin{proof}
+Write $H=e(0,1)$. The axes have prices $0$ and
+$Hj$. Starting with $(1,0)(0,1)$, then adding
+one generator at a time, forces
+$e(i,j)\ge Hj+i+j-1$ for $i,j>0$. For $d\ge2$,
+multiply $(d,d-1)$ by $(1,0)$. The result is
+$(0,d)$. Thus
+\[
+         dH\ge(d-1)H+2d-2+1 .
+\]
+For $d=1$ the square of $(1,0)$ gives $H\ge1$.
+
+For sufficiency put $H=2d-1$ and write $c(i,j)$
+for the term after $Hj$. Each input contributes
+at most its digit sum less one to $c$. Denote the
+sum of all four input digits by $s$. Without a
+carry a mixed output contributes $s-1$, against
+at most $s-2$ at the inputs. An unmixed output
+without a carry is exactly an old table entry.
+
+With a carry the new digit sum is $s-d$ and
+the $Hj$ term gains $H$. If the output is mixed
+the total gain is at least $H+1-d\ge1$.
+If the output is unmixed its first digit is zero
+and $s-d\le d$. The gain is at least
+$H-(s-2)\ge1$. This also proves sufficiency for
+any larger $H$.
+\end{proof}
+
+\paragraph{The construction in these coordinates.}
+In the primary norm take as fixed weights on the
+two axes the old secondary and primary weights,
+in this order, and take one on mixed places.
+In the secondary norm use the third and old
+secondary weights on the axes and $1/2$ on
+mixed places. One may take $\eta^{2i-1}$ in
+degree $i$ for the third weight. The normalized
+nonzero product entries there are exactly $\eta$.
+
+In normalized primary coordinates let $Q$ be the
+diagonal matrix of old secondary weights divided
+by primary weights. Put $Jz=(Qz,z,0)$ and
+$Uz=(0,z,0)$. The raw generator for the enlarged
+power basis is $t$. The second axis is the old
+variable represented by $\rho^{-H}t^D$.
+Multiplication within each retained table is
+exact, and every other entry is $O(\rho)$ in
+both norms. Entrywise bounds suffice. For $N$
+places an error at most $\alpha$ in each entry
+gives bilinear error at most $N^2\alpha$ in
+the sup norm. The same bound holds on the
+injective tensor ball of Section~\ref{ex:siinjective}.
+
+The order $2d-1$ concerns a specified cost model.
+It is forced by one carry after many mixed
+multiplications. Testing the two generators alone
+would have suggested just the first mixed price.
+No lower bound for arbitrary changes of basis
+follows from this calculation.
+
+\paragraph{A check of the infinite argument.}
+The source directory \texttt{formal/} contains a
+Lean 4.36 proof with Mathlib. The theorem
+\texttt{EideticIdeal.exists\_transitive\_product}
+asserts existence of an infinite-dimensional
+complete complex normed space with a contractive
+commutative associative continuous bilinear
+multiplication. Multiplication by every nonzero
+point is injective with dense range. Every closed
+set stable under multiplication and containing a
+nonzero point is the whole space. Every continuous
+multiplicative linear functional is zero.
+
+The theorem
+\texttt{EideticIdeal.exists\_radical\_simple}
+states the result using Mathlib's nonunital
+commutative normed rings and two-sided ideals.
+It includes quasiregularity of every element and
+the conclusion that the quasispectrum is $\{0\}$
+and the spectral radius is zero. This last step
+uses the classical character theorem applied to
+the unitization with the sum norm.
+
+The proof builds the finite algebras using the
+digit calculation with $H=4d+1$. Downward
+elimination from the highest degree proves the
+division assertion. It builds the completed space
+as the closure of the finite stages in the bounded
+product of their spaces of observations. It uses
+the residual proof of Section~\ref{ex:sidirect}.
+The theorem has no tower or approximation hypothesis.
+It does not include the sharp exponent, the
+identification with $c_0$, a common generator,
+or the refinements below.

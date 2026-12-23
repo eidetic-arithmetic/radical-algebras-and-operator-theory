@@ -1,0 +1,3 @@
+7680 rational comparisons with zero, one and two carries, including cancelling leading corrections.
+Restoring the earlier scales never needs the inverse of the current scale.
+The comparison estimate is finite. The choice of lengths and the limit require Theorem 22.1.

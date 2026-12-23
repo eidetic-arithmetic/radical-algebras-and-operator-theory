@@ -1,0 +1,175 @@
+\section{One realization of the whole list}
+\label{ex:mmlist}
+
+We can now prove Theorem~\ref{ex:mmcountable}.
+A point requiring care for an infinite list
+is that a basis over analytic germs can change
+at every step. No limiting choice of basis
+will be made.
+
+\begin{proof}[Proof of sufficiency in Theorem~\ref{ex:mmcountable}]
+If every record is zero take any of the
+previous transitive examples with every
+$f_a=0$. Otherwise put a nonzero record
+first, and repeat records if a finite list
+is to be used indefinitely. For the first
+$n$ records let $\nu_1,\ldots,\nu_s$ be
+a basis of their module. It exists since
+the module is finitely generated and
+torsion-free over the discrete valuation
+ring $\mathcal O$. Write
+\[
+                    m^a=\sum_{b=1}^s p_{ab}\nu_b,
+                    \qquad p_{ab}\in\mathcal O,\quad a\le n .
+ \tag{M34}\label{ex:mmbasis}
+\]
+These records and germs are chosen before
+selecting the current dimension.
+
+\paragraph{Marks determined by the input.}
+In any cyclic block $(K_d,t_d,x_d)$ define
+a reading $f_{m,d}$ for \emph{every} record
+$m$ by
+\[
+         f_{m,d}(p(t_d)x_d)=\sum_{i<d} m_i p_i,
+                                 \qquad\deg p<d .
+\]
+The admissible families now carry the same
+condition \eqref{ex:mmcoef} and bound on
+$x_d$ as before, but are available for all
+sufficiently large $d$, with no condition
+on the last moment until $d$ is chosen.
+Indeed the initial family was defined for
+all $d$, and in the production of the next
+family the last moment of the \emph{output}
+was used only to retain dimensions for
+a subsequent step. The separation and
+coefficient estimates hold throughout the
+tail of dimensions.
+
+In such a family
+$\|f_{m,d}\|\le\sum_i |m_i| C^{i+1}$,
+uniformly for each fixed $m$.
+Moreover for every fixed germ $p$ and
+every $L>1$,
+\[
+           \|f_{p m,d}-f_{m,d} p(t_d)\|=o(L^{-d}).
+ \tag{M35}\label{ex:mmboundmark}
+\]
+In fact on a unit input $q(t_d)x_d$ the
+error is bounded by
+\[
+      \sum_{\substack{i<d,\ j\ge0\\ i+j\ge d}}
+                        C^{i+1}|p_j|\,|m_{i+j}|.
+\]
+The coefficient bound on $p$ is exponential
+and the tail of $m$ defeats every fixed
+exponential. The same calculation gives
+the uniform bound for the input marks above.
+
+\paragraph{Form the next family.}
+Use the radii and budgets in the proof of
+Theorem~\ref{ex:mmuniv}, taking $r$ also
+strictly inside the convergence radii of
+the finitely many $p_{ab}$. We may decrease
+$r$ further so that their Taylor series
+are absolutely summable with the weights
+$r^i$. Choose the old dimension $d$ as
+large as necessary with $(\nu_1)_{d-1}\ne0$.
+There are arbitrarily large such choices.
+The distinguished mark $f_{\nu_1,d}$ is
+therefore cyclic in the dual. All constants
+needed for the bounds on the finitely many
+other marks are uniform in $d$.
+
+Carry out Lemma~\ref{ex:mmchoose} with the
+$s$ simultaneous targets
+\[
+   \Psi_b(F)=\varphi_b(\pi F)+
+                 \sum_{i\ge d}(\nu_b)_i [z^i]F(z,0,0,0,0),
+    \qquad
+   \varphi_b=(f_{\nu_b,d},f_{\nu_b,d})/\sqrt2 .
+\]
+Use Corollary~\ref{ex:mmmanyinterp} for
+the two rounds. The first and second copy
+tests and the proof of the margin use only
+the distinguished channel. Each target
+has the required pure restriction, so all
+the approximation errors can still be chosen
+arbitrarily small. In the new quotient the
+induced readings are exactly $f_{\nu_b,D}$,
+since the new marked input is the class
+of one. The uniform bounds on the new
+coefficient estimates and the margin in
+Lemma~\ref{ex:mmchoose} are unchanged.
+
+\paragraph{Recover the old requests without losing their prices.}
+We give the comparison explicitly. If $F$
+is a minimum graph representative of a unit
+vector then $\|F\|_{\mathcal H}\le\eta^{-1}$.
+The reading $f_{\nu_b,D} p_{ab}(t_D)$ on
+this vector is exactly
+\[
+              (\Lambda_{\nu_b})_D\big((p_{ab} F)_h\big).
+\]
+Multiplication by $p_{ab}(z)$ is bounded on
+$\mathcal H$ by the chosen radius, and the
+identity follows by truncation. Also
+$\pi(p_{ab}F)$ is obtained by applying
+$p_{ab}(t_d)$ on both components of $\pi F$.
+Thus the same comparison as in
+Proposition~\ref{ex:mmadvance} gives
+\[
+  \| f_{\nu_b,D}p_{ab}(t_D)-
+                   f_{\nu_b,d}p_{ab}(t_d)\iota^*\|
+   \le C'\left(\eta+\eta^{-1}
+          \left(\sigma+\sum_{i\ge d}|(\nu_b)_i|r^{-i}\right)\right).
+ \tag{M36}\label{ex:mmoldrequests}
+\]
+For the projection error the norms of
+$f_{\nu_b,d}p_{ab}(t_d)$ are uniformly
+bounded by \eqref{ex:mmboundmark}. The
+constant $C'$ can therefore be fixed
+independently of $d$ and $D$ at this step.
+
+For any fixed exponential budget $A^{-d}$,
+take $\eta=(2A)^{-d}$ and $\sigma=\eta^2$
+as before. By \eqref{ex:mmbasis},
+\eqref{ex:mmboundmark} on the old family
+and \eqref{ex:mmoldrequests}, the sum of
+the comparison errors for each requested
+mark is $o(A^{-d})$. There is also the
+error in \eqref{ex:mmboundmark} for the
+\emph{new} family at dimension $D$. After
+$d$ and the graph have been fixed, this tends
+to zero with $D$, since the new family has
+its own uniform coefficient bound. Discard
+an initial finite set of $D$ to obtain
+\[
+             \|f_{m^a,D}-f_{m^a,d}\iota^*\|<A^{-d}
+                                     \qquad(a\le n)
+\]
+along with the earlier splitting, block
+and input bounds.
+
+Proceeding as in the proof of
+Theorem~\ref{ex:mmuniv} gives a transitive
+quasinilpotent contraction $T$ and one
+input $x$. For each fixed $a$ the marks
+$f_{m^a,d_n}$ converge in norm after
+orthogonal extension, since their changes
+are summable from stage $a$ onwards. Passing
+to the limit on every fixed power gives
+\eqref{ex:mmcommon}. The nonzero record
+ensures $x\ne0$.
+\end{proof}
+
+Thus the joint obstruction can be stated
+without reference to a norm on the as yet
+unknown space of states. The analytic shifts
+one is forced to admit by quasinilpotence
+already detect every impossible finite or
+countable request with one input. Passing
+to the adjoint gives the same criterion
+for one reading and varying inputs.
+

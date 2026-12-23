@@ -1,0 +1,173 @@
+\section{A graph quotient that also controls multiplication}
+\label{ex:trproduct}
+
+Use the nonunital algebra $E=R_d=t\mathbb C[t]/(t^{d+1})$
+with generator $a=t$. It is convenient here to
+denote its distinguished multiplication operator
+by $M_a$. It is a cyclic nilpotent on $E$ with
+cyclic vector $a$. An element $b$ of the
+unitization $E^\#$ acts on $E$ by $M_b$, so
+every polynomial in $M_a$ has this form.
+
+\begin{lemma}[Control on two variable inputs]
+\label{ex:trproductthm}
+Give $E$ finitely many norms $p$ and take
+$b_1,\ldots,b_k\in E^\#$. Choose
+$R_j>\max(1,\max_p\|M_{b_j}\|_p)$. Fix
+a nonconstant holomorphic germ $h$ with
+$h(0)=0$, rationally independent real times
+$\lambda_j$, an infinite set $N$ of positive integers,
+and fix an error $\delta>0$. There is a larger
+algebra $F=R_{D-1}$, decomposed linearly as
+$J E\oplus K$, with generator $Ja$, and a
+Hilbert norm $w$ on $K$. For each $p$ take
+one of the norms
+\[
+  p'(Jv+k)=
+       \max\{p(v),c_p w(k)\}
+       \quad\text{or}\quad
+       \big(p(v)^2+c_p^2 w(k)^2\big)^{1/2},
+ \tag{OT13}\label{ex:trprodmetric}
+\]
+with any fixed $c_p>0$. Write $P(Jv+k)=v$.
+Simultaneously in all these norms,
+\begin{enumerate}
+\item the product of $F$ differs in bilinear
+norm by less than $\delta$ from $(z,z')\mapsto
+J((Pz)(Pz'))$,
+\item for some arbitrarily late $n\in N$ the
+operators $U_j=\exp(n\lambda_j h(M_{Ja}))$
+on $F$ satisfy
+\[
+ \|U_j\|_{p'}<R_j+\delta,\qquad
+ \|U_jJ-JM_{b_j}\|+\|P U_j-M_{b_j}P\|<\delta
+ \tag{OT14}\label{ex:trprodclock}
+\]
+with the indicated old and new norms.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We detail the scales because putting a small
+norm on a large kernel without controlling its
+internal products would not suffice.
+
+\paragraph{The analytic algebra.}
+Use the norm \eqref{ex:trdisk} with its weight
+$(1+l)^s$ for total degree $l$ replaced by
+$(1+\theta l)^s$, where $s>(k+1)/2$ and
+$\theta>0$ is fixed small. This is an equivalent
+Hilbert norm for each fixed $\theta$. Multiply
+the whole norm by a large $L$ and call it $w$.
+We have
+\begin{align}
+     w(u_j F)&\le R_j(1+\theta)^s w(F),\notag\\
+     w(FG)&\le (C/L)\, w(F)w(G).
+ \tag{OT15}\label{ex:trconvolution}
+\end{align}
+The first inequality follows from the weight
+ratios. For the second, absorb the geometric
+weights into the coefficients. At a convolution
+of degrees $i,l$ the output weight is bounded
+by $2^s((1+\theta i)^s+(1+\theta l)^s)$.
+Use the $\ell^1$ by $\ell^2$ convolution bound
+twice. The unweighted $\ell^1$ norm is controlled
+by the weighted $\ell^2$ norm since the squared
+reciprocal weights are summable on all
+multi-indices. This $C$ is independent of
+$r,L$. In this proof $F,G$ in function expressions
+denote analytic functions.
+
+Restrict to the ideal $\mathcal H_0$ of functions
+vanishing at $(0,1,\ldots,1)$. Define
+\[
+ \begin{split}
+     \chi F&=F(0,b_1,\ldots,b_k)\in E^\#,\\
+     \pi F&=F(a,b_1,\ldots,b_k)-\chi F\in E.
+ \end{split}
+\]
+All evaluations at these algebra elements are
+finite Taylor evaluations at their scalar parts,
+since the ideal $E$ is nilpotent. The scalar
+part of $b_j$ is an eigenvalue of $M_{b_j}$,
+so its modulus is less than $R_j$. Thus the
+evaluations are bounded. Moreover
+$\|\chi F\|\le C' w(F)/L$ in any fixed norm
+on $E^\#$ independently of $r$, since only
+$x$-degree zero occurs. We have exactly
+\begin{align}
+    \pi(u_j F)&=b_j\pi F,\notag\\
+    \pi(FG)&=(\pi F)(\pi G)+(\chi F)(\pi G)
+                                    +(\chi G)(\pi F).
+ \tag{OT16}\label{ex:trpieq}
+\end{align}
+The linear section $J_0$ sending $a^i$ to $x^i$
+has $\pi J_0=1$. With $L$ fixed we can make
+$w(J_0 v)\le\eta p(v)$ in all old norms by
+taking $r$ small, for any $\eta>0$.
+
+\paragraph{Making the section exact in the quotient.}
+Use the quotient of $\mathcal H_0$ by
+$I_{n,D}$, which lies in $\mathcal H_0$.
+Under $L_{n,D}$ this quotient is $R_{D-1}$,
+and multiplication by $u_j$ becomes $U_j$.
+Take $D>d+1$. Use the quotient Hilbert norm
+$w$, write bars for images, and set
+$Jv=\overline{J_0v}$. Thus $Ja=\bar x$.
+By Lemma~\ref{ex:trkeep}, for all sufficiently
+late allowed $n$ and then large $D$ there is
+a linear $P$ to $E$ satisfying
+\[
+          PJ=1,\qquad
+          p(P\bar F-\pi F)\le\eta w(F)
+                            \quad(F\in\mathcal H_0).
+ \tag{OT17}\label{ex:trapproxpi}
+\]
+Indeed first use $\pi$ of the perpendicular
+representative. The error is bounded by the
+norm of $\pi$ restricted to the discarded
+subspace times $w(F)$. The resulting map $P_0$
+satisfies $P_0 J\to1$ as this error tends to zero.
+Replace it by $(P_0 J)^{-1}P_0$. For this choice
+$r,L$ and the norm of $\pi$ are already fixed,
+so the corrected error can still be made
+arbitrarily small. Use $K=\ker P$ in
+\eqref{ex:trprodmetric}.
+
+\paragraph{Checking uniformity.}
+The following estimates use constants depending
+on the old data, $\theta$, the chosen radii
+$R_j$ and the factors $c_p$, independent of
+$L,r,n,D$ for $L\ge1$, $\eta\le1$.
+Take $z=Jv+k$ in the $p'$ unit ball.
+Then $w(z)\le\eta+1/c_p$. Take its minimum
+$w$-norm representative $F$. By
+\eqref{ex:trapproxpi}, $\pi F=v+O(\eta)$.
+For another such input $z'$ with representative
+$G$ one gets
+\[
+     w(zz')=O(1/L),\qquad
+     P(zz')=vv'+O(\eta+1/L)
+\]
+by \eqref{ex:trconvolution}--\eqref{ex:trapproxpi},
+using $v'=Pz'$. Hence
+$w(zz'-JP(zz'))=O(1/L+\eta)$.
+This proves the product estimate.
+
+Likewise $P U_j z=b_j v+O(\eta)$, and
+\[
+ w(U_j z-J P U_j z)\le
+          R_j(1+\theta)^s w(k)+O(\eta)
+\]
+by applying \eqref{ex:trconvolution} in the
+quotient and using $w(Jv)\le\eta p(v)$.
+At $k=0$ these are the two required estimates
+on old inputs. The estimate on $P U_j$ already
+holds on all inputs. For the whole operator
+take the maximum or the Euclidean norm of
+the two output bounds. This gives at most
+$R_j(1+\theta)^s+O(\eta)$. Choose $\theta$
+first, then $L$ sufficiently large and $\eta$
+sufficiently small, then $r$, then $n,D$ as
+above. This proves \eqref{ex:trprodclock}.
+\end{proof}

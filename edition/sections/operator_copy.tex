@@ -1,0 +1,185 @@
+\section{When a choice can be copied}
+\label{ex:opcopy}
+
+There is a limit to what a catalogue can be,
+before we ask for any closure of the acts
+under composition. We will take the next
+question from that limit.
+
+\begin{proposition}[The descriptive upper bound]
+\label{ex:opdescriptive}
+For \emph{any} set of bounded operators on
+a separable Hilbert space the catalogue of
+Theorem~\ref{ex:opcatalogue}, read in the
+ordered coordinates $\Omega$, is analytic.
+\end{proposition}
+\begin{proof}
+Use the classical notion of analytic subset of
+a Polish space, equivalently the projection of
+a closed subset of the product with Baire space
+$\mathbb N^{\mathbb N}$ \cite{ex:opkechris}.
+Take as extra variables the two independent
+lists of vectors. These range over an open
+subset of a finite power of a separable Hilbert
+space, hence a Polish space. All equations
+\eqref{ex:opjoint} for the continuous choice
+of coefficient basis are closed conditions
+on this product, even in arbitrary intersection.
+Project to the parameters.
+\end{proof}
+
+Is every analytic catalogue possible?
+There can now be a further infinite sequence
+attached to a configuration, required to
+exist but never given to the observer.
+Using a countable union of compact sets
+would exclude some of the possibilities,
+even some Borel ones. We need to make the
+\emph{same} sequence answer the demands at
+both ends. First we give an instrument for
+doing this, independently of the operator
+algebras.
+
+\subsection{A bounded linear operation}
+
+Use a rooted tree of finite strings with
+countable branching, including the empty
+string $o$. In the complex Hilbert space
+with orthonormal basis $e_s$ indexed by
+the strings, put
+\[
+     f(x)=\sum_{d\ge0}w_d e_{x|d},\qquad
+       w_0=1,\quad w_d>0,\quad \sum_d w_d^2<\infty
+ \tag{JO33}\label{ex:opword}
+\]
+for an infinite path $x$. The vector has
+the same norm on every path. Write
+$\varepsilon=e_o^*$ for the root coordinate.
+There is a bounded linear $\Delta$ taking
+$f(x)$ to $f(x)\otimes f(x)$. With $r<s$
+meaning strict prefix, use
+\[
+     \Delta e_s=w_{|s|}e_s\otimes e_s+
+          \sum_{r<s} w_{|r|}
+                  (e_s\otimes e_r+e_r\otimes e_s).
+ \tag{JO34}\label{ex:opdelta}
+\]
+These images are orthogonal for distinct $s$
+and have norms at most $\sqrt2\,\|w\|_2$.
+Reading either root in the result recovers
+the argument. Reading the second tensor
+factor at $s$ and dividing by $w_{|s|}$ gives
+a bounded multiplier for the question whether
+the path extends $s$. This construction uses
+nonorthogonal vectors. No isometry is asserted.
+
+Use also finite products of such trees, taking
+the tensor products of the vectors, maps
+and root readings, reordering tensor positions
+as needed. Denote the resulting Hilbert space
+by $G$ and the product vector by $f(x)$ again.
+Write $b=\|f(x)\|$. For every joint prefix
+$s$ of fixed depth $d$ there is a multiplier
+$M_s$ taking $f(x)$ to itself if $s<x$, and to
+zero otherwise. Its norm is bounded in terms
+of the trees, weights and depth alone.
+
+One tree will use all natural numbers and
+weights $2^{-d}$. Each remaining tree uses
+bits and weights $2^{-d/4}$. On a bit tree
+the value
+\[
+                           \sum_{d\ge1}2^{-d}x_d
+\]
+is also available as a bounded multiplier.
+In \eqref{ex:opdelta} read the second factor
+by summing over the depth-$d$ strings with
+last bit one and dividing by $w_d$. The
+norm cost of this reading is at most
+$2^{d/2}2^{d/4}$. Multiplication by $2^{-d}$
+makes the costs summable. We will use this
+even when the original parameter domain has
+unbounded coordinates.
+
+\subsection{Recognizing the choice}
+
+Here and below all tensor products of Hilbert
+spaces use the Hilbert norm. We write $\simeq$
+for difference tending to zero along a sequence,
+specifying another norm when needed. Coordinates
+are taken in the indicated real bases, so the
+sum of squares below uses \emph{no} complex
+conjugations.
+
+\begin{lemma}[Recognizing a path]
+\label{ex:oppath}
+Suppose $\psi$ varies along a bounded sequence
+in $G$ and
+\[
+          \varepsilon\psi\simeq1,\qquad
+          \Delta\psi\simeq\psi\otimes\psi .
+ \tag{JO35}\label{ex:opgrouplike}
+\]
+For each tree let $\psi'$ denote the result
+of reading the roots in every other tree.
+Suppose for every fixed depth $d$ in that tree
+\[
+                        \sum_{|s|=d}(\psi'_s)^2\simeq w_d^2 .
+ \tag{JO36}\label{ex:opmass}
+\]
+If $\psi$ lies at distance tending to zero
+from the closed span of $\{f(x):x\in B\}$
+for a set $B$ of joint paths, then some
+$x$ varying in $B$ gives $\psi\simeq f(x)$.
+\end{lemma}
+\begin{proof}
+Use the two separate root identities after
+\eqref{ex:opdelta}. Reading roots in complementary
+sets of trees on the two sides of
+\eqref{ex:opgrouplike} shows that $\psi$ is
+asymptotic to the tensor product of its two
+corresponding marginals. Repeating this and
+taking roots on both sides for omitted trees
+reduces the calculation to one tree.
+
+Within depth $d$ the tensor $\psi'\otimes\psi'$
+differs by $o(1)$ from the diagonal tensor
+with entries $w_d\psi'_s$. Consequently
+\[
+             \left(\sum_{|s|=d}|\psi'_s|^2\right)^2
+                           -\sum_{|s|=d}|\psi'_s|^4
+                      \longrightarrow0.
+\]
+The first sum inside parentheses stays bounded
+below by \eqref{ex:opmass}. Thus a largest
+coordinate carries all but $o(1)$ of the
+squared norm on this level. Its own equation
+forces it to tend to $w_d$. For any fixed
+finite list of successive levels these choices
+are eventually nested, by the entries of
+\eqref{ex:opdelta} between different levels.
+
+The high levels cannot carry additional mass.
+Indeed the projection of $\Delta$ to levels
+$\ge D$ in both factors has norm at most
+$\sqrt{2\sum_{d\ge D} w_d^2}$, again by
+orthogonality. Apply \eqref{ex:opgrouplike}
+to the marginal to bound the squared norm of
+its tail. For any fixed $D$ the chosen joint
+prefix at that depth must eventually occur
+in $B$. Otherwise its coordinate, bounded
+away from zero, would vanish on the whole
+closed span in the hypothesis. First take
+$D$ large and then complete that prefix
+arbitrarily in $B$. This proves distance
+tending to zero as claimed.
+\end{proof}
+
+The further requirement \eqref{ex:opmass}
+has content. On the infinitely branching tree,
+even the root vector obeys
+\eqref{ex:opgrouplike}. It gives back one
+copy of itself whenever we ask for two.
+It supplies no next letter. The test which
+distinguishes the two cases will be a trace.
+

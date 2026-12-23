@@ -1,0 +1,89 @@
+\section{Every state as a means of reaching the others}
+\label{ex:siproblem}
+
+Give the states a multiplication. An act of
+composition $x\mapsto vx$ then takes its name
+from one of the states. Require two things
+of every $v\ne0$. Any state can be approached
+arbitrarily closely by this act, with an
+appropriate choice of input. Any distinction
+between inputs survives the act.
+
+In a commutative associative algebra with
+continuous multiplication these requirements
+are surprisingly close. Suppose the first
+holds. If $vx=0$ with $v\ne0$, then $x$
+annihilates the dense set $vA$ and hence all
+of $A$. The first requirement applied to $x$
+forces $x=0$ as soon as $A\ne0$.
+The same use of associativity which lets an
+act reach the whole makes it distinguish every
+pair. What can it cost to approach the whole?
+
+\begin{theorem}[Every nonzero multiplier from the algebra]
+\label{ex:simain}
+There exists an infinite-dimensional complex
+commutative associative Banach algebra $A$
+with the following properties.
+\begin{enumerate}
+\item As a Banach space $A$ is isomorphic to $c_0$.
+There is $a\in A$ whose positive powers have dense
+linear span.
+\item For every $0\ne v\in A$, $M_v:x\mapsto vx$
+is one-to-one with dense range.
+\item The only closed ideals of $A$ are $0$ and
+$A$, and $A$ is radical. Every $M_v$ is
+quasinilpotent. The operator $M_a$ has no
+nontrivial closed invariant subspace.
+\end{enumerate}
+\end{theorem}
+
+The second assertion gives the ideal assertion
+immediately. A nonzero character would have a
+closed kernel of codimension one by the usual
+character theorem. Thus there is none. In the
+unitization the only character is the scalar
+projection. By commutative Banach algebra theory
+$A$ is radical and $\|v^n\|^{1/n}\to0$. This
+also bounds $\|M_v^n\|^{1/n}$ from above.
+Invariance under $M_a$ implies invariance
+under all the $M_v$ by the first assertion.
+This proves the deductions in item 3. We give
+the construction for items 1 and 2 below.
+
+\paragraph{The question being answered.}
+This is the closed ideal problem as posed in
+\cite[pp.~153--154]{ex:sird}, also the radical
+algebra question of \cite{ex:sidales}
+(Question 2.2.A, p.~182, as cited in
+\cite{ex:sitylli}). Topological simplicity here
+includes $A^2\ne0$. Algebraic simplicity would
+be a different demand. For example $v\notin vA$
+when $v\ne0$, since $1-x$ is invertible in
+the unitization for every $x\in A$.
+
+\paragraph{What has to change in the means.}
+Making a radical algebra act transitively on
+a space leaves open the question whether it acts
+transitively on \emph{itself}. A recipe for
+operators on a module may use words with very
+large coefficients to separate a vector and a
+functional. To move the module inside the algebra
+one must control a whole bilinear product on the
+larger space, including two newly added vectors.
+
+We learned the use of two ends of a finite
+approximation, and the propagation of a test
+between them, from the recent invariant subspace
+work of Claude \cite{ex:opclaude}. Compare the
+related problems of the commutant in
+\cite{ex:opopen} and of grading the generated
+algebra in \cite{ex:itsendall}. We give an
+independent proof here. No theorem about invariant
+subspaces is used. The crucial device is to keep a
+second, weaker norm under which the same algebra
+can multiply. It enables the state to be
+represented at both ends isometrically in the
+direct sum while a continuous functional must
+eventually concentrate at one end.
+

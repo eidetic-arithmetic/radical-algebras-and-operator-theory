@@ -1,0 +1,439 @@
+\section{A continuum of demands on one separable space}
+\label{ex:opcontinuum}
+
+The construction so far has introduced one
+fresh tuple per original specification. A
+separable space cannot supply an uncountable
+orthonormal family. We can instead ask the
+work already done for one specification to
+serve also for nearby ones. The issue is
+whether this can be done with sufficient
+uniformity to keep the unintended answers
+out.
+
+Use the configurations of Theorem
+\ref{ex:opcatalogue}. To put a topology on
+their parameters order the points and send
+the first $t+1$ to the coordinate forms and
+their sum. Scale the remaining representatives
+to have first coefficient one. These choices
+are possible and the resulting list is unique
+by general position. The parameter domain
+$\Omega$ is open in
+$\mathbb C^{(t-1)(k-t-1)}$ by the nonvanishing
+of the required minors. Permuting the $k$
+points and normalizing again acts continuously,
+as is seen by inverting the relevant matrices.
+The equivalence classes are the orbits of
+this finite action.
+
+\begin{theorem}[Countable unions of compact catalogues]
+\label{ex:opcompactcatalogue}
+In Theorem~\ref{ex:opcatalogue} one can
+prescribe exactly any catalogue whose inverse
+image in $\Omega$ is a countable union of
+compact sets. This includes arbitrary relatively
+closed or open catalogues. The same rank record
+and the same two-letter conclusion hold.
+\end{theorem}
+
+\subsection{The cost of making one neighbouring choice}
+
+Work on one sort. At a finite stage let a
+specification have ordered basis
+$C^1,\ldots,C^h$ of matrices of size $a\times b$.
+Write elements of its two tuple spaces
+as matrices $X,Y$ of $a,b$ columns respectively.
+Suppose $D^1,\ldots,D^h$ is another ordered
+basis of a possibly different specification,
+in a fixed compact family of independent
+lists of these sizes. Write
+$\lambda=\max_j\|C^j-D^j\|$. There is a linear
+map on the coefficient matrices
+\[
+             \Phi(F)=F+\sum_l B_l F G_l^*,
+                        \qquad \Phi(D^j)=C^j,
+ \tag{JO28}\label{ex:opcorrection}
+\]
+where there are at most $a^2 b^2$ terms and
+$\|B_l\|,\|G_l\|\le c\sqrt{\lambda}$ with
+$c$ uniform on the compact family. Indeed
+take the linear correction sending each $D^j$
+to the difference and zero on the orthogonal
+complement of their span. The inverse basis
+maps on the spans are uniformly bounded by
+compactness. Expand the correction in elementary
+maps $F\mapsto E_{uv} F E_{rs}$ and split
+each coefficient between the two factors.
+
+\begin{lemma}[Sharing the old performance]
+\label{ex:opneighbour}
+Let $E_0^{b_0}=0$ for the old algebra $E_0$. Given
+$0<\delta,\tau<1$, a finite number of
+neighbouring specifications as above can be
+adjoined while preserving the old space and
+its action exactly, provided each $\lambda$
+is sufficiently small. On the new summands
+the acts have norm at most $\delta$ times
+the original norm. The new tuple spaces are
+images of the parent tuple spaces by maps
+differing from inclusion by at most $\tau$
+in operator norm. All separate independences
+persist. The allowed closeness depends only
+on $\delta,\tau,b_0$, the coefficient sizes
+and the compact family, independently of
+the dimension of the old Hilbert space and
+the number of neighbours.
+\end{lemma}
+\begin{proof}
+Use the orthogonal layers of the powers
+filtration in the old Hilbert norm. If $E_0^{b_0}=0$,
+there are at most $b_0$ layers. Let $L$ be
+multiplication by $s^j$ on the $j$th layer,
+starting at zero, with $s=\delta/(2b_0)$.
+Then
+\[
+   \|L\|\le1,\qquad \|L^{-1}\|\le s^{1-b_0},
+       \qquad\|L A L^{-1}\|\le\delta\|A\|
+                             \quad(A\in E_0).
+ \tag{JO29}\label{ex:opsmall}
+\]
+Indeed each block of the conjugated matrix
+has norm at most $s\|A\|$, and a block matrix
+of this length has norm at most $b_0$ times
+the largest block norm.
+
+For each new specification provide its own
+copies of the old space, one per term of
+\eqref{ex:opcorrection} and two more. On
+all these copies use $L A L^{-1}$. Map the
+old tuples to
+\[
+ \begin{split}
+         X'&=(X,\ (L X B_l)_l,\ u L X,\ 0),\\
+         Y'&=(Y,\ ((L^{-1})^* Y G_l)_l,\ 0,\ u(L^{-1})^*Y),
+ \end{split}
+ \tag{JO30}\label{ex:opchildren}
+\]
+displaying the components in the orthogonal
+summands. Here $u>0$. The images are invariant
+under the enlarged algebra and its adjoint
+on their respective sides by cancellation of
+the changes of coordinates. Contracting with
+$D^j$ gives exactly the old contraction with
+$\Phi(D^j)=C^j$, by cyclicity of the trace.
+The two final copies give the required
+independence. Each new tuple has a private
+copy in which every old independent component
+has been transformed by one invertible map
+and a nonzero scalar.
+
+By \eqref{ex:opsmall} the changes of the tuple
+maps have norms at most
+$s^{1-b_0}(a b c\sqrt{\lambda}+u)$ in the
+Hilbert norms on lists. Choose $\lambda$
+and $u$ accordingly. The full operator still
+has the original norm and the nilpotency bound
+is unchanged. The uniform estimate uses the
+maximum of the norms of the new actions and
+the separate bounds on each tuple map. Neither
+estimate sums over the number of specifications.
+\end{proof}
+
+\subsection{A rank bound before the number of choices is known}
+
+We will want a lower bound for detection at
+one stage \emph{before} deciding how many new
+specifications to attach there. Ordinary
+compactness on a fixed finite stage would
+give us the estimates in the wrong order.
+
+\begin{lemma}[Discarding all but finitely many contributions]
+\label{ex:opdiscard}
+Fix the old stage, finitely many parents and
+the parameters in Lemma~\ref{ex:opneighbour}.
+For each parent allow a compact set of possible
+children with the bounds of that lemma, using
+a fixed $u>0$ for that parent. Include all
+limits of the allowed correction matrices,
+which still obey \eqref{ex:opcorrection}.
+Form any finite list of children, with
+repetitions allowed, and write $\bar D$ for
+\eqref{ex:opstagearrays} after their attachment.
+
+Test a compact family of reduced specifications
+with $h$ basis matrices as in
+\eqref{ex:opbadlists}, with singular values of
+the injections in a fixed interval $[s,M]$,
+$s>0$. We may impose the closed angle bound
+of Lemma~\ref{ex:opangle} on the inputs
+relative to a fixed old subspace. Let $r$
+bound the ranks of the basis matrices.
+If no list in this test lies entirely in
+$\bar D$ for \emph{at most} $hr$ children,
+then for some $\mu>0$, independent of the
+number and choice of children, on each test
+list some basis position is detected with
+real part at least $\mu$ by a contraction in
+$\bar D^\perp$.
+\end{lemma}
+
+\begin{proof}
+By trace duality the maximum tested real
+part is distance in trace norm to $\bar D$.
+Suppose the assertion fails. Along a sequence
+there are test lists with all $Z^j$ at distance
+tending to zero from corresponding $W^j\in\bar D$.
+Write $W^j=W^j_0+\sum_d W^j_d$, separating
+the old summands from the individual children.
+Compress away the whole old space on both
+sides. What remains is block diagonal over
+$d$, with blocks $Q_d W^j_d Q_d$ on the
+private copies of child $d$. Moreover
+\[
+           \|W^j_d\|_1\le
+                      C\|Q_d W^j_d Q_d\|_1
+ \tag{JO31}\label{ex:opprivate}
+\]
+with $C$ independent of the list. Indeed on
+the private copies the two matrices of basis
+columns each have uniformly bounded left
+inverses. Use the last two entries of
+\eqref{ex:opchildren} and the fixed left
+inverses for each parent. Thus the full
+matrices of columns factor through their
+private restrictions with uniformly bounded
+operators. This proves \eqref{ex:opprivate}
+by the ideal property of trace norm.
+
+The compressed block diagonal is within
+$o(1)$ in trace norm of rank at most $r$.
+Hence the sum of singular values after the
+first $r$ tends to zero, by the classical
+best low rank approximation theorem in
+trace norm. The singular values of the sum
+here are just the pooled singular values of
+its separate blocks. Keep only the children
+contributing the first $r$, breaking ties
+arbitrarily, and take the union over $j$.
+There are at most $hr$ of them. By
+\eqref{ex:opprivate}, deleting all others
+changes even the \emph{uncompressed} matrices
+$W^j$ by $o(1)$ in trace norm.
+
+Project now to the old space and the retained
+copies, with projection $P$. The discarded
+parts of the two realizing injections $X,Y$
+also tend to zero. For instance
+$(1-P)X C^j Y^*=o(1)$ for all $j$ in operator
+norm. Use a right inverse of $Y^*$ of norm
+at most $1/s$. The horizontal concatenation
+of the $C^j$ likewise has a uniformly bounded
+right inverse by reduction and compactness.
+This gives $(1-P)X=o(1)$, and adjoints give
+the other assertion.
+
+After relabelling and passage to a subsequence
+the remaining space is fixed and finite
+dimensional. The parents are fixed, the new
+coefficient lists and their correction matrices
+converge, and the projected injections converge,
+retaining the singular value and angle bounds.
+The truncated $W^j$ belong in the limit to
+the resulting $\bar D$. For example use bases
+of the array spaces and observe that their
+images remain independent in the limit by
+\eqref{ex:opfree} and the private copies.
+So the limiting test lies entirely in that
+space. This contradicts the hypothesis on
+lists of length at most $hr$.
+\end{proof}
+
+
+\subsection{Choosing the order of the estimates}
+
+\begin{proof}[Proof of Theorem~\ref{ex:opcompactcatalogue}]
+Write the catalogue in the normalized coordinates
+as a union of compact sets $F_j$, including
+the finite permutation translates at each
+index. Empty sets are harmless. Use once again
+the two lines of $I_2,I_3$. At stage $j$
+start a finite list of representatives for
+$F_j$ on fresh coordinates. At every further
+stage refine the lists of representatives
+for each of the sets already introduced. Keep
+all previous specifications.
+
+More precisely, for each active $F_j$ retain
+a finite covering by compact pieces nested
+under refinement, one chosen point in each
+nonempty piece. Use the basis matrices obtained
+by evaluation of the linear forms on the
+coordinate vectors. By compactness one can
+make the oscillation of this list as small as
+desired on the pieces, and make their diameters
+at most $1/n$ at stage $n$. For example take
+finite covers by small closed balls and intersect
+with each parent. Each representative at the
+next level will be attached to the preceding
+representative of its piece using Lemma
+\ref{ex:opneighbour}. We use the entire parent
+tuple spaces at the time of attachment.
+
+Denote the successive spaces by
+\[
+             K_n\ \subseteq\ \bar K_n\
+                      \xrightarrow{\ J\ }\ K_{n+1}.
+ \tag{JO32}\label{ex:opbar}
+\]
+The first enlargement attaches the representatives
+of the next refinement of $F_1,\ldots,F_n$.
+The second is the two-ended extension of
+Lemma~\ref{ex:opstep} in the version for
+arrays, followed by the addition of the
+initial representatives for $F_{n+1}$ on
+fresh coordinates. We keep the padding bound
+of Lemma~\ref{ex:opangle} throughout and use
+positive $\tau_n$ with $\sum_n\tau_n<1/32$
+in the first enlargement.
+
+\paragraph{The exclusions.}
+For every $m$ exhaust
+$\Omega\setminus\bigcup_{j\le m}F_j$ by
+countably many compact families. This is
+possible because the complement is relatively
+open. Schedule the corresponding tests
+$L(P)$ with the closed angle bound $1/3$
+on inputs relative to $K_m$, using them at
+stages $n\ge m$. Schedule also the single
+rank-one test with no angle bound. Use finite
+initial segments eventually including each
+test at every stage, and the singular value
+bounds $[1/n,n]$ as in \eqref{ex:opbadlists}.
+
+None of these lists can lie entirely in
+$\bar D_n$, even if we attach arbitrary finite
+lists of children from the respective pieces.
+Here is the angle verification. For a family
+introduced at $t>m$, its initial representatives
+and their immediate children are supported on
+coordinates perpendicular to $K_m$ at $\bar K_t$.
+Thus they satisfy the first-step argument
+of Lemma~\ref{ex:opangle}. At $K_{t+1}$,
+every unit tuple from $K_m$ in the test
+arity projects on their respective test spaces
+with norm at least $1/2$. This estimate also
+holds for all their later enlargements.
+In passing from a parent to a child at stage
+$l>t$ we can lose at most $2\tau_l$ in this
+bound. Indeed use a unit vector attaining the
+old projection norm and normalize its image
+under \eqref{ex:opchildren}. This changes the
+vector by at most $2\tau_l$. Consequently
+even along an arbitrarily long descent the
+lower bound remains greater than $1/3$.
+By taking complementary projections and
+adjoints as in \eqref{ex:opanglelower}, each
+nonzero perpendicular tuple has relative
+distance greater than $1/3$ from the old
+space. The column argument therefore deletes
+all summands from families introduced after
+$m$. At the birth step itself it uses just
+the fresh coordinates. The proof of Theorem
+\ref{ex:opcatalogue} now excludes the proposed
+configuration from what remains. The single
+rank-one test is excluded by \eqref{ex:opstagearrays}.
+
+\paragraph{Choosing the precisions.}
+Let $h_n\ge1$ bound the list lengths in the
+tests for stage $n$. For detection on $\bar K_n$
+write $\mu_n\in(0,1]$ for a common lower
+bound on the tested real parts as before.
+Use
+\[
+        \delta_n=2^{-n-6}\min\bigl(\{1\}\cup
+                         \{\mu_l/(l h_l): l<n\}\bigr).
+\]
+Only earlier $\mu_l$ are needed here because
+a cross term at $l$ uses merging starting at
+$l+1$. At $K_n$ the nilpotency bound is
+$2^{n-1}$, independent of all choices of
+lists. Indeed the first arrow in
+\eqref{ex:opbar} leaves the bound unchanged
+and the second at most doubles it.
+
+Begin $K_n$ with all its pieces small enough
+in oscillation for Lemma~\ref{ex:opneighbour}
+with $\tau_n,\delta_n$. We can do this at
+$n=1$. Fix the allowed corrections and $u$
+for each parent, including compact closures
+and padding with zero terms to keep the
+number of copies per child fixed. Apply
+Lemma~\ref{ex:opdiscard} to the finitely
+many tests just described. We obtain $\mu_n$
+\emph{before choosing the refinement}.
+Thus $\delta_{n+1}$ is known. The nilpotency
+bound and the compact coefficient families
+now tell us by Lemma~\ref{ex:opneighbour}
+how small to make the pieces entering $K_{n+1}$.
+Make this finite refinement, attach the
+children at $\bar K_n$, then apply the
+second arrow with $\epsilon_n\le\mu_n/(32n)$
+and $\delta_n$. Choose also the initial
+pieces of $F_{n+1}$ with the required precision.
+This closes the induction.
+
+\paragraph{Propagation.}
+The branches for merging from $K_{n+1}$
+back to $K_n$ use $\sqrt2\,P_\pm$ to $\bar K_n$
+followed by projection onto $K_n$. The bounds
+\eqref{ex:opaveraging} still hold. To place
+two contractions from $K_n$ on the old slots,
+use their first enlargements and the independent
+diagonal lifts. The error is at most $\delta_n$.
+On the private copies this follows from
+\eqref{ex:opsmall}, on the separate padding
+summands from Lemma~\ref{ex:opstep}. These
+costs combine by taking a maximum. Thus
+\eqref{ex:opmerge} holds unchanged. For the
+single cross extraction at $n$ use
+$\sqrt2\,P_\pm$ to $\bar K_n$ \emph{without}
+the final projection. They still have norm
+$\sqrt2$ and fix the embedded $K_n$. They
+meet the required cross estimate on the
+whole of $\bar K_n$.
+
+The proof of Proposition~\ref{ex:opomit}
+therefore applies verbatim to the rank-one
+test. For any configuration outside the
+catalogue realized in the limit, choose $m$
+large enough for the strict input bound $1/4$
+relative to $K_m$. Its parameter occurs in
+a scheduled family for $m$, and the cross
+extractions meet the $1/3$ bound on the good
+branches by Theorem~\ref{ex:oplocaltheorem}'s
+estimate. The same contradiction excludes
+this configuration.
+
+\paragraph{All intended configurations.}
+For $P\in F_j$ follow a nested sequence of
+pieces containing it. Start with the two
+original tuples of basis vectors at its first
+representative. Carry each through the child
+maps and the isometric embeddings. The norms
+are bounded by the starting norms times
+$\prod_n(1+\tau_n)$, and the changes at the
+child maps are summable. The two limiting
+matrices are injective, since projection
+back to the initial space recovers the original
+columns exactly. The representative bases
+converge to the prescribed basis at $P$.
+Each representative's equations hold in
+the limit algebra, so continuity on these
+tuples gives \eqref{ex:opjoint} for $L(P)$.
+The two original lines supply every rank
+except one by addition, and zero is automatic.
+Amplification and the two letters preserve
+the whole specification record.
+\end{proof}
+

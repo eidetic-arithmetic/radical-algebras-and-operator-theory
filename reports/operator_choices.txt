@@ -1,0 +1,6 @@
+Words 81 nodes 121 prefix tests 9801
+Matching and nonmatching trace tests 405 1215 false next letters rejected 121
+Restored the initial test in two slots from 20 columns
+Lengths of last nonzero products [0, 1, 2, 3] all final ranks 2
+Reduced matrix-unit spaces by number of parts [253, 68, 6]
+Full equations on the same rank-four support 1 4

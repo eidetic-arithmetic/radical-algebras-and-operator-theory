@@ -1,0 +1,6 @@
+(M7) 84 identities before applying a functional
+  72 failures when the lower terms use the old point
+(M5) 84 sparse readings, all remainders for powers 1 through 6
+(M14) 45 backward shifts, 22 failures after premature truncation
+(M2) 45 characteristic polynomials for rank-one perturbations
+Gaussian scaling: 150 rational moments by two formulas

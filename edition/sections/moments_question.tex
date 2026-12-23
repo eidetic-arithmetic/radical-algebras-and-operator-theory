@@ -1,0 +1,120 @@
+\section{The price of a single exception}
+\label{ex:mmquestion}
+
+We work over $\mathbb C$. Call an operator
+transitive if its only closed invariant
+subspaces are zero and the whole space,
+equivalently if every nonzero vector is
+cyclic. In this investigation subspaces
+are linear. Write $x\otimes f$ for the
+operator $y\mapsto f(y)x$, with $f$ a
+continuous linear functional.
+Quasinilpotent means that the spectrum
+consists of zero.
+
+Tcaciuc \cite{ex:mmtc} asks two questions.
+Does every quasinilpotent operator admit a
+rank-one perturbation which is still
+quasinilpotent? If it admits one, must it
+have a nontrivial closed invariant subspace?
+The difference is exactly the cost of a single
+exception. Tcaciuc proves that two different
+nonzero multiples of the same rank-one
+perturbation preserving quasinilpotence
+already force an invariant subspace.
+
+\begin{theorem}[Both answers are negative]
+\label{ex:mmmain}
+On separable infinite-dimensional complex
+Hilbert space there are transitive
+quasinilpotent contractions with the
+following respective properties.
+\begin{enumerate}
+\item For $T_0$ every rank-one perturbation
+has infinitely many distinct nonzero eigenvalues.
+\item For $T$ there are $x,f$ with
+\[
+                  f(T^j x)=\frac1{(j+1)!}
+                       \qquad (j=0,1,\ldots).
+ \tag{M1}\label{ex:mmfactorial}
+\]
+Thus $T-x\otimes f$ is quasinilpotent.
+For every $\alpha\notin\{0,1\}$ the operator
+$T-\alpha x\otimes f$ has infinitely many
+distinct nonzero eigenvalues.
+\end{enumerate}
+\end{theorem}
+
+Indeed for a quasinilpotent $T$ the only
+test for invertibility of
+$I-z(T-\alpha x\otimes f)$ is
+\[
+             1+\alpha z f((I-zT)^{-1}x)\ne0 .
+ \tag{M2}\label{ex:mmdet}
+\]
+Factor out $I-zT$ and solve the remaining
+rank-one equation. At a zero the vector
+$(I-zT)^{-1}x$ lies in the kernel.
+Under \eqref{ex:mmfactorial} the left side
+is $1-\alpha+\alpha e^z$, proving the
+assertions once the construction is given.
+The scalar identity and its use in
+perturbation theory are classical. The very
+same moments arise on $L^2[0,1]$ from
+integration from zero, the constant function
+one and integration over the unit interval.
+That operator has many invariant subspaces.
+See also the weighted shifts of
+\cite{ex:mmtc,ex:mmrapid}.
+
+\begin{theorem}[Every possible single reading]
+\label{ex:mmuniv}
+A complex function $g$ occurs in the form
+\[
+              g(z)=z f((I-zT)^{-1}x)
+ \tag{M0}\label{ex:mmone}
+\]
+with $T$ a transitive quasinilpotent contraction
+on a separable infinite-dimensional complex
+Hilbert space and $x,f$ nonzero if and only
+if $g$ is entire, vanishes at zero and is
+not a polynomial.
+\end{theorem}
+
+The necessity is immediate. The resolvent in
+\eqref{ex:mmone} is entire by quasinilpotence.
+If the Taylor series terminated then $f$
+would vanish on the cyclic subspace of some
+$T^j x$, impossible since $T$ is injective.
+Conversely we will prescribe every coefficient
+$m_i$ of $z^{i+1}$ in any such function.
+In particular $g=e^z-1$ gives precisely
+\eqref{ex:mmfactorial}.
+
+\paragraph{What needs to be proved.}
+The first assertion follows quickly from
+Claude's construction \cite{ex:opclaude}
+with a choice of its free tolerances, using
+the decay criterion of \cite{ex:mmrapid}.
+We include the argument to distinguish this
+consequence from the interpolation problem
+in the second assertion and in the general realization theorem. In fact
+\eqref{ex:mmfactorial} forces
+$\liminf_j j\|T^j\|^{1/j}\ge e$.
+The two constructions must have different
+estimates.
+
+For the second we keep the use of two copies
+and the averaging argument of
+\cite{ex:opclaude}. We replace the step
+producing the copies. It will make both
+an arbitrary permissible record and the entire
+separation argument possible. The difficulty
+is quantitative. A late test may carry a
+very small part of the distinction between two
+inputs. Even a small error in the next step
+could use up all of it. We will obtain a
+lower bound exponential in the dimension,
+and use the faster decay of the remaining
+moments against every fixed exponential to pass to the next step.
+

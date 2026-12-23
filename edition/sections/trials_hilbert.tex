@@ -1,0 +1,118 @@
+\section{A late power on the old space and its complement}
+\label{ex:trhilbert}
+
+A block $(K,t)$ here consists of a finite-dimensional
+complex Hilbert space with a cyclic nilpotent
+operator. With $d=\dim K$ and a cyclic vector
+$e$, the list $e,te,\ldots,t^{d-1}e$ is a basis
+and $t^d=0$. Write $E:K\to K'$ for an isometric
+inclusion. We compare an operator $S$ on $K'$
+to $EtE^*$, the extension by zero.
+
+\begin{lemma}[Simultaneous substitution with norm control]
+\label{ex:trsubstitute}
+Let $(K,t)$ be a block with $\|t\|<1$.
+Take arbitrary $b_j=p_j(t)$ for complex
+polynomials $p_j$. Fix a germ and a rationally
+independent list as in \eqref{ex:trclocks},
+an infinite $N$ and $\epsilon>0$.
+There exist arbitrarily late $n\in N$, larger
+blocks $(K',S)$ with $\|S\|<1$ and an isometry
+$E:K\to K'$ such that
+\begin{align}
+  \|S-EtE^*\|&<\epsilon,\notag\\
+  A_j&=\zeta_j^n\exp(n\lambda_j h(S)),\notag\\
+  \|A_j E-E b_j\|+\|A_j^* E-E b_j^*\|&<\epsilon,\notag\\
+  \|A_j\|&<\max(1,\|b_j\|)+\epsilon.
+ \tag{OT7}\label{ex:trfinite}
+\end{align}
+\end{lemma}
+\begin{proof}
+Pass to a subsequence of $N$ on which
+$\zeta_j^n\to\omega_j$ for each $j$.
+Replace the targets temporarily by
+$B_j=\omega_j^{-1}b_j$. In \eqref{ex:trdisk}
+take $s=0$, $r$ arbitrarily small and
+\[
+             \max(1,\|B_j\|)<R_j<
+                         \max(1,\|B_j\|)+\epsilon .
+\]
+Write $\mathcal H$ for this function space
+and $M_x,M_j$ for multiplication by $x,u_j$.
+Their norms are $r,R_j$ by the weights.
+Use the map
+\[
+                 \pi F=F(t,B_1,\ldots,B_k)e .
+\]
+It is continuous since powers of $t$ truncate
+and each $\|B_j\|/R_j<1$. It is onto by cyclicity.
+All coordinate actions intertwine by commutation.
+
+\paragraph{Making room for the old space.}
+In $K\oplus\mathcal H$ use the closed graph
+\[
+       G_\eta=\{(\pi F,\eta F): F\in\mathcal H\},
+                  \qquad \eta>0 .
+\]
+It is invariant for
+$Z=t\oplus M_x$ and $W_j=B_j\oplus M_j$.
+These operators are fixed independently of
+$\eta$. If $Jv=(v,0)$, then $JK$ is within
+a vanishing error of $G_\eta$ on the unit
+ball as $\eta\downarrow0$. Use a fixed
+bounded right inverse of $\pi$ to supply $F$.
+This choice works even if its norm is very
+large for the chosen $r$.
+
+\paragraph{Imposing the graph relations.}
+With $\eta$ now fixed, remove from $G_\eta$
+the subspace of $(\pi F,\eta F)$ with
+$F\in I_{n,D}$. Let $P$ be the orthogonal
+projection in $K\oplus\mathcal H$ onto the
+remaining orthogonal complement $K'$ inside
+$G_\eta$. By Lemma~\ref{ex:trkeep}, for all
+sufficiently late $n$ on the chosen subsequence
+and then all sufficiently large $D$, $\|(1-P)J\|$
+is as small as desired, subject only to the
+previous graph error. Indeed use the graph
+norm on functions and the projection of $JK$
+into $G_\eta$ for the finite test space.
+Here $\dim K'=D$. The polar isometry
+\[
+                   E=PJ(J^*P J)^{-1/2}
+\]
+is arbitrarily close to $J$.
+
+The operators compressed to $K'$ act on
+the quotient by a common invariant subspace
+of their restrictions to $G_\eta$. Hence
+compression respects their products there.
+Via $L_{n,D}$ the quotient is exactly the
+regular module of $\mathbb C[x]/(x^D)$,
+with $S=PZ|_{K'}$ acting by $x$ and
+$P W_j|_{K'}$ acting by the right hand side
+of \eqref{ex:trgraphsub}. This verifies the
+identity even when an exponential has very
+large coefficients. In particular $S$ is a
+cyclic nilpotent strict contraction for $r<1$.
+
+\paragraph{Checking the estimates.}
+We have $\|S-EtE^*\|\le r+2\|t\|\|J-E\|$
+by compressing $JtJ^*$ and using $PE=E$.
+For $W=W_j$ and $B=B_j$,
+\[
+       \|PWE-EB\|\le (\|W\|+\|B\|)\|E-J\|
+\]
+by $WJ=JB$. The same inequality holds for
+$W^*,B^*$, since the first summand reduces
+$W$ in the ambient space. Compression has
+norm at most $R_j$. Taking the errors small
+and restoring the phases proves
+\eqref{ex:trfinite}.
+\end{proof}
+
+The trial is bounded on the new complement
+because it is a compression of one coordinate
+multiplier. Estimating it by expanding the
+large power and bounding each term separately
+would lose the norm assertion.

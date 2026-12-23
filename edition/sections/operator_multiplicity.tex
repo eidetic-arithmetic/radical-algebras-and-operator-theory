@@ -1,0 +1,171 @@
+\section{Retaining just the agreed multiplicities}
+\label{ex:opmultiplicity}
+
+Take a finite or countable list of labels
+$\lambda=(d,p)$, $d\ge2$,
+$p\in\mathbb N_0^{(I)}$, whose additive and
+downward closure in the sense of
+Theorem~\ref{ex:opcapacitythm} is $\Gamma$.
+We could list all the pairs of positive cost.
+The option of taking fewer labels will also
+be useful. Introduce a nonempty finite first
+list, then finitely many more at a time.
+
+Use the stages of Section~\ref{ex:opstage} in
+\emph{one} sort. On each finite space $K_n$ keep
+an orthogonal resolution of the identity
+$(Q_i)_{i\in I}$ with finite support.
+Call its summands colours. The algebra $E_n$
+must be stable under left and right multiplication
+by each $Q_i$. For each label keep
+$R_\lambda,S_\lambda\subseteq K_n^d$ stable
+under the colour projections on tuples, with
+separate independence \eqref{ex:opfree} and both
+invariances \eqref{ex:opstable}. Suppressing
+$\lambda$, require
+\[
+                  E_n^{\oplus d} R\perp S.
+ \tag{JO97}\label{ex:opcolorth}
+\]
+Use the notation of \eqref{ex:opidealorth}.
+The ordinary inner product between $R$ and $S$
+is to have rank $p_i$ within colour $i$.
+More precisely the two spaces share the same
+$p_i$ original tuples on that colour, formed
+of jointly orthonormal entries
+\[
+                e_{i\alpha j},\qquad
+           1\le\alpha\le p_i,\quad 1\le j\le d.
+\]
+They have no further pairing. Thus with
+$R_0=R\cap S^\perp$, $S_0=S\cap R^\perp$,
+the original tuples together span the orthogonal
+complement of $R_0$ in $R$ and of $S_0$ in $S$.
+At birth use just these shared tuples on fresh
+coordinates. If $p=0$ use instead two separate
+tuples on fresh mutually orthogonal coordinates
+in any one colour. Extend all old acts by zero.
+
+As usual set $D_n$ equal to the span over
+labels of $[x,y]$ for $x\in R$, $y\in S$.
+Write $Z=(Z_{ab})_{a,b\le h}$ on
+$\mathbb C^h\otimes K_n$ and put
+\[
+               L_i(Z)=(\operatorname{tr}(Q_i Z_{ab}))_{a,b\le h}.
+ \tag{JO98}\label{ex:opcolourtrace}
+\]
+If each block belongs to $D_n$, order the
+columns of \eqref{ex:oprankblocks} so that
+\[
+       Z=(1_h\otimes X)
+          \left(\bigoplus_{\lambda=(d,p)} B_\lambda\otimes I_d\right)
+                                               (1_h\otimes Y)^* ,
+ \tag{JO99}\label{ex:opcoloursum}
+\]
+with the evident permutations grouping the $h$
+copies of each label together. The two outside
+maps acting on columns are injective.
+Consequently, writing $b_\lambda=\operatorname{rank}B_\lambda$,
+\[
+       \operatorname{rank} Z=\sum_\lambda d b_\lambda,\qquad
+       \operatorname{rank} L_i(Z)\le\sum_\lambda p_i b_\lambda.
+ \tag{JO100}\label{ex:opcolourbound}
+\]
+For the second assertion use the displayed bases
+of original tuples and bases of the two kernels.
+Each rank-one term in $B_\lambda$ contributes
+to $L_i$ the sum of $p_i$ outer products times
+$d$. These use the coordinates belonging to
+the paired tuples on that colour. The two
+kernels contribute zero. This proves the
+inequality without requiring the different
+summands to be orthogonal.
+
+\subsection{Extending the two spaces}
+
+The ordinary doubling of both spaces in
+Proposition~\ref{ex:opscalar} would double every
+positive $p_i$. Instead keep only the normalized
+diagonal copy of the shared part. On the plus
+end pad all of $S^\perp$, on the minus end
+all of $R^\perp$. Denote the two graph maps of
+\eqref{ex:oppad} on these domains by $g_+,g_-$.
+Take, using the old slots for unpadded vectors,
+\[
+ \begin{split}
+ R'&=J^{\oplus d}R+R_0^-+R_0^+ +g_+(S^\perp),\\
+ S'&=J^{\oplus d}S+S_0^-+S_0^+ +g_-(R^\perp).
+ \end{split}
+ \tag{JO101}\label{ex:opcolstep}
+\]
+Here $J$ is the isometric embedding of
+Lemma~\ref{ex:opstep}, acting on each component.
+Use one set of fresh padding spaces per label.
+Give the padding spaces the colours inherited
+from the tuple spaces. Each colour acts by the
+corresponding orthogonal projection in each slot.
+The shared tuples survive isometrically and all
+the added terms belong to the respective kernels.
+Independence follows by first reading the
+separate padding, then the old entries at the two
+ends. In that argument take only the diagonal
+shared part alongside the two copies of the
+kernel.
+
+On the two padding domains use the actual
+actions of $A^{\oplus d}$ and $(A^*)^{\oplus d}$
+respectively for $A\in E_n$, which preserve the
+domains. Weight their orthogonal powers filtrations
+as in Section~\ref{ex:opcontract} to make the
+norms at most $\delta_n\|A\|$. Each layer
+respects the colours, by two-sided stability
+of $E_n$ and self-adjointness of the projections.
+Thus they are still orthogonal projections in
+the new metrics. Use these lifts in
+\eqref{ex:optriangle}, taking the adjoint in
+the new metric on the minus side as before.
+The lifts respect multiplication by colours on
+either side. Independent choices of the diagonal
+acts preserve \eqref{ex:opcolstep} in the
+required directions since $A^{\oplus d}R\subseteq R_0$,
+$(A^*)^{\oplus d}S\subseteq S_0$. They preserve
+the entire respective graphs, which also lie
+in the new kernels.
+
+Require of a cross map $L$ that
+\[
+       L^{\oplus d}R^-\subseteq g_+(S^\perp),\qquad
+       (L^*)^{\oplus d} S^+\subseteq g_-(R^\perp)
+ \tag{JO102}\label{ex:opcolcross}
+\]
+for the full old spaces on the indicated slots.
+Both conditions are preserved by the diagonal
+lifts and the colours on either side. In particular
+the new acts obey \eqref{ex:opcolorth}, since the
+minus components of $R'$ and plus components of
+$S'$ are in those old spaces. Triangularity gives
+nilpotence. The cross prescription
+\eqref{ex:opfill} works for every $T\in D_n^\perp$,
+using the full vectors $T^{\oplus d}x$ and
+$(T^*)^{\oplus d}y$ on the right in place of their
+projections. These vectors lie in the respective
+padding domains. Thus both step estimates hold
+as well as the completely bounded estimate
+\eqref{ex:opcompleteerror}. Require also that the
+norm of the padding in each graph be at most
+the norm of its unpadded part, using the original
+norm for the latter.
+
+This gives the same approximation theorem,
+Theorem~\ref{ex:opcontractthm}, including the
+description \eqref{ex:opcontractset} of the
+weak operator closure $\mathcal J$ of the
+nonunital union. Indeed the $D_n$ persist by
+\eqref{ex:opcolstep}, equal diagonal lifts
+intertwine the isometric embeddings on both
+operators and adjoints, and the approximation
+uses just these facts and the two norm estimates.
+The colours extend to orthogonal projections
+summing strongly to one on the completed $K$.
+They act on both sides of $\mathcal J$, by
+the coherent lifts and passage to the closure.

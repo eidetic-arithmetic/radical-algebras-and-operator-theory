@@ -1,0 +1,143 @@
+\section{Which facts about free words are needed?}
+\label{ex:frclassical}
+
+We record the classical ingredients to
+specify the norm controls in use. See
+\cite{ex:frdp,ex:oppop,ex:oppoisson,ex:frpop}.
+Use $\mathcal F_r$ for the analogous space
+on $r$ letters, $r<\infty$, and $\mathcal F_{r,m}$
+for its subspace on words of length at most
+$m$. Compression of $L_i$ to the latter
+is denoted by $L_i^{r,m}$, taken to be zero
+for $i>r$.
+
+\paragraph{Reading the coefficients.}
+An element of $\mathcal L_\infty$ acts by
+left multiplication,
+\[
+                     e_v\longmapsto
+                               \sum_w a_w e_{wv}.
+ \tag{F6}\label{ex:frmultiply}
+\]
+Conversely every bounded operator of this
+form belongs to the algebra. All statements
+hold with matrix coefficients. To check the
+converse first compress to $\mathcal F_r$.
+Extending this compression to the large
+alphabet by the same formula with coefficients
+outside the small alphabet zero preserves
+the norm. Indeed partition words by the
+suffix beginning with the first letter
+outside the alphabet, including the empty
+suffix. This gives orthogonal copies of
+the same action. The extensions tend strongly$^*$
+to the given operator, first on finite word
+vectors and then by the common bound.
+On the finite alphabet take the Fej\'er
+averages of conjugation by the unitaries
+$e_w\mapsto e^{\mathrm i t |w|}e_w$.
+They are polynomials of no larger norm
+converging strongly$^*$, since the orbits
+on each vector for operators and adjoints
+are continuous. Necessity of the coefficient
+identities holds by weak operator continuity
+on individual entries. These arguments
+also show that the norm is the supremum
+of the norms of all finite compressions
+to $\mathcal F_{r,m}$.
+
+\paragraph{Evaluation.}
+A row contraction $V$ is pure if
+$\sum_{|w|=d} V_w V_w^*$ tends strongly
+to zero. In that case the formula
+\[
+        J x=\sum_w e_w\otimes\Delta V_w^*x,\qquad
+        \Delta=\left(I-\sum_i V_i V_i^*\right)^{1/2}
+ \tag{F7}\label{ex:frpoisson}
+\]
+gives an isometry. The squared norms
+telescope by length. Also
+$(L_i^*\otimes I)J=J V_i^*$. Hence compression
+by $J$ of $A\otimes I$ for $A\in\mathcal L_\infty$
+is a completely contractive ultraweakly
+continuous homomorphism sending $L_i$ to
+$V_i$. The range of $J$ is invariant under
+the adjoints in question by the bounded
+polynomial approximation just proved.
+This is Popescu's Poisson kernel. For
+arbitrary row contractions the same norm
+bound on polynomials follows by applying
+it to $tV$ for $0<t<1$ and letting $t$ tend
+to one.
+
+\begin{classical}[Finite free interpolation]
+\label{ex:frlift}
+A contractive matrix of polynomials evaluated
+at $L^{r,m}$ can be lifted, with the same
+coefficients through $m$, to a polynomial
+matrix at $L$ of norm at most $1+\delta$
+for any $\delta>0$. Its degree and the norms
+of its coefficients can be bounded in terms
+of $m,\delta$ alone.
+\end{classical}
+\begin{proof}
+Here is the finite completion argument for
+this form of Carath\'eodory--Fej\'er
+interpolation \cite{ex:frpop}. Suppose we
+have a contractive truncated multiplication
+through length $k$. In lifting to $k+1$
+put the columns for nonempty input words
+first and the empty word last. Put the
+output rows through $k$ first. The only
+missing corner is the block from the
+empty word to words of length $k+1$.
+The first block row is a contraction by
+the old estimate. The first block column
+is a contraction by grouping input words
+according to their \emph{last} letter.
+It acts there as copies of the old
+truncation.
+
+Parrott's completion lemma \cite{ex:frpar}
+now supplies the corner. Explicitly for
+first row $(A,B)$ and first column
+$(A,C)^{\mathsf T}$ factor
+\[
+       B=(I-AA^*)^{1/2}B_0,\qquad
+       C=C_0(I-A^*A)^{1/2}
+\]
+with $B_0,C_0$ contractions by the row
+and column inequalities, using the inverses
+on the ranges of the defect operators.
+The choice $-C_0 A^* B_0$ works by sandwiching
+the unitary with blocks
+$A,(I-AA^*)^{1/2},(I-A^*A)^{1/2},-A^*$
+between the indicated contractions.
+
+Iterating gives a bounded multiplier of
+norm at most one by consistency of the
+compressions. Its Fej\'er polynomial of
+degree $N\ge m$ loses a fraction $j/(N+1)$
+of the homogeneous part of degree $j\le m$.
+Each such part has norm at most one by
+Fourier averaging. Restoring them costs
+at most $m(m+1)/(2(N+1))$. Choose this
+less than $\delta$. The extension from
+$r$ letters to all letters preserves the
+polynomial norm as above. Coefficient norms
+are bounded by the polynomial norm.
+\end{proof}
+
+If the given polynomial is in $b(L^{r,m})$
+for a unit homogeneous polynomial $b$ of
+degree $e>0$ using the first $r$ letters,
+one can take the lift in $b(L)$. Indeed
+$b(L)$ is an isometry since the prefixes
+of length $e$ have orthogonal ranges.
+The vectors $b(L)^j e_\varnothing$ through
+$j=\lfloor m/e\rfloor$ exhibit the one-letter
+truncation on compression. Apply the same
+lemma in one letter and substitute $b$,
+using the isometry norm bound. This lifts
+the entire truncated polynomial.
+

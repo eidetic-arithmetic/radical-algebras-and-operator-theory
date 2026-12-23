@@ -1,0 +1,181 @@
+\section{The general family at one stage}
+\label{ex:opallstage}
+
+We give the changes to Section~\ref{ex:opbranch}
+for the general family of Theorem
+\ref{ex:opwholethm}. A type $\lambda$ is a
+pair of shapes $a^\lambda,b^\lambda$.
+Omit the empty specification. There are only
+countably many types. Introduce them finitely
+many at a time, on fresh orthogonal coordinates
+after the preceding step, with their sorts
+present. Add sorts also to exhaust $I$, giving
+each at least one dimension. Earlier acts
+extend by zero on new coordinates. Start
+with the zero algebra.
+
+For each nonempty type used, code its analytic
+family with a closed set $B_\lambda$ of paths
+as in Section~\ref{ex:opbranch}. The numerical
+data to be recorded now are the real and
+imaginary entries of the orthogonal projection
+$\Pi_x$ onto the specification $L_x$ in
+$\mathcal M(a^\lambda,b^\lambda)$. They lie
+in $[-1,1]$. Its entries therefore have
+bounded multipliers on $G_\lambda$, the
+Hilbert space of this code. All the forms,
+frames and vector spaces of an individual
+type have fixed finite coordinate sizes here,
+although the multiplicity and path spaces
+may be infinite dimensional. Write
+$b(\lambda)=\|f(x)\|$ on the type, and
+$B(\lambda)=\sum_i b_i^\lambda$ for the
+number of its test positions.
+
+\subsection{Many sorts and many positions}
+
+Use \eqref{ex:opfeaturemaps} on each active
+sort with the domains changed to
+\[
+ \begin{split}
+        &\bigoplus_\lambda G_\lambda\otimes R_\lambda
+                                  \otimes\mathbb C^{a_i^\lambda},\\
+        &\bigoplus_\lambda G_\lambda\otimes S_\lambda
+                                  \otimes\mathbb C^{b_i^\lambda}
+ \end{split}
+ \tag{JO63}\label{ex:optypes}
+\]
+on inputs and tests respectively. Use the
+same multiplicity spaces for all sorts of
+the type. A tuple for label $x$ in
+\eqref{ex:opfeaturespaces} uses the same $r$
+or $s$ across those sorts. The initial two
+multiplicity vectors at its birth are unit
+vectors and are common to all labels of this
+type. Choose the fresh maps to be isometries
+onto separate new summands. Thus the initial
+test tuple
+\[
+                        H^0(x)=Y_{x,\mathrm{birth}}s^0_\lambda
+ \tag{JO64}\label{ex:opinitial}
+\]
+depends continuously on $x$. It always has
+the form $Y_{x,n}s^0_{\lambda,n}$ with a
+unit multiplicity vector independent of $x$.
+Indeed in forming the next two old summands
+of the multiplicity space take the same vector
+in each divided by $\sqrt2$ and zero in the
+new graph summand. This is exactly the original
+isometric embedding.
+
+Write $K=\bigoplus_i K_i$ at a given stage.
+Read coefficient matrices, injections, acts
+and trace tensors as block diagonal by sort.
+The norms of operators and trace tensors are
+then the maximum and sum already used in
+Section~\ref{ex:opstage}. Orthogonality is
+for the \emph{sum} of the traces, even when
+the specification connects different sorts.
+Use the same $D$ as in Section~\ref{ex:opbranch}
+with this convention. The test and input
+tuple spaces have their respective arities
+in \eqref{ex:opwholepad}.
+
+For clarity the padding at sort $i$ on the
+plus side is the sum over types of
+\[
+                G_\lambda\otimes K[a^\lambda]^+
+                                         \otimes\mathbb C^{a_i^\lambda}.
+\]
+On the minus side replace $a$ by $b$ and
+use the minus norm. In \eqref{ex:optreefill}
+apply the left inverse on sort $i$. It reads
+the common $r$ and the label vector from
+a single position in that sort. With a copy
+of the label vector form the \emph{whole}
+tuple over the sorts, apply $T$ in its
+respective sorts, then use the displayed
+padding at that same original position.
+This map is still an operator on sort $i$.
+Use the dual prescription at minus.
+The invariances need exactly the definition
+of $D^\perp$ for the sum of the traces.
+There are finitely many active positions at
+a stage, so all the bounds in Lemma
+\ref{ex:optreeextension} hold. In particular
+that lemma and the averaging proof still
+apply. The annihilator used in trace norm
+duality is taken in the block diagonal space.
+
+The subspaces $V_m[s]$ of \eqref{ex:opcommon}
+will always refer to one type, using the
+test tuple space of shape $b^\lambda$.
+Lemma~\ref{ex:opescapeletter} applies with
+the combined input map of the active sorts.
+Use a common lower bound $c_m$ as there,
+positive for every finite stage, taking
+$c_m=1$ for an empty domain. In
+\eqref{ex:opweakangle} use
+$b(\lambda)\sqrt{B(\lambda)}$ in place of
+$b\sqrt{k}$. At each step impose
+\[
+       \frac{\eta_m}{c_m}
+           \left(1+\max_{\lambda\text{ present}}
+                              b(\lambda)\sqrt{B(\lambda)}\right)
+                         \le 1/m
+ \tag{JO65}\label{ex:opallpad}
+\]
+with an empty maximum zero. This is still
+just an upper bound on the final choice
+of one positive number.
+
+\subsection{Two finite tests on the coefficients}
+
+For a proposed specification use orthonormal
+ordered bases in each fixed dimension. They
+may be complex, and spaces of such lists are
+read in real and imaginary parts. We need
+two sorts of compact families.
+\begin{enumerate}
+\item Exhaust the nonempty reduced indecomposable
+specifications of all finite shapes and basis
+lengths by countably many compact families.
+\item For each type $\lambda$, exhaust the
+pairs consisting of such a specification $L$
+and a projection $\Pi$ onto a reduced
+specification $L'$ of type $\lambda$ for
+which $L$ does \emph{not} embed in the arrays
+of $L'$ alone.
+\end{enumerate}
+Both exhaustions are possible by real
+quantifier elimination as in Theorem
+\ref{ex:oplocaltheorem}. For the first use
+\eqref{ex:opendo}, \eqref{ex:opcentroid}
+and the idempotent equations. For the second
+use the array bound of Theorem
+\ref{ex:oparraytheorem}. In particular this
+second exhaustion does not involve deciding
+whether $\Pi$ belongs to the original analytic
+family.
+
+At stage $n$ take finite initial segments
+of both schedules, eventually testing each
+family at all later stages. Use only active
+sorts and introduced types. Use frame singular
+values in $[1/n,n]$ and require
+\eqref{ex:opfullgap} on both schedules.
+The second schedule is applied to a real
+label $x$ with $\Pi=\Pi_x$ in the tested
+pair and with one additional proposed
+equation
+\[
+         Z^0=(A_i W_i H_i^0(x)^*)_i,\qquad
+            W\in\mathcal M(a,b^\lambda),\qquad
+                    1/n\le\|W\|_2\le n .
+ \tag{JO66}\label{ex:opanchor}
+\]
+The additional equation uses the proposed
+inputs of $L$ and the original tests of
+the label. This is the only additional
+coincidence required.
+

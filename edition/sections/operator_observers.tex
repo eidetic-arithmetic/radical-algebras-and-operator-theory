@@ -1,0 +1,172 @@
+\section{When does one exact answer force its whole array?}
+\label{ex:opobservers}
+
+Taking the entire space of equations introduces
+a second question of independence. Independent
+vectors at both ends used to suffice. Now
+the \emph{functionals on acts} obtained by
+moving a comparison must also remain independent.
+A finite-dimensional observer has a precise
+role in this question.
+
+Let $\mathcal A$ be unital and separately
+transitive. Write $\mathcal A_*$ here for
+its space of weak operator continuous linear
+functionals, that is, restrictions of the
+finitely supported finite-rank trace tests.
+No completion of this space is intended.
+A finite-dimensional observer in this section
+means a unital representation
+$\pi:\mathcal A\to\operatorname{End}(D)$
+on a nonzero finite-dimensional complex
+vector space with every matrix coefficient
+in $\mathcal A_*$.
+
+\begin{theorem}[An exact independence criterion]
+\label{ex:opindependence}
+The following conditions are equivalent.
+\begin{enumerate}
+\item There is no finite-dimensional observer.
+\item For every finite-dimensional $\Phi\subseteq
+\mathcal A_*$ and every $p,q\ge1$ there are
+$B_1,\ldots,B_p$ and $D_1,\ldots,D_q$ in
+$\mathcal A$ such that the map
+\[
+       (\phi_{ij})\longmapsto
+           \left[T\longmapsto
+                      \sum_{i,j}\phi_{ij}(D_j T B_i)\right]
+            \quad\text{from }\Phi^{p q}\text{ to }\mathcal A_*
+ \tag{JO79}\label{ex:opobservertest}
+\]
+is injective.
+\end{enumerate}
+When these conditions hold, the occurrence
+of a complete space on one pair of frames
+forces all spaces induced from one rectangular
+array of it. The collection of complete
+spaces also survives amplification unchanged.
+\end{theorem}
+
+\begin{proof}
+If an observer exists take $\Phi$ to be
+the span of its matrix coefficients. This
+nonzero finite-dimensional space is stable
+under all the displayed translations, so
+two copies cannot be independent.
+
+Conversely take a nonzero $\phi\in\mathcal A_*$.
+If all $T\mapsto\phi(TB)$ span a finite-dimensional
+space as $B$ varies, we get an observer on
+that span by right translation of the argument.
+The coefficients are weak operator continuous
+because a finite set of evaluations on acts
+separates a basis of the span. Left translation
+gives the opposite multiplication and taking
+the dual again gives an observer. Thus in
+the absence of an observer both spans are
+infinite dimensional for every nonzero $\phi$.
+
+Now apply the maximal rank argument of Lemma
+\ref{ex:opavoid} to the maps
+$\Phi\to\mathcal A_*$ given by right
+translation modulo any given finite-dimensional
+subspace. If maximum rank were too small,
+one nonzero $\phi$ would have all its images
+in a finite-dimensional space even before
+passing to the quotient. Hence we can place
+$p$ independent copies successively. Apply
+the left translation argument to the entire
+resulting span for $q$ further independent
+placements. This proves \eqref{ex:opobservertest}.
+
+The choices can simultaneously meet the
+ordinary vector independence requirements
+of Lemma~\ref{ex:opavoid} on both sides.
+As there, use nonvanishing of finitely many
+minors on the finite span of witnesses,
+choosing one side at a time. On the adjoint
+side use the conjugates of the relevant
+minors if necessary. For given frames take
+$\Phi$ to be the span of all their coefficient
+functionals on $\mathcal A$. Use $B_i A$
+for the input copies and $D_j^* H$ for the
+test copies. By \eqref{ex:opobservertest}
+a sum over their blocks vanishes for all
+acts precisely when each block coefficient
+already gives an equation on the old frames.
+The complete space is the whole rectangular
+array. We may also supply fresh unused positions.
+For each such input use a single nonzero
+vector on its sort with its own additional
+right translation. Give every fresh test a
+distinct further left translation in the
+same manner. Include all initial functionals
+of these comparisons in $\Phi$ before making
+the choices. Each block touching a fresh
+position has just one input or just one
+test on a single sort. No nonzero coefficient
+there can vanish by separate transitivity
+and independence of the opposite entries.
+As before impose independence of the moved
+vectors at the same time. Thus all these new
+positions are unused by the equation space.
+Restricting to independent subframes now
+gives every induced space.
+
+For amplification take the finite block rows,
+columns and their spanning frames as in the
+last paragraph of Theorem~\ref{ex:opexactthm}.
+The result there is induced from a single
+array of the complete space on the spanning
+frames. The newly proved placement result
+realizes this on the original algebra.
+\end{proof}
+
+\begin{proposition}[Choosing a practice with no such observer]
+\label{ex:opnoobs}
+The constructions of Theorems
+\ref{ex:opwholethm} and \ref{ex:opexactthm}
+before amplification can be made with no
+finite-dimensional observer. In fact the
+union of the nilpotent stage algebras alone
+can be made weak operator dense in the
+resulting unital algebra.
+\end{proposition}
+\begin{proof}
+Also exclude from the annihilator of this
+union every finite-rank test $Z$ with
+nonzero total trace. No extra specification
+is needed. At each stage use also the
+detection threshold $1/n$ for distance in
+trace norm to $D_n$, decreasing the common
+positive threshold if necessary. For a
+fixed $Z$ of nonzero total trace use a
+rank-one decomposition in each of its
+finitely many sorts and the argument for
+a single equation in Theorem
+\ref{ex:opanalyticthm}. On the good branches
+the cross extractions converge in trace norm
+to $Z$, as operators on the limit spaces.
+Their absolute total traces thus stay bounded
+away from zero, which bounds their distance
+from $D_n$ below because $D_n$ has zero
+total trace. The same detection and merging
+give a member of the union pairing nontrivially
+with $Z$. For the finite-stage proof with its
+compact minima take the minimum also with
+$1/n$ in the two error choices. All earlier
+estimates persist.
+
+Every weak operator continuous functional
+annihilating the union thus vanishes on the
+identity, so the closure contains the identity.
+A continuous finite-dimensional representation
+would take this dense union into nilpotent
+matrices. Their traces are zero, whereas
+the image of the identity has nonzero trace.
+For the empty family in the general theorem
+one may use the same construction with no
+labels, still imposing the scalar one-place
+tests.
+\end{proof}
+

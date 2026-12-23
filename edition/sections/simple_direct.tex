@@ -1,0 +1,64 @@
+\section{A direct approximation and its cost}
+\label{ex:sidirect}
+
+There is another way to audit the passage from
+finite to infinite. It produces a multiplier
+that reduces a specified residual by a fixed
+fraction. We can use this proof without the
+dual argument or Hahn--Banach.
+
+\begin{proposition}[Contraction of the residual]
+\label{ex:sidirectthm}
+In the construction of Theorem~\ref{ex:simain} we
+can arrange that for all unit $v,y\in A$ some
+$w\in A$ satisfies $\|y-vw\|\le3/4$. Iteration
+proves $\overline{vA}=A$ for every $v\ne0$.
+\end{proposition}
+\begin{proof}
+At stage $n\ge2$ take $z$ in the first line of
+\eqref{ex:sicompact} and $b$ in the $p_{n-1}$
+unit ball. Choose $h$ solving $zh=U_{n-1}b$.
+The same $h$ solves the equation to within $1/16$
+on a neighborhood of the pair. Compactness gives
+a finite list of candidates. Write $C_n\ge1$ for
+a common bound on their $p_n$ norms, with the
+empty case allowed. Also include $1/C_n$ among
+the numbers protected from stage $n$ on in
+\eqref{ex:siorder}. Thus $C_n\tau_n\le1/16$.
+
+For given unit $v,y$ choose $n$ so large that
+$P_n v$ qualifies and $\|y-i_{n-1}P_{n-1}y\|<1/16$.
+Take $b=P_{n-1}y$ and the corresponding $h$.
+The iterated copies $J_{n-1:N}$ and the iterated
+placements $U_{n-1:N}$ satisfy
+\[
+   p_N(J_{n-1:N}b-U_{n-1:N}b)\le\gamma p_{n-1}(b)
+                       \qquad (N\ge n).
+\]
+Indeed in the first slot the discrepancy at a
+new step is the second norm of the original
+vector, in the plus slot it is the old discrepancy,
+and in the kernel it is zero. The maximum
+never adds the successive losses.
+
+Set $w=i_N U_{n:N}h$. Propagating the chosen
+equation by \eqref{ex:siprop} and using
+\eqref{ex:sitail} gives
+\[
+        \|y-vw\|\le 1/16+\gamma+1/16+
+              C_n\tau_n + C_n\|v-i_NP_Nv\|.
+\]
+Take $N$ large enough for the last term to be
+at most $1/16$. For arbitrary targets scale the
+estimate by their norm and apply it successively
+to the residual. The finite sums of multipliers
+give the desired approximations. Their convergence
+as multipliers is unnecessary.
+\end{proof}
+
+In this proof the multiplier at the finite stage
+can be selected before choosing how far to move
+it. In the functional proof one test works no
+matter how far it has to move, but the finite
+multiplier may be selected afterwards. These
+different orders of choice give the same density.

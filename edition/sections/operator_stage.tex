@@ -1,0 +1,238 @@
+\section{Two ends of one extension}
+\label{ex:opstage}
+
+All spaces in this step are finite dimensional,
+with finitely many active sorts $K_i$.
+Use $\|A\|=\max_i\|A_i\|$ and
+$\|Z\|_1=\sum_i\|Z_i\|_1$ with the trace
+norm in each summand. Inactive sorts can be
+read as zero spaces. We keep a finite list
+of required nonzero shapes $r^\ell\in M$
+supported in the active sorts. The list can
+be empty and shapes may be repeated.
+
+\subsection{Which relations to keep}
+
+For each $\ell$ take nonzero orthogonal
+subspaces $R_\ell,S_\ell\subseteq K[r^\ell]$.
+A vector of $R_\ell$ is a tuple of inputs.
+A vector of $S_\ell$ is a tuple of tests.
+We require the maps, one per sort,
+\[
+ \bigoplus_\ell\bigoplus_{j=1}^{r^\ell_i}
+       R_\ell\longrightarrow K_i,\qquad
+          (x^{\ell j})_{\ell,j}\longmapsto
+                      \sum_{\ell,j} x^{\ell j}_{ij}
+ \tag{JO4}\label{ex:opfree}
+\]
+to be injective, and likewise with $S$ in
+place of $R$. This is separate independence
+at the two ends. There is no requirement of
+joint independence between them.
+
+Keep also a nilpotent algebra $E$ of acts,
+meaning that all products of some fixed
+length vanish. Require for every $A\in E$
+\[
+           A[r^\ell]R_\ell\subseteq R_\ell,\qquad
+           A[r^\ell]^* S_\ell\subseteq S_\ell.
+ \tag{JO5}\label{ex:opstable}
+\]
+A shape can always be added by supplying new
+orthogonal dimensions in each sort, one for
+each input and another for each test. Let
+$R,S$ for that shape be the two lines generated
+by the resulting tuples of basis vectors.
+Extend the older acts by zero on the new spaces.
+
+Set
+\[
+             D=\operatorname{span}\{[x,y]:
+                  x\in R_\ell,\ y\in S_\ell,\ \ell\text{ in the list}\}.
+\]
+All ranks appearing in $D$ lie in $M$. Indeed
+use bases in the two subspaces of each pair.
+The matrix at sort $i$ of a general member is
+\[
+             X_i\left(\bigoplus_\ell
+                   (I_{r^\ell_i}\otimes L_\ell)\right)Y_i^* .
+ \tag{JO6}\label{ex:oprankblocks}
+\]
+The outside matrices have as columns the
+corresponding components of the basis vectors
+and have full column rank by \eqref{ex:opfree}.
+The rectangular coefficient matrices $L_\ell$
+are arbitrary and are the same in all sorts.
+Thus the rank vector is
+$\sum_\ell(\operatorname{rank}L_\ell)r^\ell$.
+The trace annihilator $D^\perp$ consists of
+all $T$ satisfying $T[r^\ell]R_\ell\perp S_\ell$
+for each $\ell$. This includes $E$.
+
+We need to test by \emph{all} of $D^\perp$
+without assuming that its members can be
+composed. Only $E$ has that privilege so far.
+
+\subsection{Making a nilpotent action small}
+
+If a finite-dimensional nilpotent algebra acts
+on a finite-dimensional space, one can choose
+a Hilbert norm making every operator in the
+action as small as desired on a fixed bounded
+set of algebra elements. Filter the space by
+the spans of images under products of length
+$j$, starting at $j=0$. Split each successive
+layer by a choice of basis. An act moves each
+layer strictly deeper. Weight the norm on
+the $j$th layer by $\lambda^j$. In orthonormal
+coordinates every possibly nonzero block then
+acquires a factor at most $\lambda$ for
+$0<\lambda<1$. This proves the assertion.
+It applies also to actions on subquotients.
+
+\begin{lemma}[Passing between the two ends]
+\label{ex:opstep}
+Given a stage as above and tolerances
+$0<\delta,\epsilon<1$, there is a further
+stage $K',R',S',E'$ with two orthogonal
+isometric copies of each $K_i$ in $K'_i$,
+having projections to the old coordinates
+$P_-,P_+$. Embed by
+\[
+              J=(P_-^*+P_+^*)/\sqrt2 .
+\]
+The old relations and tests embed into the
+corresponding new ones. The algebra $E$ embeds
+isometrically and multiplicatively in $E'$
+by operators extending the old ones on $J K$.
+Moreover
+\begin{enumerate}
+\item for contractions $A_-,A_+\in E$, some
+contraction in $E'$ is within $\delta$ of
+$P_-^* A_- P_-+P_+^* A_+ P_+$,
+\item for every contraction $T\in D^\perp$,
+some operator of $E'$ is within $\epsilon$
+of $P_+^* T P_-$.
+\end{enumerate}
+Both assertions are simultaneous over the
+sorts. One may append further shapes and
+fresh sorts after the step.
+\end{lemma}
+
+\begin{proof}
+Put $W_\ell=(R_\ell\oplus S_\ell)^\perp$
+and let $\pi_\ell$ denote the orthogonal
+projection onto it. The space $W_\ell$
+carries the quotient actions
+\[
+   B^+_\ell(A)=\pi_\ell A[r^\ell]|_{W_\ell},\qquad
+   B^-_\ell(A^*)=\pi_\ell A[r^\ell]^*|_{W_\ell}.
+\]
+Indeed the first represents the action on
+$S_\ell^\perp/R_\ell$ and the second the
+adjoint algebra's action on $R_\ell^\perp/S_\ell$.
+This is exactly where we use both inclusions
+in \eqref{ex:opstable}. Each action is nilpotent.
+Give the same vector space two new Hilbert
+norms, writing $W_\ell^\pm$ for the results,
+so that each respective operator has norm
+at most $\delta\|A\|$. In the original tuple
+space the projections $\pi_\ell$ still use
+the old scalar product.
+
+Form the two ends
+\[
+          K_i^\pm=K_i\oplus
+                    \bigoplus_{\ell,j\le r^\ell_i} W_\ell^\pm ,
+             \qquad K'_i=K_i^-\oplus K_i^+ .
+\]
+Here and below $1\le j\le r_i^\ell$.
+Write $e^\pm_{\ell ij}$ for the inclusion
+of a padding summand. Start with $R_\ell,S_\ell$
+on the old coordinates in each end.
+At the plus end enlarge just $R_\ell$ by
+the tuples
+\[
+             \left((w_{ij},\,\eta\, e^+_{\ell ij}w)
+                              \right)_{ij},\qquad w\in W_\ell.
+ \tag{JO7}\label{ex:oppad}
+\]
+At the minus end enlarge just $S_\ell$ by
+the same rule using the minus copies. Here
+$\eta>0$ will be chosen last. Take direct
+sums over the two ends to obtain $R'_\ell,S'_\ell$.
+They are orthogonal. Independence
+\eqref{ex:opfree} holds because each new
+summand has its own injective padding in
+each required place, and the old components
+were independent. Both old spaces embed
+under $J$.
+
+Lift $A$ at the plus end by using $A$ on
+the old space and $B_\ell^+(A)$ on each
+corresponding padding summand. This preserves
+the enlarged $R$ since the difference of
+$A[r^\ell]w$ from $B_\ell^+(A)w$ lies in
+$R_\ell$. Its adjoint preserves the old $S$.
+At the minus end perform the adjoint construction,
+using on the padding the adjoint of
+$B_\ell^-(A^*)$ in the \emph{new minus norm}.
+These are linear multiplicative lifts. Each
+has norm $\|A\|$.
+
+For $E'$ take all block matrices
+\[
+                 \begin{pmatrix}
+                   \widehat A_- & 0\\
+                   L & \widehat A_+
+                 \end{pmatrix}
+ \tag{JO8}\label{ex:optriangle}
+\]
+with independent diagonal lifts from $E$.
+The cross map $L$ may be any family taking
+$R^-$ into $R^+$ in the indicated tuple spaces
+and whose adjoint takes $S^+$ into $S^-$.
+These conditions are precisely those required
+on the cross term for \eqref{ex:opstable}.
+They are preserved under the matrix products.
+If $E^b=0$ then $(E')^{2b}=0$ by triangularity.
+Equal diagonal choices and zero cross term
+give the promised embedding. Independent
+choices with zero cross term prove the first
+estimate by the two new norms.
+
+For the second estimate fix $T\in D^\perp$.
+Use the old and padding coordinates in each
+end to write
+\[
+                          L_i=\begin{pmatrix}T_i&U_i\\ V_i&0\end{pmatrix}.
+\]
+For every $x\in R_\ell$ and $y\in S_\ell$
+prescribe
+\[
+ \begin{split}
+ V_i x_{ij}&=\eta\,e^+_{\ell ij}\pi_\ell T[r^\ell]x,\\
+ U_i^* y_{ij}&=\eta\,e^-_{\ell ij}\pi_\ell T[r^\ell]^*y .
+ \end{split}
+ \tag{JO9}\label{ex:opfill}
+\]
+Both prescriptions are possible by
+\eqref{ex:opfree}. Extend by zero on the
+orthogonal complements of their respective
+domains. Because $T[r^\ell]x\in S_\ell^\perp$,
+its two parts lie in $R_\ell$ and $W_\ell$.
+Equation \eqref{ex:oppad} shows that the
+first prescription lands the tuple exactly
+in $R_\ell^+$. The second works dually for
+$S_\ell^-$. This is why the two enlargements
+were made at opposite ends.
+
+For the chosen norms these extension maps
+are bounded in finite dimension by
+$C\eta\|T\|$ with one constant for the stage,
+independent of $\eta$. Choose $\eta$ so small
+that the error is at most $\epsilon$ on
+contractions. Using only this cross term in
+\eqref{ex:optriangle} finishes the proof.
+\end{proof}
+

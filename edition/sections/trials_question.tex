@@ -1,0 +1,121 @@
+\section{What can be recovered by waiting?}
+\label{ex:trquestion}
+
+Suppose a trial of a given length must serve
+every input. The trial performs one act $V$
+repeatedly. It may use no addition, no scalar
+change of size and no auxiliary act. A necessary
+condition on any pointwise norm limit $B$ of
+trials is $BV=VB$. Must the practice of
+repetition impose any further restriction?
+
+Write $\mathcal C=\{V\}'$ for the commutant on
+a complex separable Hilbert space $H$ of infinite
+dimension. We use strong$^*$ convergence, meaning
+strong operator convergence of both operators
+and adjoints. An orbit is dense if its closure
+is $H$. The vector is then called hypercyclic.
+
+\begin{theorem}[One trial, at the least possible limiting norm]
+\label{ex:trmain}
+There is a quasinilpotent strict contraction
+$T$ on $H$ with the following properties.
+Put $V=I+T$. Every nonzero vector is hypercyclic
+both for $V$ and for $V^*$. For every
+$B\in\mathcal C$ there are integers $n_i\to\infty$
+with
+\[
+              V^{n_i}\longrightarrow B
+                  \quad\text{strongly}^*,\qquad
+              \|V^{n_i}\|\longrightarrow\max(1,\|B\|).
+ \tag{OT1}\label{ex:troptimal}
+\]
+In particular the commutant is commutative.
+The statements hold also when the space and
+operators are regarded as real, with the same
+commutant.
+\end{theorem}
+
+The same example can be required to have no
+cyclic pair even under the whole commutant.
+See Theorem~\ref{ex:trpairthm} for the obstruction.
+
+The lower bound one comes from the spectrum.
+The lower bound $\|B\|$ follows by testing on
+each unit vector. Thus the cost includes a
+part that no test of the target $B=0$ alone
+would charge. For this target the acts and
+their adjoints can go to zero together, while
+their norms have to stay at least one.
+
+\begin{theorem}[Several acts with one common trial length]
+\label{ex:trjoint}
+Prescribe a countable collection of nonconstant
+holomorphic germs $h$ at zero with $h(0)=0$.
+For each, prescribe a countable set of real
+times and a countable set of phases of modulus
+one. Also prescribe a countable family of infinite
+subsets $N$ of the positive integers.
+The operator in Theorem~\ref{ex:trmain} can be
+chosen for all these data. For any one $h$
+take a finite nonempty list
+\[
+             V_j=\zeta_j \exp(\lambda_j h(T)),
+                       \qquad 1\le j\le k ,
+ \tag{OT2}\label{ex:trclocks}
+\]
+using its times and phases. The following
+conditions are equivalent.
+\begin{enumerate}
+\item The $\lambda_j$ are linearly independent
+over $\mathbb Q$.
+\item For every $B_1,\ldots,B_k\in\mathcal C$
+and any one of the prescribed sets $N$, or
+$N=\mathbb N_{>0}$, there are $n_i\in N$
+tending to infinity for which simultaneously
+\[
+ V_j^{n_i}\longrightarrow B_j
+      \quad\text{strongly}^*,\qquad
+ \|V_j^{n_i}\|\longrightarrow \max(1,\|B_j\|).
+ \tag{OT3}\label{ex:trjointlimits}
+\]
+\end{enumerate}
+For such an independent list every tuple of
+nonzero vectors has dense orbit under the
+direct sum, even along each of the sets $N$.
+One may independently replace any coordinates
+by their adjoints in this last assertion.
+\end{theorem}
+
+Include $h(z)=\log(1+z)$, time and phase one.
+Thus $V$ itself is on the schedule. The
+necessity of independence in the theorem
+concerns simultaneous \emph{operator} returns.
+A relation involving a product of operators
+need not be visible in one trial on one vector
+per operator.
+
+\paragraph{Prior work.}
+Read \cite{ex:trread} constructed an operator
+on $\ell^1$ with every nonzero orbit dense.
+See also Grivaux and Roginskaya \cite{ex:trgr}.
+The Hilbert space existence result is due to
+Viana Reis \cite{ex:itlua}. See also the account
+of this work and of invariant convex sets in
+\cite{ex:itconvex}. In particular the alternation
+of two-ended steps with steps approximating
+a prescribed act by a bounded power is already
+in that formal development, in the interfaces
+\texttt{AOut} and \texttt{COut} of
+\texttt{Hyp/StepSpec.lean}.
+
+Our argument for the returns uses analytic
+graphs, permits general germs, and controls
+both adjoints and limiting norms for the
+entire commutant. The other steps are based
+on Claude \cite{ex:opclaude}, following work
+on commutants by OpenAI \cite{ex:opopen}
+and Xie \cite{ex:opxie}. We give the details
+to specify exactly which estimates the two
+kinds of step must share. No formal verification
+of these new assertions is claimed.

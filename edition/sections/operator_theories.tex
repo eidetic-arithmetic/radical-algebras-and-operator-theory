@@ -1,0 +1,161 @@
+\section{One comparison for each possible practice}
+\label{ex:optheories}
+
+Use the full tree of finite strings of natural
+numbers. On the Hilbert space $K_*$ with that
+orthonormal basis take the vectors $f(b)$ of
+\eqref{ex:opword}, $w_d=2^{-d}$. Put
+\[
+    Z_b=f(b)f(b)^*,\qquad
+    E(B)=\{T\in B(K_*):\operatorname{tr}(T Z_b)=0
+                                    \text{ for every }b\in B\}
+\]
+for any set of branches. Write $\Omega_*$
+for the set of all branches.
+
+\begin{lemma}[Finite tests pick finitely many branches]
+\label{ex:oplawfinite}
+Every finite-rank test vanishing on $E(\Omega_*)$
+is a finite linear combination of $Z_b$.
+After combining equal terms and deleting zeros
+the combination is unique and has as many
+terms as its rank.
+\end{lemma}
+\begin{proof}
+Write the matrix of a vanishing test $W$ in the
+tree basis. Divide each entry $W_{st}$ by
+$w_{|s|}w_{|t|}$. The result is zero for incomparable
+nodes and otherwise equals the normalized diagonal
+entry $a_u$ at the longer node $u$. Indeed each
+of these linear conditions on a trace matrix is
+the pairing with a finite matrix in $E(\Omega_*)$,
+since it holds for every $Z_b$. Also
+\[
+                            a_s=\sum_{t\text{ child of }s}a_t .
+ \tag{JO113}\label{ex:optreebalance}
+\]
+For each $s$ the corresponding diagonal operator
+is bounded, since all children have the same depth.
+It too lies in $E(\Omega_*)$. Absolute convergence
+follows from trace class.
+
+At each depth the compression is diagonal, so
+there are at most $\operatorname{rank}W$ nonzero
+$a_s$ on that level. Their number cannot decrease,
+by \eqref{ex:optreebalance}. From some depth on
+it is constant. Each occupied node then has
+exactly one occupied child, keeping its entire
+value. There are no occupied children of the
+other nodes. Take the resulting finite list of
+branches with those values as coefficients.
+Repeated use of \eqref{ex:optreebalance} recovers
+all earlier diagonals, hence the entire matrix.
+Uniqueness and the rank assertion follow by
+compressing to a level separating all the
+branches in a finite list.
+\end{proof}
+
+The equality at a node of infinite branching is
+essential. A net of branches escaping to infinity
+among the children need not have a limiting branch.
+Equation \eqref{ex:optreebalance} still forbids
+credit at the parent with nothing at the children.
+
+\subsection{Turning a law into single operators}
+
+Let $\Lambda$ be the algebra of bounded operators
+preserving every line $\mathbb C f(b)$. It contains
+the cylinder multipliers $M_s$ of
+Section~\ref{ex:opcopy}. For each $B$ use the
+unital algebra
+\[
+                 \mathcal B(B)=
+           \begin{pmatrix}
+             \mathbb C1 & E(B)\\ 0 & \Lambda
+           \end{pmatrix}
+                \quad\text{on }G=K_*\oplus K_* .
+ \tag{JO114}\label{ex:optreealg}
+\]
+The product rule holds since every $f(b)$ is
+an eigenvector of each member of $\Lambda$.
+This algebra is determined by rank-one vanishing
+tests. The lower left zero, the scalar condition,
+all the specified invariant lines and each of
+the equations for $E(B)$ are so determined on
+their individual blocks.
+
+Take $R$ in \eqref{ex:opmodels}. Enumerate all
+nodes as $s_1,s_2,\ldots$. With $[s]$ the cylinder
+of branches extending $s$, let $V_s$ be the union
+of the open sets $V$ with $V\times[s]$ disjoint
+from $R$. Then $\bigcup_s V_s\times[s]$ is precisely
+the complement of $R$. For a given metric let
+$d(x,F)$ below be distance clipped at one,
+equal to one for $F=\varnothing$. Put
+\[
+            h_x=\sum_{n\ge1}2^{-n}d(x,X\setminus V_{s_n})e_{s_n}.
+ \tag{JO115}\label{ex:opincidencevec}
+\]
+It varies Lipschitz continuously in a fixed
+compact box of vectors. Use the upper right
+block $T_x=e_o h_x^*$, where $o$ is the root.
+Then
+\[
+          \operatorname{tr}(T_x Z_b)\ge0,\qquad
+          \operatorname{tr}(T_x Z_b)=0
+                                 \ \Longleftrightarrow\ x\in R_b .
+ \tag{JO116}\label{ex:opincidencetest}
+\]
+Indeed all terms have the same sign and each
+open cylinder in the complement contributes a
+strictly positive term at the points it contains.
+
+If distinct acts are required even for logically
+equivalent labels, use always the following
+additional summand in $T_x$. For $X\ne\varnothing$
+choose a dense sequence $x_n$, repeating entries
+if needed. Use the rank-one expression
+\[
+                  e_{(0)}\left(
+                 \sum_{n\ge1}2^{-n}d(x,\{x_n\})e_{(n)}\right)^* .
+\]
+It belongs to $E(\Omega_*)$ by incomparability.
+The distances separate points and its row is
+different from the root row. The resulting $T_x$
+are still Lipschitz and belong to one compact set
+independent of the space and the law. The boxes
+are compact by the uniform bound on the squared
+tails.
+
+\begin{proposition}[Exact generation for every set of premises]
+\label{ex:oplawgenerate}
+Write $B_S=\{b:S\subseteq R_b\}$, and let $H_x$
+denote the single-block operator with upper right
+block $T_x$. Adjoining $H_x$, $x\in S$, to
+$\mathcal B(\Omega_*)$ generates exactly
+$\mathcal B(B_S)$ in the weak operator topology.
+In particular $H_y$ belongs if and only if
+$y\in C(S)$.
+\end{proposition}
+\begin{proof}
+One inclusion follows from \eqref{ex:opincidencetest}.
+For the other, on the upper right consider the
+span of $E(\Omega_*)$ and all $T_x M_s$, $x\in S$.
+These are available by composition. A weak operator
+continuous functional vanishing on this span is
+given by a finite sum of $Z_b$ by the lemma.
+For each branch occurring with nonzero coefficient,
+choose a prefix separating it from all the others.
+The multiplier for that prefix retains its term
+alone in the reading of $T_x M_s$. Hence
+$x\in R_b$ for every $x\in S$. Every surviving
+branch belongs to $B_S$, so the functional vanishes
+on $E(B_S)$. Linear separation proves the desired
+density. The last assertion follows from
+\eqref{ex:opmodels}.
+\end{proof}
+
+In particular the added blocks all have pairwise
+zero products. Their unintended consequences come
+from the ability to use the common background
+between and around particular choices.

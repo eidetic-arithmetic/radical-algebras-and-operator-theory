@@ -1,0 +1,180 @@
+\section{A sharper interpolation instrument for the factorials}
+\label{ex:mmgauss}
+
+There is a price hidden in the two-degree
+correction of Lemma~\ref{ex:mmpeaklemma}.
+The lower terms in \eqref{ex:mmnewpoint}
+may require an arbitrarily long new list.
+For the moments $m_i=1/(i+1)!$ one can
+prescribe all coefficients of a finite jet
+at once, working at \emph{every} sufficiently
+large starting degree $N$, with a bound on
+the extra degrees independent of $N$.
+The lower powers that need to be corrected
+then use only jets of order less than $N$.
+We give this independent version because it
+supplies a different quantitative control.
+Here $\Lambda$ has these factorial weights.
+
+\begin{lemma}[One specified power]
+\label{ex:mmpower}
+Fix an integer $l\ge1$, a finite jet reading
+$\lambda$ of order at most $k$ and $R\ge1$.
+For every sufficiently large integer $N$ there
+is a polynomial $H_N$ supported on degrees $N$
+through $N+J$, for
+$J=\max(k+1,(l-1)(k+1)+k)$, such
+that the following three quantities tend to zero.
+\begin{align*}
+ &\sum_{i\ge0} R^i
+    |\Lambda(z^i H_N^l)-\lambda(z^i)|,\\
+ &\sum_{j>l,\ i\ge0} R^{i+j}
+    |\Lambda(z^i H_N^j)|,\\
+ &\sum_{1\le j<l,\ i\ge N} R^{i+j}
+    |\Lambda(z^i H_N^j)|.
+\end{align*}
+For $i\le k$ the first differences are
+exactly zero. The lower powers $1\le j<l$
+are deliberately uncontrolled on the first
+$N$ coefficients. Their prices can be very
+large.
+\end{lemma}
+
+\begin{proof}
+Write $M=lN$, $\omega_M(z)=\sqrt M(Mz-1)$,
+and for polynomials in a separate variable
+$w$ set
+\[
+  \mu_M(P)=(M+1)!\,\Lambda\big(z^M P(\omega_M(z))\big).
+\]
+We first compute the limit of these
+functionals on each fixed finite list of
+monomials.
+
+\paragraph{A Gaussian limit with alternating signs.}
+Before centering, the functional $E_M$ on
+powers of $t=Mz$ has values
+$E_M(t^i)=M^i(M+1)!/(M+i+1)!$. Thus
+\[
+        E_M((M+2)tP+t^2P')=M E_M(P)
+\]
+by checking monomials. Changing to
+$w=\sqrt M(t-1)$ gives
+\[
+ \mu_M(wP)=
+   -\mu_M\big((1+w/\sqrt M)^2 P'\big)
+   -\frac{2}{\sqrt M}\mu_M\big((1+w/\sqrt M)P\big).
+\]
+For $P=w^j$ the coefficient of $\mu_M(w^{j+1})$
+on collecting to the left is $1+(j+2)/M$.
+Starting at $\mu_M(1)=1$ this proves convergence
+to $\mu$ with
+$\mu(w)=0$, $\mu(w^{j+1})=-j\mu(w^{j-1})$
+for $j\ge1$. Equivalently
+$\mu(P)=\mathbb E P(iZ)$ with $Z$ a real
+standard Gaussian and $i^2=-1$.
+In particular the complex bilinear pairing
+$\mu(PQ)$ is nondegenerate on the polynomials
+of any bounded degree. For nonzero $P$, take
+$Q$ of the same degree with
+$Q(iu)=\overline{P(iu)}$ on the real axis.
+
+\paragraph{Solving a fixed system before moving it out.}
+For a functional $\nu$ consider the map
+\[
+          P\longmapsto
+                \big(\nu(w^jP^l)\big)_{0\le j\le k}.
+ \tag{MG1}\label{ex:mmmomentmap}
+\]
+For $\nu=\mu$ it has a nonzero zero $P_0$
+among polynomials of degree at most $k+1$.
+These are $k+1$ homogeneous equations of
+positive degree in $k+2$ complex unknowns.
+If only the origin solved them, the radical
+of their ideal would be the maximal ideal
+of the origin by the Nullstellensatz, contrary
+to Krull's height theorem \cite{ex:gorenstein}.
+
+Enlarge the allowed degree to
+$J=\max(k+1,(l-1)(k+1)+k)$.
+The derivative of \eqref{ex:mmmomentmap}
+at $P_0$ is onto. A linear dependence of
+its rows would give a nonzero polynomial
+$B$ of degree at most $k$ with
+$\mu(BP_0^{l-1}Q)=0$ for every $Q$ of
+degree at most $J$. This contradicts the
+nondegeneracy just proved. Fix all but
+$k+1$ coefficients using a nonsingular minor.
+The implicit function theorem with parameters,
+the parameters being the finitely many moments
+of $\nu$ through degree $k+lJ$, gives a ball
+about zero in the target on which the equations
+can be solved with uniformly bounded coefficients
+for all sufficiently large $M$ and $\nu=\mu_M$.
+
+Choose a fixed large $B_0>0$ putting
+\[
+               \frac{\lambda(\omega_M^j)}
+                            {B_0 M^{3k/2}}\qquad (0\le j\le k)
+\]
+inside this ball as a vector. This is possible
+since the numerator is $O(M^{3j/2})$.
+Take $P_M$ solving these equations and set
+\[
+       H_N(z)=\big((M+1)!\,B_0 M^{3k/2}\big)^{1/l}
+                           z^N P_M(\omega_M(z)).
+ \tag{MG2}\label{ex:mmH}
+\]
+The matching is exact on $\omega_M^j$ through
+$j=k$, hence on $z^j$ through the same order.
+
+\paragraph{The tails in both directions.}
+For fixed $i>k$ expand
+$z^i=M^{-i}(1+\omega_M/\sqrt M)^i$.
+In $\Lambda(z^i H_N^l)$ the terms at $j\le k$
+are $O_i(M^{j-i})$ by matching. Those at
+$j>k$ are $O_i(M^{3k/2-i-j/2})$ by boundedness
+of the finitely many moments and coefficients.
+Each tends to zero.
+
+For a bound uniform in $i,j$, the sum of the
+absolute coefficients of $H_N$ is at most
+$M^C((M+1)!)^{1/l}$ for a fixed $C$.
+Its least possible degree is $N$. Consequently
+\[
+    |\Lambda(z^i H_N^j)|\le
+      M^{Cj}\frac{((lN+1)!)^{j/l}}{(jN+i+1)!}
+                  \qquad (j\ge1).
+ \tag{MG3}\label{ex:mmstir}
+\]
+At $j=l$ this is bounded by $M^{Cl-i}$,
+which disposes of the weighted tail beyond
+any fixed integer larger than $Cl$. This
+proves the first limit.
+
+By Stirling's bounds the expression on the
+right in \eqref{ex:mmstir} is at most
+\[
+              N^{C'j}(l/j)^{jN}N^{-i}
+\]
+for all $j\ge1$ and large $N$, with $C'$
+depending only on the fixed parameters.
+Indeed bound the denominator first by
+$(jN)!\,N^i$ and use $(jN)!\ge(jN/e)^{jN}$.
+For $j>l$ the factor $l/j$ is at most
+$l/(l+1)$. After including $R^{i+j}$ the
+two geometric sums give a null bound. For
+$1\le j<l$ the growth at $i=0$ is at most
+exponential in $N$, while the tail starting
+at $i=N$ contributes a factor of order
+$(R/N)^N$. This proves both remaining limits.
+\end{proof}
+
+The factorials play two roles. Neighboring
+readings make a fixed nondegenerate pairing
+visible after a change of scale. Readings of
+higher powers are small because those powers
+must pay for the entire sum of their degrees
+at once. Charging each degree separately
+would lose the factor $(l/j)^{jN}$.
+

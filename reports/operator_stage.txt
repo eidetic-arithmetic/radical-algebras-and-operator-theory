@@ -1,0 +1,8 @@
+Line old 4 new 32 input and test dimensions 8 8 cross basis 15 largest squared weighted HS error 257/262144
+Incorrect ordinary transpose fails 6 test placements
+Pencil old 3 new 42 input and test dimensions 8 8 cross basis 7 largest squared weighted HS error 3/524288
+Incorrect ordinary transpose fails 0 test placements
+Repeated old 4 new 28 input and test dimensions 9 7 cross basis 14 largest squared weighted HS error 1/262144
+Incorrect ordinary transpose fails 0 test placements
+Extracted 23 directed labels and checked 9 elementary commutators
+Pencil ranks agree on the 81 integer tests, squared ranks 0 and 1

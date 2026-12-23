@@ -1,0 +1,107 @@
+\section{Any upper bounds on all long products}
+\label{ex:siprice}
+
+For a normed algebra write
+\[
+       s_m(A)=\sup_{\|x_1\|,\ldots,\|x_m\|\le1}
+                      \|x_1\cdots x_m\| .
+\]
+The condition $s_m^{1/m}\to0$ is topological
+nilpotence of the algebra. Even this leaves
+considerable freedom to weaken all products
+without sacrificing the ability to reach any
+state.
+
+\begin{theorem}[A prescribed price for composition]
+\label{ex:siproduct}
+For any sequence of strictly positive numbers
+$b_m$, $m\ge2$, one can require, in addition to
+Theorem~\ref{ex:simain},
+\[
+                  0<s_m(A)\le b_m \qquad(m\ge2).
+ \tag{CI14}\label{ex:sisequence}
+\]
+One may use the usual norm of $c_0$.
+\end{theorem}
+\begin{proof}
+Reduce $b_m$ if necessary to have $b_m\le2^{-m^2}$.
+At stage $n$, $D=(d_n+1)^2-1$ is known before
+the choice of the norms and the tolerance.
+In Lemma~\ref{ex:sithird} choose $r_n$ with
+product norm so small that
+\[
+                  s_m(E_n,r_n)\le b_m/4
+                        \quad(2\le m\le D).
+\]
+This uses just the $(m-1)$st power of its
+bilinear bound. Also take
+\[
+             (m-1)\delta_n\le 2^{-n-2} b_m
+                         \quad(2\le m\le D).
+\]
+There are only finitely many new demands.
+
+For two products of bilinear norm at most one
+differing by at most $\delta_n$, corresponding
+$m$-fold products on the unit ball differ by
+at most $(m-1)\delta_n$ by induction. For the
+temporary product $\circ$, the bound at length
+$m$ is the larger of the two old slot bounds
+in their respective norms. Thus if $S_{n,m}$
+is the larger of the bounds for $p_n,q_n$,
+\[
+        S_{n+1,m}\le
+          \max\{S_{n,m},b_m/4\}+2^{-n-2}b_m .
+\]
+This holds also for $m>D$, since the left
+side is then zero. Starting at zero gives
+$S_{n,m}\le b_m/2$ at every stage. For fixed
+$m$, iteration of $B_n$ converges pointwise
+to the $m$-fold product by the same argument
+as for associativity. Its bound is at most
+$S_{n,m}$ by the contractive projections.
+Nonvanishing follows from absence of zero
+divisors.
+
+Under the transport by $bS$ at the end of
+Section~\ref{ex:sitest} the bound changes by
+at most the factor
+$b^{m-1}\|S^{-1}\|\,\|S\|^m$. One can keep
+this at most one for every $m\ge2$ by a single
+choice of $b>0$.
+\end{proof}
+
+\subsection{How expensive can it be to recover the very same state?}
+
+Fix an increasing $G:[1,\infty)\to[1,\infty)$
+such that $R^k/G(R)\to0$ for each fixed positive
+integer $k$. We can choose the algebra so that
+for every $v$ and all sufficiently large $R$,
+\[
+          \inf_{\|w\|\le R}\|v-vw\|
+                       \ \ge\ \|v\|/G(R).
+ \tag{CI15}\label{ex:sigrowth}
+\]
+Indeed require $b_m\le 2^{-m}\inf_{R\ge1}
+G(R)R^{-m}$ for $m\ge2$. These are strictly
+positive bounds. In the sum norm of the
+unitization we have
+\[
+     \|(1-w)^{-1}\|\le 1+R+\sum_{m\ge2}b_m R^m
+                                \le G(R)
+\]
+eventually, by the geometric series for the
+inverse. Apply this to $v=(v-vw)(1-w)^{-1}$.
+For instance one may prescribe
+$G(R)=\exp((\log R)^2)$. The price of returning
+a unit state with error below $\varepsilon$
+then exceeds $\exp(\sqrt{\log(1/\varepsilon)})$
+for all sufficiently small $\varepsilon$.
+
+Consequently even for one fixed nonzero state
+there is no bounded approximate identity on that
+state. The replacement $vw\simeq v$ has to use a
+resource unbounded in the norm which measures all
+the states, although $vA$ is dense. An arbitrarily
+accurate return and a boundedly priced return
+impose different conditions on the multiplication.

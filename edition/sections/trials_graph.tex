@@ -1,0 +1,114 @@
+\section{How one analytic graph can preserve many tests}
+\label{ex:trgraph}
+
+Use variables $x,u_1,\ldots,u_k$. Choose $r>0$
+so small that $h$ is holomorphic on a neighborhood
+of $|x|\le r$, and $R_j>1$. On the polydisk
+$|x|<r$, $|u_j|<R_j$ take the Hilbert space of
+power series with norm
+\[
+   \|F\|_s^2=\sum_{a,\alpha}|F_{a,\alpha}|^2
+         r^{2a}\prod_j R_j^{2\alpha_j}
+                  (1+a+|\alpha|)^{2s},\qquad s\ge0 .
+ \tag{OT4}\label{ex:trdisk}
+\]
+The case $s=0$ suffices for operators. We allow
+a larger $s$ to control multiplication of two
+variable inputs later on. Cauchy--Schwarz
+gives continuous point and derivative evaluations
+on the open polydisk and uniform control of
+the tails on smaller closed polydisks.
+
+For $n,D\ge1$ let $L_{n,D}$ be the map
+substituting
+\[
+                u_j=\exp(n\lambda_j h(x))
+ \tag{OT5}\label{ex:trgraphsub}
+\]
+and retaining the Taylor coefficients through
+degree $D-1$ in $x$. This makes sense near
+$x=0$, where all the substituted values are
+one. It maps continuously onto the space of
+polynomials modulo $x^D$, since the powers
+of $x$ are available. Write $I_{n,D}$ for
+its kernel. The kernel is invariant under
+coordinate multiplication. We need a quotient
+by such a kernel to preserve a given finite
+part of the Hilbert space.
+
+\begin{lemma}[Keeping finitely many tests]
+\label{ex:trkeep}
+Suppose the real $\lambda_j$ are rationally
+independent. Let $\pi$ be any continuous
+linear map from the space \eqref{ex:trdisk}
+to a finite-dimensional normed space. Then
+\[
+           \lim_{n\to\infty}\ \lim_{D\to\infty}
+                         \|\pi|_{I_{n,D}}\|=0 .
+ \tag{OT6}\label{ex:trkernel}
+\]
+This holds in any fixed equivalent Hilbert norm.
+In particular the orthogonal projections onto
+$I_{n,D}$ become arbitrarily small on any given
+finite-dimensional subspace in the same order
+of choices.
+\end{lemma}
+\begin{proof}
+For fixed $n$ the kernels decrease with $D$.
+The inner limit is the norm on their intersection
+$I_{n,\infty}$. This follows by weak compactness
+of the unit ball, taking a subsequence of near
+maximizers and using finite dimensionality of
+the range of $\pi$.
+
+Choose a continuous injective curve $x(t)$,
+$0\le t\le t_0$, within $|x|<r$, starting at
+zero and satisfying $h(x(t))=it$. Indeed if the
+order of $h$ is $m$, a choice of the $m$th root
+of its nonvanishing factor writes $h(x)=g(x)^m$
+with $g$ a local coordinate. Use the inverse
+coordinate on a ray. For $F\in I_{n,\infty}$,
+the analytic identity at zero continues along
+this whole curve since the substituted points
+remain inside the open polydisk. Thus
+\[
+        F\big(x(t),e^{in\lambda_1t},\ldots,
+                         e^{in\lambda_kt}\big)=0 .
+\]
+
+Take any bounded sequence of such $F_n$,
+allowing a subsequence of indices tending to
+infinity. On extracting a weakly convergent
+subsequence, convergence to its limit $F$ is
+uniform on smaller closed polydisks by the
+tail estimate. Fix $0<t<t_0$ and $u$ on the
+unit $k$-torus. There are $t_n\to t$ on
+this subsequence such that
+$(e^{in\lambda_j t_n})_j\to u$. Indeed the
+real flow $(e^{i\lambda_j v})_j$ is dense on
+the torus by Kronecker's theorem, since its
+only annihilating character is trivial. A
+sufficiently long bounded segment is a net of
+any prescribed accuracy by compactness. Every
+translate is as good a net. Use, for instance,
+the intervals $[nt-\sqrt n,nt+\sqrt n]$ for $v$
+and put $t_n=v/n$.
+
+It follows that $F(x(t),u)=0$ on the entire
+unit torus. The one-variable identity theorem
+applied successively in $u_j$ and finally in
+$x$ gives $F=0$. Hence no subsequence of
+unit vectors in these kernels can have images
+under $\pi$ bounded away from zero. This proves
+\eqref{ex:trkernel}. For the last assertion take
+$\pi$ to be the orthogonal projection onto the
+specified space and use equality of the norms
+of an operator and its adjoint.
+\end{proof}
+
+The order of the limits is essential to this
+argument. For the requested accuracy first
+choose a sufficiently late $n$ from the allowed
+set. Only then truncate, taking $D$ sufficiently
+large. Nothing requires that the graph be
+defined on the whole $x$ disk.

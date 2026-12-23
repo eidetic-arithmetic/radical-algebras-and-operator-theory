@@ -1,0 +1,7 @@
+Step 1 to 3, negative exponents for eta, lambda, epsilon: 16, 8, 72
+  Bilinear errors bounded by 2 to [-30, -15], tolerance 2 to -15
+  Verified 27 structure entries, 2 exact divisions, 1 failed returns
+  Protected lower bound mu_2 = 2 to -73 and L_2 <= 2 to 148
+Step 3 to 15, negative exponents for eta, lambda, epsilon: 512, 1024, 65536
+  Bilinear errors bounded by 2 to [-4077, -3567], tolerance 2 to -500
+  Verified 3375 structure entries, 18 exact divisions, 3 failed returns

@@ -1,0 +1,134 @@
+\section{The products one has to distinguish}
+\label{ex:frproducts}
+
+Keep the notation of the finite construction.
+For the two spaces use the polynomial
+coordinates $V(z),W(z)$ of degree below
+$D$ in which $S_\pm$ are multiplication
+by $z$ modulo $z^D$. Explicitly $z^l$
+times a constant label and word at zero
+is that same entry at position $l$ multiplied
+by
+\[
+                d_l=\xi^{\lfloor l/N\rfloor+
+                                    \lfloor l/N^2\rfloor}.
+ \tag{F16}\label{ex:frweight}
+\]
+The norms from \eqref{ex:frnorm} are
+retained. In particular the conversions
+of coordinates may be very expensive.
+They are fixed before the next choices.
+
+For label coordinates $j,i$ form the matrix
+of products
+\[
+                   (W V)_{ji}(z)=W_j(z)V_i(z)
+ \tag{F17}\label{ex:frproduct}
+\]
+over $\mathcal A[z]$ with $z$ central.
+The two labels are kept, with no summation.
+There is a subspace $P$ of
+$G^\vee\otimes G$ on which we must not
+use the crossing to make a distinction.
+It is the span, for all old $p,s,v,f$, of
+\[
+                      \sum_{a=1}^2 Y_{s,a} f\otimes X_{p,a} v .
+ \tag{F18}\label{ex:frP}
+\]
+Use separate bases adapted to the retained
+frames on each side, extended by the
+remaining old labels and the auxiliary ones.
+This does not require the two bases to be
+dual to one another. In these coordinates
+$P$ consists of two equal diagonal
+rectangles and zeros elsewhere. Each
+rectangle runs over \emph{all} births
+on both sides for one value of $a$.
+In a rectangle the entries are arbitrary. The same description holds
+for $P\otimes\mathcal A$ with word-valued
+entries.
+
+\begin{lemma}[A product surviving both truncations]
+\label{ex:frproductlemma}
+Set
+\[
+       L=d(1+N+N^2)+1,\qquad H_0=2(m+1)L .
+\]
+Suppose $H_0<D$. If $\pi_-V\ne0$ and
+$\pi_+ W\ne0$, some coefficient
+$[z^u] W V$ for $0\le u<H_0$ lies outside
+$P\otimes\mathcal A$.
+\end{lemma}
+\begin{proof}
+Give $z$ weight one and every letter weight
+$L$. The projections in \eqref{ex:frdigitsmap}
+use only positions below $L$ and words
+through length $m$. Consequently each vector
+has a nonzero term of weight below $(m+1)L$.
+
+Take their lowest nonzero weighted parts.
+For the moment work before any truncation
+in the full free polynomial algebra with
+central $z$. This is a domain, as follows
+by ordering words by length and then
+lexicographically and taking leading
+coefficients in $\mathbb C[z]$. The product
+matrix of the two parts therefore has
+support a nonempty rectangle, the product
+of their two supports on the label sets.
+It cannot be in the subspace of equal
+diagonal rectangles. Indeed a nonempty
+rectangle contained in the permitted
+positions has to lie in a single diagonal
+rectangle, and its required
+equal copy would be missing.
+
+The product just used is the entire part of
+lowest weight. Its weight is below $H_0$,
+so all word lengths are less than $2(m+1)$,
+hence at most $M$. No terms of this part
+are lost to the word cutoff. The space
+$P\otimes\mathcal A$ is graded by word length,
+so the failure of membership on this part
+is detected at some $z$ coefficient below
+$H_0$. There is no loss at the $z$ cutoff
+either.
+\end{proof}
+
+\paragraph{Allocating the coefficient tests.}
+Choose a basis $\phi_0,\ldots,\phi_{q-1}$
+of the annihilator of $P\otimes\mathcal A$
+in the dual of the space of word-valued
+label matrices. We specify $\phi_0$ first.
+For each word $w$ through length $M$, use a
+different auxiliary row $j(w)$ other than
+$*$. Let
+\[
+                  \phi_0(Z)=\sum_{|w|\le M}
+                                  [w]\, Z_{j(w),*},
+ \tag{F19}\label{ex:frfirst}
+\]
+where $[w]$ takes the coefficient of the
+word. This vanishes on $P\otimes\mathcal A$.
+The number $q$ is independent of $N$.
+Thus we can and do take $N$ so large that
+$qH_0<D$, since $H_0$ grows only quadratically
+in $N$.
+
+Now fix all the choices through $\xi$ of
+Section~\ref{ex:frdigits}. For $\eta$ small,
+$\|E_-^* v\|,\|E_+^* w\|\ge 1/(2\sqrt2)$
+on vectors of norm at most two implies
+nonzero projections as in the lemma, using
+\eqref{ex:frprojection} on the first
+component $V$ of $v$ and the second component
+$W$ of the linear functional corresponding
+to $w$. By compactness there is $c>0$ with
+\[
+         \max_{\substack{j<q\\u<H_0}}
+                    |\phi_j([z^u] W V)|\ge c
+ \tag{F20}\label{ex:frc}
+\]
+on all these pairs. We need no lower bound
+on $c$ before fixing the block norms.
+

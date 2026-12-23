@@ -1,0 +1,7 @@
+D=8, H=1, g=2, dimension 1792, last test 7 independent words
+D=27, H=5, g=3, dimension 6048, last test 7 independent words
+D=64, H=11, g=5, dimension 14336, last test 7 independent words
+(F24) 14166641664 high-power entries compared by exact sparse multiplication
+(F26) 22176 marked word moments including both orders of the two births
+  442 nonzero high readings when keeping only the first of two copies
+  952 nonzero commutator entries with order reversed in (F21)

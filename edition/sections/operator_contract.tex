@@ -1,0 +1,215 @@
+\section{Recovering the full unit ball}
+\label{ex:opcontract}
+
+The separation argument takes a cross map
+between two old slots. Its pairing with an
+old test is half the desired pairing, even
+before paying for the padding. For deciding
+whether a functional vanishes this was enough.
+If the means must be available at a given
+operator norm, a factor two can change an
+answer.
+
+Here we give an approximation that loses
+nothing in norm. It also determines the
+entire trace class annihilator, including
+the equations on infinite lists with summable
+cost. We state the result in one sort. The
+same proof works on any fixed finite set
+of sorts with the maximum norm.
+
+Use the two-ended steps of Sections
+\ref{ex:opstage}, \ref{ex:opbranch} or
+\ref{ex:opobservable}, including their
+extensions to matrix specifications. Allow
+fresh coordinates and new labels on arrival,
+with no other intermediate step. We need the
+trace spaces $D_n$ to persist under the
+isometric embeddings, each contained in the
+trace annihilator of its stage algebra.
+These conditions apply also to the nonunital
+construction. Write $K$ for the completed
+space and put
+\[
+           \mathcal C=\{T\in B(K):
+                \operatorname{tr}(T Z)=0
+                       \quad(Z\in\bigcup_n D_n)\}
+ \tag{JO87}\label{ex:opcontractset}
+\]
+with the indicated extensions by zero.
+The definition makes no reference to the
+acts constructed at later stages.
+
+\begin{theorem}[Approximation with no loss in norm]
+\label{ex:opcontractthm}
+The free tolerances of the construction can
+be chosen so that there are ultraweakly
+continuous completely contractive linear
+maps
+\[
+                   \Phi_n:\mathcal C\longrightarrow E_n
+ \tag{JO88}\label{ex:opapproximants}
+\]
+whose values, extended by the coherent lifts,
+converge strongly to the argument and whose
+adjoints converge strongly to its adjoint.
+Here the adjoints mean $\Phi_n(T)^*$.
+The same convergence holds at every matrix
+size. When the stages are finite dimensional,
+each map has finite rank.
+
+In particular the weak operator closure of
+$E_\infty$ is $\mathcal C$, with no adjoining
+of the identity needed when the $D_n$ have
+trace zero. Its trace class annihilator is
+exactly the trace norm closure of $\bigcup_n D_n$.
+The approximants in \eqref{ex:opapproximants}
+are nilpotent, with a common finite bound on
+the index for each fixed $n$.
+\end{theorem}
+
+\begin{proof}
+On the diagonal lifts use the orthogonal
+powers filtration and the weights of
+\eqref{ex:opsmall} for the two padding
+actions. These lifts are completely isometric.
+Indeed amplification retains the unaltered
+old block and on each quotient or full
+padding action it uses the same finite
+layers tensored with the matrix multiplicity.
+Before reweighting, every block is a compression
+of a repeated old action, so the same
+$\delta$ estimate holds at every size.
+For the adjoint prescription take the
+adjoint of the entire amplified matrix,
+which supplies also the transpose of the
+matrix indices.
+
+Use the linear cross lift $L_n$ which on
+the old-to-old part is exactly its argument.
+Choose the padding small enough that
+\[
+        \|L_n(T)-P_+^* T P_-\|\le\epsilon_n\|T\|
+ \tag{JO89}\label{ex:opcompleteerror}
+\]
+at every matrix size on $D_n^\perp$, with
+$\sum_n\epsilon_n<\infty$. Here the maps
+$P_-,P_+$ read the old slots of their
+respective ends. To see the size independence
+in finite dimensions, the correction divided
+by the padding parameter is a finite sum
+of fixed operators times matrix-entry
+functionals, each entry being a compression
+also at matrix sizes. For \eqref{ex:optreefill},
+the fixed left inverse, copying map and
+coordinate maps are all tensored with identities
+on the extra multiplicity, and $T$ acts on
+the corresponding amplified slots. This gives
+a bound independent of the multiplicity.
+The adjoint part works in exactly the same
+way. All these linear lifts are ultraweakly
+continuous. They use compressions, tensoring
+by identities, fixed bounded maps and the
+paired adjoint operations. The tensoring
+assertion follows on vector pairings as
+in Theorem~\ref{ex:opunivthm}, then on
+absolutely summable sums of such pairings.
+No earlier upper bound on padding or errors
+is affected by a further decrease.
+
+For $T\in\mathcal C$ denote by $T_n$ its
+compression to $K_n$. It lies in $D_n^\perp$
+by definition. Put $A_1=0$ and write
+$a_n=n/(n+1)$. With the two diagonal lifts
+as in \eqref{ex:optriangle} take
+\[
+      A_{n+1}=\frac1{1+\epsilon_n}
+          \begin{pmatrix}
+             a_n\widehat A_n^- & 0\\
+             (1-a_n^2)L_n(T_n) & a_n\widehat A_n^+
+          \end{pmatrix}
+ \tag{JO90}\label{ex:opbalanced}
+\]
+and zero on any fresh coordinates.
+This lies in $E_{n+1}$. For $0\le a<1$,
+\[
+                           \begin{pmatrix} a&0\\1-a^2&a\end{pmatrix}
+\]
+is a contraction. Its singular values are
+$1,a^2$, by their product and sum of squares.
+Use this matrix on the two norms of the
+components of a vector, with the ideal
+old-to-old cross term first. The extra cost
+of \eqref{ex:opcompleteerror} on the unit
+ball is at most $\epsilon_n$. Induction
+proves complete contractivity. This gives
+$\Phi_n(T)=A_n$. Its coherent extension also
+has the same norm at every matrix size.
+The extension is ultraweakly continuous,
+as can first be checked on pairs of vectors
+in a common finite stage of the increasing
+union and then by norm approximation of
+the resulting trace tests.
+
+\paragraph{Where the missing half is recovered.}
+For a fixed $v\in K_l$ and $n\ge l$, view
+all vectors on the completed space. Reading
+\eqref{ex:opbalanced} on the embedded $v$ gives
+\[
+    A_{n+1}v=\alpha_n A_n v+\beta_n T_n v+e_n,\qquad
+    \alpha_n=\frac{a_n}{1+\epsilon_n},\quad
+    \beta_n=\frac{1-a_n^2}{2(1+\epsilon_n)} .
+ \tag{JO91}\label{ex:oprecur}
+\]
+Here $e_n\in K_{n+1}\ominus K_n$ and
+$\|e_n\|\le (1-a_n^2)\|T\|\|v\|$.
+Indeed the two identical diagonal lifts
+give the old result exactly before the
+scalar factor, and the projection of the
+cross term onto the embedded $K_n$ is exactly
+half $T_n v$. Its norm before projection
+is bounded using \eqref{ex:opcompleteerror}.
+The same calculation for the adjoints
+just exchanges the two ends.
+
+We have
+\[
+         \prod_{n=l}^N\alpha_n\longrightarrow0,\qquad
+         \sum_n |1-\alpha_n-\beta_n|<\infty,\qquad
+         \sum_n\|e_n\|^2<\infty .
+\]
+For the middle assertion use
+$1-\alpha_n-\beta_n=(\epsilon_n+
+(1-a_n)^2/2)/(1+\epsilon_n)$.
+On iterating \eqref{ex:oprecur}, the initial
+term and each fixed early error are multiplied
+by products tending to zero. The tail of
+the error sum is small uniformly by orthogonality
+of the $e_n$. For the remaining terms one may
+replace $\beta_n$ by $1-\alpha_n$ at a cost
+tending to zero by the middle assertion.
+This gives nonnegative weights with sum
+tending to one and weight on each fixed
+initial segment tending to zero. Since
+$T_n v\to T v$, the limit is $Tv$. The
+adjoint limit follows identically. Extend
+from the dense union by the uniform norm
+bounds, also at every matrix size.
+
+Finally all coherent acts belong to $\mathcal C$
+by persistence. The approximation gives
+equality with the weak operator closure.
+Trace class duality and the closed subspace
+form of Hahn--Banach give the assertion
+about the entire preannihilator.
+\end{proof}
+
+In particular, in the finite-stage unital
+cases there is one sequence of finite-rank
+maps of norm at most one at all matrix levels,
+taking the identity itself to nilpotents and
+recovering it on every vector and every
+adjoint vector. The rank of a map here refers
+to its space of values. Its values as operators
+on the limit space need not have finite rank.
+

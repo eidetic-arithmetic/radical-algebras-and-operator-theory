@@ -1,0 +1,226 @@
+\section{A closed space of generators}
+\label{ex:zspace}
+
+A dense set of generators may fail to contain
+even one specified line. We now put a whole
+closed copy of $c_0$ inside the set of generators
+together with zero. In fact we can allow series
+in all its directions simultaneously. The
+restriction on the inputs here differs from
+a countable union of compact families.
+
+\begin{theorem}[A closed space of generators and its products]
+\label{ex:zlinear}
+The algebra of Theorem~\ref{ex:zmain}
+can be chosen to have a complemented closed subspace $S$
+isomorphic to $c_0$ with a basis $(u_i)_{i\ge1}$.
+Put $u_0=a$. Write $u_w$ for the product along
+a nonempty finite word $w$ on the nonnegative
+integers. Form all the expressions
+\[
+   v=\sum_{i\ge0} c_i u_i
+        +\sum_{l\ge2}\ \sum_{|w|=l} c_w u_w,
+   \qquad (c_i)\in c_0,\qquad
+                |c_w|\le m^{|w|}\quad(|w|\ge2)
+ \tag{Z7}\label{ex:zwords}
+\]
+where $m$ is any positive integer. The second
+sum converges absolutely. These values form a
+dense proper subalgebra $E$ of $A$. For
+\emph{every} $0\ne v\in E$ we have $[v]=A$.
+In particular any proper closed subalgebra
+meets $E$ only at zero. The algebra $E$ is
+neither a countable union of compact sets nor
+complete in the inherited norm.
+\end{theorem}
+
+\begin{proof}
+We may require $s_l(A)\le2^{-l^2}$ for $l\ge2$,
+as in the preceding proof. First we explain
+how to choose an arbitrary succession of unit
+polynomials $u_i$ in $a$ with
+\[
+                 \|M_{u_i}\|\le e_i\le 2^{-i^2}
+ \tag{Z8}\label{ex:zsmall}
+\]
+where $e_i>0$ is requested only after all
+earlier choices. We use the extra coordinates in the
+construction.
+
+At arbitrarily late steps take a unit
+coordinate vector in the extra space $K$,
+using a step with $K\ne0$. Its multiplication
+in the temporary table is zero. Thus in the
+new stage its multiplier norm is at most
+$\delta_n$ in the primary norm and at most
+$\gamma\delta_n$ in the secondary norm.
+At every further inclusion the larger of
+these two operator bounds increases by at
+most the new bilinear error, provided the
+third norm $r$ also gives a small bound on
+the old multiplier. We require at step $j$
+that multiplication in $r_j$ have norm at
+most $\delta_j$. This is possible by
+Lemma~\ref{ex:sithird}, choosing the tolerance
+first and then the third norm, before choosing
+the deformation. The old element has third
+norm at most one. The temporary primary
+bound uses the old primary and secondary
+bounds and the temporary secondary bound
+uses the old secondary and third bounds.
+Thus in the completion the multiplier norm
+is at most $2\sum_{j\ge n}\delta_j$.
+Equivalently, the same estimate follows
+by testing on the dense union.
+
+The chosen extra coordinates form part of
+the $c_0$ coordinates of
+Section~\ref{ex:sispace}. At distinct stages
+they therefore span a complemented copy of
+$c_0$. Approximate each by a polynomial
+without constant term and normalize, making
+the errors summable with arbitrarily small
+sum and preserving \eqref{ex:zsmall}. This
+retains complementability. Indeed adding
+the sum of the coordinate functionals times
+the corresponding errors to the identity
+gives an invertible map by the Neumann
+series, since the coordinate functionals
+are uniformly bounded. We have obtained
+the claimed freedom of choice.
+
+\paragraph{Controlling tails of products.}
+A word of length $l\ge2$ with largest
+index $i>0$ has norm at most
+\[
+             \min(e_i,2^{-l^2})
+                   \le\sqrt{e_i}\,2^{-l^2/2}.
+\]
+There are at most $(i+1)^l$ such words.
+For fixed $m$ and $i$ put
+\[
+               H_m(i)=\sum_{l\ge2}
+                          (m(i+1))^l 2^{-l^2/2}.
+\]
+This is finite. Require in addition
+$\sqrt{e_i}(1+H_i(i))\le 2^{-i}$.
+These estimates, together with the
+single word of each length using only
+zero, give absolute convergence and a
+bound $B_m$ for the nonlinear sum, depending
+only on $m$ and the displayed majorants.
+The bound is uniform in all choices still
+to be made. A term of length one in a
+tail need have no useful norm bound beyond
+its coefficient. Its multiplier norm,
+however, is bounded by $|c_i|e_i$.
+
+For the next argument restrict the linear
+coefficients also by $|c_i|\le m$.
+All partial linear sums have norm at most
+$C m$ by the $c_0$ equivalence above, with
+a fixed $C$ chosen before the first
+polynomial approximation. Thus take
+$R_m=Cm+B_m$ as a uniform bound for
+\eqref{ex:zwords} and its restrictions
+to initial alphabets. Write $v_n$ for
+the restriction to $0,\ldots,n$.
+Commutativity and the multiplier bound
+give
+\[
+       \|v^2-v_n^2\|
+        \le 2R_m\sum_{i>n}
+             \big(m e_i+\sqrt{e_i}H_m(i)\big).
+ \tag{Z9}\label{ex:zsquare}
+\]
+The estimate uses no prescribed decay
+of the linear coefficients.
+
+\paragraph{Paying after seeing a finite alphabet.}
+Fix a countable dense list $y_1,y_2,\ldots$
+in $A$. Once $u_1,\ldots,u_n$ have been
+chosen, the possible $v_n$ for coefficient
+bound $m=n$ form a compact set, by the
+uniform summability at lengths at least
+two and compactness of the coefficient
+disks. Every such value is a convergent
+germ in $a$. To check this, write the
+finitely many polynomials as $p_i(z)$,
+including $p_0(z)=z$. On a sufficiently
+small closed disk $n\sum_{i=0}^n|p_i(z)|<1$,
+so the word series defines a germ. Its
+evaluation agrees with the sum in $A$
+by continuity of holomorphic functional
+calculus at the quasinilpotent $a$, or
+by integrating on a smaller circle.
+
+Restrict to $\|v_n^2\|\ge 1/n$. For each
+$j\le n$, some positive-degree polynomial
+in $v_n^2$ approximates $y_j$ within $1/n$
+by Theorem~\ref{ex:zmain}. By compactness
+there is a finite menu of polynomials
+for each target and an $\eta_n>0$ such
+that replacing $v_n^2$ by any vector
+within $\eta_n$ still allows error less
+than $2/n$ with some member of the menu.
+Use $\eta_n=1$ for an empty test.
+
+At every later choice $i$ impose, for
+each $1\le n<i$,
+\[
+      2 R_n\big(n e_i+\sqrt{e_i} H_n(i)\big)
+                                 <2^{-i}\eta_n .
+\]
+Only finitely many positive bounds have
+been requested. For any fixed nonzero
+$v$ from \eqref{ex:zwords}, we have
+$v^2\ne0$ by injectivity. Eventually all
+its coefficients satisfy the bounds with
+$m=n$, and $\|v_n^2\|\ge1/n$. Now
+\eqref{ex:zsquare} gives $\|v^2-v_n^2\|<\eta_n$.
+Thus every $y_j$ lies in $[v^2]\subseteq[v]$.
+
+\paragraph{How large is the resulting algebra?}
+Sums and scalar multiples still satisfy
+some exponential bound. In a product the
+coefficient at length $l$ has at most
+$l-1$ splits of the word, absorbed by
+increasing the base. First multiply finite
+restrictions, then use continuity and
+absolute convergence of the nonlinear
+part. Thus $E$ is a subalgebra. It contains
+$a$ and all of $S$. Since $S$ is closed
+and infinite dimensional, Baire excludes
+a countable union of compact sets covering
+$E$.
+
+Finally $E$ is proper. The nonlinear parts
+form a countable union of compact sets
+by the uniform tail estimates and compactness
+of the coefficient disks. The space
+$S+\mathbb C a$ has infinite codimension,
+since infinitely many of the original
+$c_0$ coordinates were omitted, and the
+change of basis was invertible. If $E=A$,
+the Banach quotient by this closed subspace
+would be a countable union of compact sets,
+which is impossible. Properness and density
+give incompleteness.
+\end{proof}
+
+Read \cite{ex:zread} already obtained incomplete
+normed examples without nonzero proper closed
+subalgebras. Here $E$ has a topologically
+simple Banach completion and contains an
+infinite-dimensional closed complemented
+subspace of that completion.
+
+Notice the two different uses of completeness.
+The entire infinite list of linear coefficients
+is available in the closed subspace $S$.
+Passing from $E$ to its completion allows
+limits of nonlinear expressions without any
+common bound on their coefficients. It is
+this second passage that the argument does
+not control.
+

@@ -1,0 +1,130 @@
+\section{When no exception is possible}
+\label{ex:mmrapid}
+
+We recall the part of Claude's finite step
+\cite[Lemma 3.2]{ex:opclaude} which permits
+the decay to be imposed. For a strict
+contraction block $t$ on $K$ and any
+prescribed norm and splitting errors,
+that step first chooses a finite number
+$D$ of copies. With $d=\dim K$ and
+$X=t\otimes I_D$ it then gives blocks
+$S$ on $K^D$ arbitrarily close to $X$
+with the first two properties of
+Lemma~\ref{ex:mmbranch} at this step.
+The input copies are the first and last.
+The positive margin is chosen \emph{after}
+$S$.
+
+For clarity about this order, in that
+construction use a small $\tau>0$ and
+\[
+        (Yv)_j=u_j t v_j+\tau v_{j-1}
+            \qquad (0\le j<D,\quad v_{-1}=0),
+\]
+where $u_0=-1,u_{D-1}=1$, the others have
+modulus at most $\tau$, and
+$\prod_j(1-u_j z)=1\bmod z^d$.
+Such a choice is obtained by factoring the
+truncation of $(1-z^2)^{-1/L}$ before degree
+$d$ and using $L$ copies of the factors.
+For large $L$ the truncation is uniformly
+near one on $|z|\le1/\tau$, giving the stated
+root bound. Pad with zeros to get $D\ge2d+1$.
+Then $Y^D=0$, since the successive factors
+$Y-u_j X$ kill successive slots, commute and
+multiply to $Y^D$. For cyclic $e$ of $t$
+the vectors $X^i Y^j[e]_0$, $i<d,j<D$,
+form a basis. Indeed their span contains the
+first slot and applying $Y-u_j X$ to slot
+$j$ supplies the next one.
+
+Let $S$ act by increasing $i$ by one, except
+that from $i=d-1$ it goes to $i=0$ in the
+next $j$, multiplied by $\xi$, with zero
+at overflow. Then $S^d=\xi Y$ and $S\to X$
+in norm as $\xi\downarrow0$ with $D,Y$
+fixed. Since $Y$ is within $2\tau$ of
+$X(P_+-P_-)$ for the two end projections,
+$(Y^2\pm SY)/2$ approximate $X^2P_\pm$
+respectively. Multiply these by $p_\pm(S)$
+for the requested $t^2p_\pm(t)$, add and
+normalize into the unit ball. The coefficients
+of the representatives of degrees below $d-2$
+are bounded on this finite unit ball.
+The resulting polynomials in $S$ are divisible
+by $S^2$ in the sense of membership in
+$S^2\mathbb C[S]$. Thus the splitting errors
+can be made arbitrarily small by taking
+$\tau$ small and then $\xi$ small.
+
+Finally $S^{d^2}$ has range with zero first
+slot and kernel containing the last slot,
+by $Y^d$. In a single nilpotent chain the
+latter kernel is the range of $S^{dD-d^2}$.
+A vector $v$ nonzero in the first slot has
+chain order less than $d^2$, so
+$S^2\mathbb C[S]v$ contains the last slot,
+as $dD-d^2\ge d^2+1$. This separates any
+$w$ nonzero there, and compactness gives
+the first property of Lemma~\ref{ex:mmbranch}.
+
+\begin{proof}[First assertion of Theorem~\ref{ex:mmmain}]
+Start with a small cyclic nilpotent strict
+contraction of dimension three. At each
+level take
+\[
+        \beta_n=2^{-n-5}\min(1,\mu_2,\ldots,\mu_n)
+\]
+using just one in the initial minimum.
+Extend the old operators by repetition on
+all copies. The extension preserves norms,
+products and adjoints and reduces the
+included space. On the limit Hilbert space
+let $\widehat t_n$ denote the operator so
+extended through all later levels.
+
+One can in fact impose $\|T_0^j\|\le b_j$
+for any given positive $b_j$, $j\ge1$.
+Start with strict inequalities at the first
+stage. Suppose the strict bounds hold at a
+stage of dimension $d$. After $D$ is known
+there are only finitely many inequalities
+to preserve through $j=dD-1$. At $\xi=0$
+the powers for $j\ge d$ are zero. Continuity
+therefore permits the choice of $\xi>0$.
+Higher powers vanish. Choose the errors
+$\|\widehat t_{n+1}-\widehat t_n\|$ summable
+and sufficiently small that
+\eqref{ex:mmtransfer} holds with $\gamma_n=2^{-n}$
+for the limit $T_0$. Explicitly after level $n$
+choose a radius on which evaluating all the
+representatives of degree below $\dim K_n$
+for $\mathcal I_1(t_n)$ changes the operator
+by at most $2^{-n}$. The radius exists by
+boundedness of their coefficients and
+telescoping powers of contractions.
+At step $j$ use less than $2^{-j-2}$ times
+the least radius so far. This gives all the
+requirements. Lemma~\ref{ex:mmbranch} applies.
+
+Take $b_j\le 2^{-j^2}$ so that
+$j\|T_0^j\|^{1/j}\to0$. The conclusion is
+now the criterion of \cite[Theorem 6.3(ii)]{ex:mmrapid}.
+Here is also the elementary entire function
+argument in this case. For any nonzero $x,f$
+the function
+\[
+              z f((I-zT_0)^{-1}x)
+                 =\sum_{j\ge0} f(T_0^j x)z^{j+1}
+\]
+is entire of order zero by the bounds on
+$b_j$ and is not a polynomial. Indeed $T_0$
+is injective by transitivity, and every
+$T_0^j x$ is cyclic. If the function took
+any value only finitely often, subtracting
+that value would give an entire function
+of order zero with finitely many zeros,
+hence a polynomial by Hadamard factorization.
+Apply \eqref{ex:mmdet}.
+\end{proof}

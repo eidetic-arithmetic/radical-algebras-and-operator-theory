@@ -1,0 +1,4 @@
+GJ4 graph differential identities 12 and clock jet coefficients 60
+GJ6 216 weighted comparisons and a deliberate carry
+GJ8 12 exact scale coefficients
+No finite test verifies the analytic estimates or the completed algebra.

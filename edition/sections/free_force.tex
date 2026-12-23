@@ -1,0 +1,129 @@
+\section{What commutation with the crossing forces}
+\label{ex:frforce}
+
+\begin{proof}[Completion of Proposition~\ref{ex:frstep}]
+We prove the last assertion by taking $g$
+large, independently of the subsequent
+small choice of $\lambda>0$.
+
+First assume exact commutation in
+\eqref{ex:frcomm}. Compress off the fresh
+reducing summands. Begin with a single
+matrix entry $X$ of the resulting operator.
+It is a contraction and commutes with $S$
+and the specified word operations. Write
+\[
+                M_0=X_{--}:Q_-\to Q_-,
+                 \qquad N_0=X_{++}^\vee:Q_+\to Q_+ .
+\]
+For every power in \eqref{ex:frhigh}, commuting
+$X$ across the lower left block pairs its
+two diagonal corners. Thus at $s=jH_0+u$,
+after division by $\lambda g^j$,
+\[
+     \phi_j\left([z^u]\big(W\,M_0(V)-N_0(W)\,V\big)\right)
+                               =O(g^{-1})
+         \quad(0\le u<H_0,\ 0\le j<q)
+ \tag{F27}\label{ex:frmatch}
+\]
+on unit balls. The constants are uniform
+over the contractions and the choices of
+extra tests, since $\lambda$ cancels.
+
+\paragraph{An independent position on each side.}
+To see exactly what these estimates imply
+let $g\to\infty$ along a sequence and take
+limits of the contractions in the finite
+spaces. Retain the notation $M_0,N_0$ for
+the limiting entries. For each $u<H_0$
+the matrix in \eqref{ex:frmatch} now belongs
+to $P\otimes\mathcal A$ and therefore has
+zero row and column at $*$. Set $W$ equal
+to the constant empty word with label $*$
+on the reading side. The $*$ row gives
+\[
+                M_0(V)=a(z)V\bmod z^{H_0},
+          \qquad a(z)=(N_0(W))_*\bmod z^{H_0}.
+ \tag{F28}\label{ex:frleft}
+\]
+Set $V$ equal to the corresponding input
+label and use the $*$ column to obtain
+$N_0(W)=W a(z)\bmod z^{H_0}$ for all $W$.
+These are coordinate by coordinate
+multiplications in the prescribed order.
+
+If there are additional commutations,
+take the sequence within one compact
+parameter family and pass to a converging
+subsequence of the parameters as well.
+Since the letter operators are independent
+of $g,\lambda$, $M_0$ commutes with left
+multiplication by each limiting test $p$.
+Use \eqref{ex:frleft} on a constant empty
+word and on its product by $p$. Every
+coefficient $a_l$ of $a$ therefore commutes
+with $p$ in $\mathcal A$. For the homogeneous
+components of $a_l$ through word length
+$m$ this is an identity \emph{before}
+truncation, since $\deg p\le n$ and
+$M\ge m+n$. By Section~\ref{ex:frroot},
+those components are polynomials in $b$
+in the one-test case, and scalars for
+the pair of noncommuting tests.
+
+\paragraph{Returning to the old block.}
+The projections $\pi_\pm$ use only positions
+below $L\le H_0$. Thus $\pi_- M_0 J_-$ on
+$K$ is the sum of
+\[
+              d_l t^i t^j 0^k B(a_l),
+                        \qquad l=i+Nj+N^2 k<H_0 ,
+ \tag{F29}\label{ex:frrecover}
+\]
+using $B$ extended by zero letters. On the
+other side $(\pi_+ N_0 J_+)^\vee$ is the
+corresponding sum with $0^j t^k$. Here the
+order $W a(z)$ gives $B(a_l)^\vee$ on the
+dual. Words above $m$ disappear in $B$.
+Both sums are in the required target
+$\mathcal D_{\mathcal P}$ for the limiting
+parameters. The two isometric compressions
+differ from these two operators by
+$O(\eta)$, by \eqref{ex:frprojection} and
+the formula for $e_\pm$. The constants here
+are absolute for single entries and do not
+involve the cost of the coordinate changes.
+
+Apply the argument simultaneously to the
+finitely many matrix entries, treating the
+transpose of an individual entry on the
+second side. Choose $\eta$ at the start
+small enough that the total error at every
+matrix size at most $n$ is less than
+$\epsilon/4$. The target spaces vary
+continuously on the compact families by
+\eqref{ex:frfaithful}. It follows that for
+all sufficiently large $g$ each required
+distance is less than $\epsilon/2$ under
+exact commutation. Otherwise a subsequence
+as above would contradict the limiting
+bound. Fix such $g$ and then the final
+$\lambda$ as already specified.
+
+Finally compactness at these fixed finite
+dimensions gives a common $\delta>0$
+for \eqref{ex:frcomm}. Otherwise take a
+sequence with the commutators tending to
+zero and a distance at least $\epsilon$,
+and pass to the limit including the test
+parameters. This proves the last assertion.
+\end{proof}
+
+One position at which no preassigned
+relation was imposed has recovered the
+multiplying element in \eqref{ex:frleft}.
+The common value on the two sides is forced
+by commutation. No multiplication on the
+unknown space of bounded commuting operators
+was assumed in obtaining it.
+

@@ -1,0 +1,171 @@
+\section{Making several independent readings in one variable}
+\label{ex:mmgraph}
+
+Take any finite list of variables
+$(z,U)=(z,U_1,\ldots,U_q)$ with positive
+radii $r,R_1,\ldots,R_q$. Use the Hilbert
+space $\mathcal H$ of power series with
+\[
+          \|F\|_{\mathcal H}^2
+             =\sum_{i,\alpha}|F_{i,\alpha}|^2
+                             r^{2i}\prod_j R_j^{2\alpha_j}.
+ \tag{M8}\label{ex:mmHardy}
+\]
+Coordinate multiplications have the respective
+radii as norms. By Cauchy--Schwarz the unit ball
+is uniformly bounded on every smaller closed
+polydisk. In particular evaluations and finite
+jets at interior points are continuous.
+
+For a polynomial tuple $h$ with $h(0)=0$
+put $F_h(z)=F(z,h(z))$ as a germ. We have
+$\Lambda_D(F_h)\to\Lambda(F_h)$ in the norm
+of $\mathcal H^*$, by using a fixed small
+disk on which this substitution is interior.
+
+\begin{theorem}[Interpolation with an arbitrary initial segment]
+\label{ex:mminterp}
+Let $b$ be such a polynomial tuple and
+$M_0$ a positive integer. Let $\Psi$ be a
+continuous linear functional on $\mathcal H$
+with
+\[
+                  \Psi(F)=\Lambda(F)
+                \quad\text{for every }F\text{ depending only on }z .
+ \tag{M9}\label{ex:mmcompat}
+\]
+For every $\epsilon>0$ there is a polynomial
+tuple $h\equiv b\bmod z^{M_0}$ with
+\[
+                 \|\Lambda(F_h)-\Psi(F)\|_{\mathcal H^*}<\epsilon .
+ \tag{M10}\label{ex:mminterpcost}
+\]
+Here the norm is that of the functional in $F$.
+The inequality persists for $\Lambda_D(F_h)$
+for all sufficiently large $D$.
+\end{theorem}
+
+\begin{proof}
+The difference to be added to
+$F\mapsto\Lambda(F_b)$ vanishes on the pure
+$z$ coordinates. Approximate it in dual norm
+by a finite linear combination of coefficient
+readings with the same property, using the
+orthogonal monomials. In the Taylor expansion
+of $F(z,b(z)+W)$ this combination is again a
+finite jet at zero. Indeed substitution and
+its inverse preserve each ideal of terms
+of total degree at least a given integer.
+Only positive degrees in $W$ are required,
+since the combination still vanishes on
+functions of $z$ alone.
+
+By polarization at each such degree it
+suffices to keep a finite list of requests
+of the form
+\[
+         \lambda\big([w^l]F(z,b(z)+w a)\big),
+       \qquad a\in\mathbb C^q,\quad l\ge1 ,
+ \tag{M11}\label{ex:mmreq}
+\]
+where $\lambda$ is a finite jet reading in $z$.
+Indeed evaluations at directions $a$ span
+the dual of the homogeneous polynomials,
+since their common kernel is zero.
+
+Take a request of largest remaining degree $l$
+and within it a largest remaining index $k$,
+splitting each $\lambda$ into individual
+coefficient readings. Write the request as
+$c[z^k]f_l$, with
+\[
+     f_j(z)=[w^j]F(z,b(z)+w a).
+\]
+For the current $b,a$, Cauchy estimates
+on a small bidisk give
+$|[z^i]f_j|\le R^{1+i+j}$ on the unit ball
+of $\mathcal H$, for some fixed $R\ge1$.
+Choose $H$ by Lemma~\ref{ex:mmpeaklemma}
+for the value $(-1)^{l+1}c$, with weight
+$2R$ and $N$ greater than all the current
+jet orders and $M_0$.
+Pass to $b'=b+aH$ and denote the corresponding
+coefficients by $f'_j$.
+
+\paragraph{The lower terms must be read at the new point.}
+We have the exact identity
+\begin{align*}
+ \Lambda(F_{b'})-\Lambda(F_b)
+     &=\sum_{j=1}^{l-1}(-1)^{j+1}\Lambda(H^j f'_j)
+                 +(-1)^{l+1}\Lambda(H^l f_l)\\
+     &\quad+\sum_{q>l}
+         \left(1-\sum_{j=1}^{l-1}(-1)^{j+1}\binom qj\right)
+                         \Lambda(H^q f_q).
+ \tag{M7}\label{ex:mmnewpoint}
+\end{align*}
+Indeed the left side is $\sum_{q\ge1}
+\Lambda(H^q f_q)$. Expand
+$f'_j=\sum_{q\ge j}\binom qj H^{q-j} f_q$
+and use the binomial identity at each degree.
+These operations are legitimate on a small
+disk, since $H(0)=0$. One can also sum
+absolutely after applying $\Lambda$ by
+\eqref{ex:mmpeaktails} and the coefficient
+bounds, using the weight $2R$.
+
+The last sum is arbitrarily small in dual
+norm. The term at degree $l$ gives the
+requested coefficient plus a linear combination
+of strictly earlier coefficients of $f_l$,
+up to an arbitrarily small norm error. These
+earlier coefficients have the same values
+for $f_l$ and $f'_l$, because $H$ is divisible
+by $z^N$. The same holds for every other
+jet currently on the list.
+
+The first sum can be large. With $H$ now
+fixed, approximate each of its terms in
+dual norm by a finite combination of
+$[z^i] f'_j$. Indeed these functions of $z$
+are uniformly bounded on some fixed small
+disk for $\|F\|_{\mathcal H}\le1$, and
+$\sum_i\Lambda(z^i H^j)[z^i]f'_j$ converges
+absolutely and uniformly on the unit ball
+as a series of scalar readings, by polynomiality of $H$
+and the root decay of the moments. The
+required truncation index may be far
+\emph{greater} than $N$. This is why
+\eqref{ex:mmnewpoint} reads the lower terms
+at $b'$. Approximating them at $b$ instead
+would give no assurance that the jets to be
+corrected later still had their assigned
+values.
+
+Remove the met request and insert the negatives
+of the extra finite combinations. Each new
+request has lower degree $j<l$, or degree $l$
+and strictly smaller index. Repeat at the
+new point. This process terminates. At the
+largest degree there are only finitely many
+indices to process in descending order, and
+each step introduces only finitely many
+requests. Proceed by induction on the largest
+degree. All the errors are additive errors in
+the original dual norm and can be allocated
+a summable total strictly less than $\epsilon$,
+including the initial approximation. Every
+step preserves the stipulated initial segment.
+This proves \eqref{ex:mminterpcost}, and
+norm convergence for fixed $h$ proves the
+last assertion.
+\end{proof}
+
+
+The restriction \eqref{ex:mmcompat} is necessary
+for arbitrarily accurate interpolation.
+The theorem says it is sufficient even when
+an arbitrarily long part of the substitution
+is already fixed. We will use this last freedom
+twice, for different purposes, in a single
+enlargement.
+

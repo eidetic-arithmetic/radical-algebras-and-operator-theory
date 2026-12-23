@@ -1,0 +1,131 @@
+\section{Keeping the scalar record in the limit}
+\label{ex:mmlimit}
+
+\begin{proof}[Sufficiency in Theorem~\ref{ex:mmuniv}]
+Use Proposition~\ref{ex:mmadvance} iteratively.
+At stage $n$ we have fixed all blocks up to
+$n-1$ and an admissible family from which
+to choose $K_n$. In this section $d_n$ is
+its chosen dimension. Write $\mu_1=1$ and
+take the margin $\mu_n=B_n^{-d_n}$ supplied
+by its family at $n\ge2$. The following
+choices explain why an exponential budget
+suffices.
+
+For the current family with constant $C_n$,
+a polynomial $p$ of degree below $d$ with
+$p(0)=0$, $\|p(t_d)\|\le1$ has
+\[
+          |p_i|\le C_n^{i+2},\qquad
+              \sum_i i|p_i|\le H_n^d
+ \tag{M23}\label{ex:mmlip}
+\]
+with a fixed $H_n>1$. First choose $r_n$
+so small that
+\[
+    r_n C_n<1/4,\qquad r_n\le 2^{-n-2},\qquad
+            \sum_{i\ge1}C_n^{i+2}r_n^i\le2^{-n-1}.
+\]
+Use decreasing radii. Next choose $A_n$
+large enough so that for all sufficiently
+large $d$ the number $a_n=A_n^{-d}$ satisfies
+\begin{align*}
+  a_n&\le 2^{-n-5}\min(1,\mu_1,\ldots,\mu_{n-1},B_n^{-d}),\\
+  2H_n^d a_n&\le 2^{-n-1},\qquad
+        2d a_n\le 2^{-(n+1)d},\qquad
+        a_n\le a_{n-1}/2 .
+\end{align*}
+Omit the last inequality initially and
+use $B_1=2$. This is possible because all
+bases are fixed. Now select $d=d_n$ sufficiently
+large and use the proposition to obtain the
+next family. These choices give the summable
+splitting errors of Lemma~\ref{ex:mmbranch}.
+
+\paragraph{The limit of the blocks.}
+Extend an operator on $K_n$ to $K_{n+1}$
+by the two copies and zero on the complement,
+and repeat. This is an isometric, product
+and adjoint preserving extension reducing
+the included space. It defines a bounded
+extension to $\mathcal X$, denoted by a hat.
+By \eqref{ex:mmpert}, the successive
+$\widehat t_n$ differ in norm by at most
+$r_n+a_n$. They converge to a contraction
+$T$. The vectors $x_n$ and functionals $f_n$
+also converge in norm to $x,f$, extending the
+functionals by orthogonal projection. This
+uses the summable marking errors and
+$\iota^*$ in the second one. For any fixed
+$j$ the equality $f_n(t_n^j x_n)=m_j$
+holds for all large $n$. Taking the limit
+gives $f(T^j x)=m_j$.
+
+\paragraph{Comparing with a direct sum.}
+For a fixed $n$, start again at $t_n$.
+At every later enlargement take the two
+copies of the current comparison operator
+and put exactly the summand $R$ from
+\eqref{ex:mmpert} on the new complement.
+These comparisons also converge under the
+hat extensions since the radii are summable.
+Write $W_n$ for their limit. At each step
+the difference from the actual block increases
+by at most $a_j$, so
+\[
+       \|T-W_n\|\le\sum_{j\ge n}a_j\le2a_n .
+\]
+Every comparison extends the restriction
+$t_n$ on the included $K_n$. For polynomials
+vanishing at zero we have
+\[
+     \|p(W_n)\|\le
+        \max\Big\{\|p(t_n)\|,\sum_{i\ge1}|p_i|r_n^i\Big\}
+\]
+by the direct sums at finite levels.
+In particular $\|W_n^{d_n}\|\le r_n^{d_n}$
+and
+\[
+        \|T^{d_n}\|\le r_n^{d_n}+2d_n a_n .
+\]
+Taking roots proves quasinilpotence.
+
+For $A\in\mathcal I_1(t_n)$ take its
+polynomial of degree below $d_n$, with
+zero constant term. The preceding direct
+sum bound is at most one, and by
+\eqref{ex:mmlip}
+\[
+      \|p(T)-p(W_n)\|\le2H_n^{d_n} a_n\le2^{-n-1}.
+\]
+This gives \eqref{ex:mmtransfer}. Applying
+Lemma~\ref{ex:mmbranch} proves transitivity.
+This finishes the realization theorem.
+Taking $m_j=1/(j+1)!$ and using
+\eqref{ex:mmdet} gives the second assertion
+of Theorem~\ref{ex:mmmain}.
+\end{proof}
+
+\paragraph{What the record misses.}
+Start with the scalar readings
+$f(x),f(Tx),f(T^2x),\ldots$ and allow all
+linear combinations, continuations by $T$
+and repeated uses of $x\otimes f$.
+Each word with such insertions, evaluated
+on $x$ and read by $f$, gives a product
+of entries of that one sequence. Even
+adjoining all these readings leaves the
+classical integration example and the
+second example of Theorem~\ref{ex:mmmain}
+indistinguishable. In both examples $x$
+and the dual reading $f$ are cyclic, for
+the operator and its adjoint respectively.
+For integration this follows from density
+of the polynomials in $t$ and in $1-t$.
+In the new example it follows from
+transitivity and passage to annihilators.
+The difference concerns which other states
+are limits at the available norm. Those
+limits decide whether a proper closed
+invariant subspace can exist.
+

@@ -1,0 +1,148 @@
+\section{Keeping the state visible}
+\label{ex:sispace}
+
+Take $E_1=R_1$, $a_1=t$, $p_1(bt)=|b|$,
+$q_1=\gamma p_1$ and $c_1=1/4$. Use
+Lemma~\ref{ex:sisep} repeatedly, giving
+$E_{n+1}$, $p_{n+1},q_{n+1}$, $J_n,U_n$,
+$a_{n+1}=J_na_n$ and $c_{n+1}=c_n+\delta_n$.
+We now specify in what order the tolerances
+are chosen. Denote dual norms by stars.
+
+\paragraph{Two numbers available at stage $n$.}
+For $n\ge2$ take the compact set of pairs
+$(z,f)\in E_n\times E_n^*$ given by
+\[
+ \begin{split}
+  p_n(z)&\le1,\qquad q_{n-1}(z^-)\ge1/n,\\
+  p_n^*(f)&\le1,\qquad p_{n-1}^*(f U_{n-1})\ge1/n .
+ \end{split}
+ \tag{CI3}\label{ex:sicompact}
+\]
+On it the continuous function
+\[
+        (z,f)\longmapsto\max_{p_n(h)\le1}|f(zh)|
+\]
+is positive by the second part of
+Lemma~\ref{ex:sisep}. Choose $0<\mu_n\le1$
+bounding it from below. Use $\mu_1=1$ and
+take $\mu_n=1$ on empty tests.
+
+For $d_n=\dim E_n$ choose $L_n\ge1$ so that
+\[
+   \sum_{j=1}^{d_n}(j-1)|b_j|
+       \le L_n\,p_n\Big(\sum_{j=1}^{d_n} b_j a_n^j\Big).
+\]
+This exists by the basis property. Having fixed
+both numbers, take
+\[
+     0<\delta_n\le 2^{-n-6}
+                \min_{1\le i\le n}\{\mu_i,1/L_i\}.
+ \tag{CI4}\label{ex:siorder}
+\]
+In particular $c_n<1$ throughout. Write
+$\tau_n=\sum_{j\ge n}\delta_j$. Then
+$\tau_n\le 2^{-n-5}\mu_n$ and
+$L_n\tau_n\le 2^{-n-5}$. The error
+$\delta_{n-1}$ that made the test at $n$
+possible is absent from both tails.
+
+\paragraph{The space.}
+Complete the increasing union with inclusions
+$J_n$ under the norm induced by the $p_n$.
+Call the space $A$, and let $i_n:E_n\to A$
+denote the inclusions. The plus projections
+composed back to stage $n$ define compatible
+contractions to $E_n$ on all stages from $n$
+onward. They extend to $P_n:A\to E_n$ and satisfy
+\[
+     P_n i_n=1,\qquad P_n v=(P_{n+1}v)^+,
+       \qquad i_nP_n v\longrightarrow v .
+ \tag{CI5}\label{ex:siproject}
+\]
+The last assertion holds first on the union
+and then on its completion by contractivity.
+
+In fact $A$ is isomorphic to $c_0$. Use the
+coordinates
+\[
+      P_1v,\qquad H_{n+1}(v)=P_{n+1}v-J_nP_nv
+                  \quad(n\ge1).
+\]
+The latter belong to the kernel of the plus
+projection, and their $p_{n+1}$ norms tend to zero
+by \eqref{ex:siproject}. Each of these blocks
+is a finite sup space by \eqref{ex:sinorm}.
+The map into their $c_0$ sum (including $E_1$)
+has norm at most two. On finite lists reconstruct
+by $z_{n+1}=J_n z_n+h_{n+1}$ from the first
+coordinate $z_1$. With $D$ the largest coordinate
+norm, we have
+\[
+   p_{n+1}(z_{n+1})
+    \le \max\{p_n(z_n),\gamma p_n(z_n)+D,D\}
+    \le D/(1-\gamma)
+\]
+by induction. Finite lists give vectors of
+the union, since all later steps are then pure
+inclusions. Thus the bounded inverse on finite
+lists extends to the entire $c_0$ sum. Flattening
+the blocks finishes the identification.
+
+\paragraph{The product.}
+On $A$ use the temporary products
+\[
+           B_n(v,w)=i_n\big((P_n v)(P_n w)\big).
+\]
+They have norm at most one. For $z,h\in E_n$,
+\[
+   p_{n+1}\big((J_nz)(J_nh)-J_n(zh)\big)
+                             \le\delta_n p_n(z)p_n(h).
+ \tag{CI6}\label{ex:sidiag}
+\]
+Consequently $B_n$ converges on pairs from the
+union by summability and hence on all pairs by
+uniform boundedness of the norms. Denote its
+limit by juxtaposition. In particular
+\[
+       \|(i_nz)(i_nh)-i_n(zh)\|
+                      \le\tau_n p_n(z)p_n(h).
+ \tag{CI7}\label{ex:sitail}
+\]
+Each $B_n$ is commutative and associative by
+$P_n i_n=1$. For fixed $u,v,w$,
+$B_n(B_n(u,v),w)\to(uv)w$ by the common bound
+and convergence on fixed pairs. The other
+bracketing gives the same limit. This proves
+associativity without requiring an inclusion
+to be multiplicative.
+
+The common image $a=i_n a_n$ has norm one.
+For any $j\ge1$,
+\[
+           \|a^j-i_n(a_n^j)\|\le(j-1)\tau_n
+\]
+by induction using \eqref{ex:sitail} and
+$p_n(a_n^j)\le1$. Every vector in the unit
+ball of $i_nE_n$ is within $L_n\tau_n$ of the
+linear span of the positive powers of $a$.
+A fixed vector of the union belongs to all
+sufficiently late stages. This proves generation.
+
+\paragraph{Why the second norm survives completion.}
+The compatible $q_n$ define a seminorm $q$
+on $A$, with $q\le\gamma\|\cdot\|$. All the
+plus projections are contractive in the second
+norm too. Hence $q_n(P_nv)\le q(v)$, first on
+the union and then by continuity. If $q(v)=0$,
+each $P_nv$ vanishes, so $v=0$. Finally
+\[
+             q_{n-1}((P_nv)^-)\longrightarrow q(v).
+ \tag{CI8}\label{ex:sistate}
+\]
+Indeed the difference from $q_{n-1}(P_{n-1}v)$
+is at most $p_n(H_n(v))$ by \eqref{ex:sinorm}.
+Thus each nonzero state clears the first
+threshold of \eqref{ex:sicompact} eventually,
+after normalization, however small its second
+norm may be.

@@ -1,0 +1,117 @@
+\section{How small can the separation become?}
+\label{ex:mmmargin}
+
+An analytic representative carries useful
+information even beyond the last coefficient
+of a finite quotient. The following estimate
+is the reason for retaining it.
+
+Fix $\mathcal H,h$ as above and give
+$\mathcal H$ any fixed equivalent Hilbert
+norm. Use the quotient by the kernel of
+$F\mapsto F_h\bmod z^D$, with its quotient
+norm. This is the regular module on
+$\mathbb C[z]/(z^D)$, since all powers of
+$z$ are available. Denote its constant vector
+by $x_D$ and multiplication by $z$ by $S_D$.
+Suppose $\|S_D\|\le1$ throughout.
+
+\begin{lemma}[A fixed early reading and a fixed later one]
+\label{ex:mmmarginlemma}
+Fix integers $L\ge1$, $H\ge L+2$, and $a>0$.
+Let $\|v\|,\|w\|\le2$ in the quotient and
+write $v_j$ for the coefficients of $v$,
+$w_j=\langle S_D^j x_D,w\rangle$.
+Assume for $D>H$ that
+\[
+     \max_{0\le j<L}|v_j|\ge a,\qquad
+              \max_{L+2\le j\le H}|w_j|\ge a.
+ \tag{M12}\label{ex:mmearly}
+\]
+There exists $B>1$, independent of $D,v,w$,
+such that
+\[
+            \max_{2\le j<D}|\langle S_D^j v,w\rangle|
+                                  \ge B^{-D}.
+ \tag{M13}\label{ex:mmexp}
+\]
+\end{lemma}
+\begin{proof}
+Choose a minimum norm representative $F$ of
+$v$ and use the \emph{full} function
+$V(z)=F_h(z)$. Its Taylor coefficients $v_j$
+extend the previous ones. They have bounds
+$C^{j+1}$ with $C$ fixed independently of
+$D$ by the estimates on a small disk.
+
+\paragraph{The part beyond the last coefficient.}
+There is a bounded operator $B_h$ on the
+function space with
+\[
+             (B_hF)_h(z)=\frac{F_h(z)-F_h(0)}{z}.
+\]
+Indeed write $F=F(0)+zF_0+\sum_j U_j F_j$
+by assigning each nonconstant monomial to
+the first coordinate dividing it. The maps
+to $F_j$ are bounded by the weights, and
+remain bounded in the equivalent norm. Take
+$B_hF=F_0+\sum_j(h_j(z)/z)F_j$, using that
+the $h_j$ are polynomials vanishing at zero.
+
+Consider the product
+\[
+                V(z)\sum_{i=0}^{D-1} w_i z^{D-1-i}.
+ \tag{M14}\label{ex:mmreverse}
+\]
+For $0\le j<D$, its coefficient in degree
+$D-1-j$ is $\langle S_D^j v,w\rangle$.
+Its coefficient in degree $D-1+k$, $k\ge0$,
+is the pairing with $w$ of the quotient
+image of $B_h^k F$. In absolute value this
+is at most $4\|B_h\|^k$, interpreting the
+zeroth power as one. In particular for all
+sufficiently small $\rho>0$, the whole tail
+of the product from degree $D-2$ onwards
+is bounded on $|z|=\rho$ by $C_1\rho^{D-2}$
+with $C_1$ fixed. The term at $D-2$ uses
+contractivity of $S_D$. These bounds need
+not follow by estimating the individual
+coefficient products. The terms with $v_j$
+for $j\ge D$ have been retained precisely
+for the backward-shift identity.
+
+\paragraph{A small circle.}
+There is $c>0$ such that for every sufficiently
+small $s>0$ one can choose $s\le\rho\le2s$
+with
+\[
+                 \min_{|z|=\rho}|V(z)|\ge c s^{L-1}.
+\]
+For the first $L$ terms, rescale $z=s u$ and
+divide by the maximum of their coefficient
+moduli after rescaling. On the compact family
+of normalized polynomials of degree below $L$,
+the maximum over $1\le r'\le2$ of the minimum
+modulus on $|u|=r'$ has a positive minimum.
+It is continuous and each polynomial has
+only finitely many roots. The normalizing
+factor was at least $a s^{L-1}$, and the
+remaining series is $O(s^L)$ uniformly.
+
+Let $b$ denote the maximum in \eqref{ex:mmexp}.
+The coefficients of \eqref{ex:mmreverse}
+below degree $D-2$ have modulus at most $b$.
+On the chosen circle, with $\rho<1/2$, divide
+the product bound by the lower bound for $V$.
+Cauchy's coefficient estimate gives
+\[
+       |w_i|\le
+       \frac{2b+C_1\rho^{D-2}}
+                         {c s^{L-1}\rho^{D-1-i}} .
+\]
+For $L+2\le i\le H$ the tail contribution
+is bounded by $C_2 s^2$. First fix $s$ so
+small that this is less than $a/2$.
+Then \eqref{ex:mmearly} gives
+$b\ge c' s^D$ with a fixed $c'>0$, as required.
+\end{proof}

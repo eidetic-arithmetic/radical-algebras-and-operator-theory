@@ -1,0 +1,107 @@
+\section{Why no pair escapes the finite tests}
+\label{ex:trlimit}
+
+\begin{lemma}[Separation by a polynomial]
+\label{ex:trtrans}
+For any nonzero $v,w\in H$ some polynomial
+$p$ vanishing at zero has
+$\langle p(T)v,w\rangle\ne0$.
+\end{lemma}
+\begin{proof}
+Normalize the pair to unit length. Choose a
+level $m$ reached by two slots such that
+$a=P_{m-1}v$, $b=P_{m-1}w$ approximate
+$v,w$ respectively to within $1/8$. Such
+arrivals occur arbitrarily late. Fix $m$
+and its margin $\mu_m$.
+
+For $l\ge m$ use the maps from $K_l$ back
+to $K_m$ obtained by choosing one end at
+each two-ended step and the unique place at
+each other step. Write $V_s$ for their
+compositions, with independent uniform choices.
+At each step every choice is a left inverse on
+the included space and
+\[
+             \mathbb E\|V^\sigma z\|^2\le\|z\|^2
+\]
+by the $\sqrt2$ normalization, or by orthogonal
+projection. Therefore
+\[
+       \mathbb E\|V_sP_l v-a\|^2
+                          \le\|P_l v-a\|^2\le1/64
+\]
+and similarly for $w,b$. With probability at
+least $1/2$ both discrepancies are at most
+$1/4$. For such a choice the resulting pair
+in $K_m$ has norms at most $5/4$ and the two
+end tests at the arrival to $m$ have norms
+at least $7/8-\sqrt2/4>1/2$.
+
+Choose $A_s\in\mathcal I_1(t_m)$ giving the
+real pairing at least $\mu_m$ on each such
+pair and use zero otherwise. Then
+\[
+          C_l=\mathbb E\, V_s^* A_s V_s,\qquad
+          \operatorname{Re}\langle C_l P_lv,P_lw\rangle
+                                      \ge\mu_m/2 .
+ \tag{OT10}\label{ex:trbranches}
+\]
+In fact \emph{any} such average is within
+$\sum_{i=m}^{l-1}\beta_i$ of
+$\mathcal I_1(t_l)$. Induct on $l$.
+For the last step, condition on its choice.
+The factor $1/2$ cancels the two $\sqrt2$
+factors. The expression is the block diagonal
+placement of the two earlier averages, zero
+elsewhere. For a unique place it is just
+one placement. The norm cost of replacing
+them by their earlier approximants is at most
+the maximum of their errors. The step from
+$l-1$ to $l$ costs at most $\beta_{l-1}$
+by \eqref{ex:trspliterrors}. This proves the
+induction starting with zero error.
+
+Choose the corresponding polynomial
+$p_l(t_l)\in\mathcal I_1(t_l)$ with
+$p_l(0)=0$ and degree below $d_l$. By
+\eqref{ex:trpolynorm} and the choice of
+$\rho_l$,
+\[
+ \operatorname{Re}\langle p_l(T)v,w\rangle
+ \ \ge\ \mu_m/2-\sum_{i\ge m}\beta_i-2^{-l}
+                   -\|v-P_lv\|-\|w-P_lw\| .
+\]
+This is positive for large $l$. The initial
+approximation of $v,w$ to within $1/8$ was
+used to assure a positive proportion of good
+places. Only errors at the arbitrarily late
+level $l$ are subtracted from the fixed margin.
+\end{proof}
+
+In particular both $\mathbb C[T]v$ and
+$\mathbb C[T^*]v$ are dense for every
+$v\ne0$, by orthogonal separation.
+
+\begin{lemma}[All compatible acts]
+\label{ex:trcomm}
+Every complex-linear $B$ commuting with $T$
+is a strong$^*$ limit of polynomials $p_l(T)$
+with $\|p_l(T)\|\to\|B\|$.
+\end{lemma}
+\begin{proof}
+It is enough to treat $\|B\|=1$. Since $K_l$
+reduces $\widehat t_l$, the compression of $B$
+commutes with $t_l$ up to $2\rho_l$. Choose
+a polynomial of degree less than $d_l$ as in
+item 2 of the tolerance rule. Its values on
+$\widehat t_l$ are contractions by
+\eqref{ex:trpolynorm}. On $K_l$, both these
+values and their adjoints approximate the
+corresponding compressions to within $2^{-l}$.
+Strong convergence of $P_l$ to $I$ now gives
+strong$^*$ convergence to $B$. By item 1 the
+replacement by $p_l(T)$ costs at most $2^{-l}$.
+Testing on unit vectors gives the reverse
+norm inequality in the limit.
+\end{proof}

@@ -1,0 +1,168 @@
+\section{Why the degree cannot be made uniform}
+\label{ex:zescape}
+
+One might try to settle the remaining
+quantifier by finding a neighborhood of a
+generator on which a finite degree of
+polynomial recovery suffices. We give a
+quantitative obstruction which applies even
+to inputs known to generate. We exclude
+simply returning the input unchanged.
+
+\begin{lemma}[Successive substitutions]
+\label{ex:ziterate}
+Let $x$ be quasinilpotent in a complex Banach
+algebra. At each step replace the current
+element $v$ by $p(v)$, choosing any polynomial
+of the form
+\[
+        p(z)=\sum_{j\ge2} b_j z^j,\qquad
+                           |b_j|\le C^j,\quad C\ge1 .
+\]
+All results after $l$ steps tend uniformly
+to zero as $l$ increases, even if the choice
+depends on every preceding result.
+\end{lemma}
+\begin{proof}
+Put $r=1/(4C^2)$. On $|z|\le r$ one has
+$|p(z)|\le 2C^2 |z|^2$. Hence any $l$-fold
+composition $F$ has modulus at most
+$r\,2^{1-2^l}$ on that disk, by iteration.
+The Cauchy coefficient estimates give
+\[
+             \|F(x)\|\le r\,2^{1-2^l}
+                           \sum_{j\ge1} r^{-j}\|x^j\|.
+ \tag{Z10}\label{ex:zrate}
+\]
+The sum is finite by the spectral radius
+formula. Once a path of choices is given
+the resulting element is exactly $F(x)$.
+\end{proof}
+
+In particular in any ball separated from
+zero there is no rule of this bounded kind
+which can always return an input to the ball.
+The next assertion dispenses even with the
+coefficient bound.
+
+\begin{theorem}[Escape from every fixed degree]
+\label{ex:zdegree}
+We may impose the following property on the
+algebra in Theorem~\ref{ex:zlinear}. About
+each $y\ne0$ there is $r_0>0$ such that
+for every $0<r\le r_0$ and every integer
+$N\ge2$ there exists a generator $v$, itself
+a polynomial in $a$ without constant term,
+satisfying
+\[
+   \|v-y\|<r,\qquad
+   \operatorname{dist}\big(y,\operatorname{span}
+              \{v^2,\ldots,v^N\}\big)\ge r .
+ \tag{Z11}\label{ex:znoreturn}
+\]
+Yet $[v^2]=A$. In fact one can start with any
+nonzero polynomial in $a$ in this open ball
+and, as long as possible, apply arbitrary
+polynomials of degrees $2$ through $N$
+with no constant or linear term, keeping the
+result in the ball. Every such process stops
+after a bounded number of steps for that start.
+\end{theorem}
+
+\begin{proof}
+At step $n$ in \eqref{ex:zring} take also
+$D\ge n$. On the primary unit ball at the
+new stage consider the closed condition
+$q_n(z^-)\ge 1/n$. For every $1\le j\le n$
+we have $z^j\ne0$ there. Indeed the first
+degree of $z$ in $t$ is at most $d_n$ and
+$j d_n\le D(d_n+1)-1$. By compactness
+there is a common positive lower bound
+$\alpha_n$ for the primary norms of these
+powers, taking one on empty tests. Require
+$n\tau_{n+1}<\alpha_n/2$, a future cost
+only. This is compatible with all earlier
+choices.
+
+For emphasis we need an estimate on
+projections of arbitrary inputs, as opposed
+to the estimate on inclusions in
+\eqref{ex:sitail}. For each unit-ball pair
+$z,h$ at an enlarged stage $m+1$,
+\[
+    p_m\big((zh)^+-z^+h^+\big)\le\delta_m
+\]
+by projection of the error from the temporary
+product. Thus for $\|v\|\le1$,
+\[
+ p_{n+1}\big(P_{n+1}(v^j)-(P_{n+1}v)^j\big)
+                                  \le(j-1)\tau_{n+1}.
+ \tag{Z12}\label{ex:zproject}
+\]
+Indeed passing down one level costs at most
+$(j-1)\delta_m$ by induction on the power.
+Sum these costs from a later stage and
+take the limit using convergence of the
+temporary products.
+
+Normalize first to $\|y\|=1$. Choose
+$r_0<1/2$ so small that $r_0<q(y)/4$.
+For each fixed $j$ take $n\ge j$ sufficiently
+large. Uniformly on the closed ball of radius
+$r_0$ at $y$ the minus component of
+$P_{n+1}v$ has secondary norm at least
+$q(y)/2$.
+Indeed use
+\eqref{ex:sistate} at $y$ and contractivity
+of extraction into the secondary norm.
+Applying the test to $v/2$ and using
+\eqref{ex:zproject} now gives
+\[
+                  \inf_{\|v-y\|\le r_0}\|v^j\|>0
+                          \qquad(j\ge1).
+ \tag{Z13}\label{ex:zpowerlower}
+\]
+The lower bound may depend on $j$.
+Scaling gives the assertion for general $y$.
+
+For fixed $N$ the linear maps
+$(b_2,\ldots,b_N)\mapsto\sum b_j v^j$ are
+uniformly bounded below on this ball,
+using the maximum coefficient norm.
+Otherwise choose normalized coefficient
+lists whose images tend to zero along
+some $v_i$ and pass to a convergent
+subsequence of lists. Boundedness of the
+$v_i$ lets us use the nonzero limit
+polynomial instead. Factor it as $z^k u(z)$
+with $u(0)\ne0$. The inverses $u(v_i)^{-1}$
+are uniformly bounded in the unitization.
+Indeed the Taylor coefficients of $1/u$
+grow at most exponentially, while
+$s_j(A)\le2^{-j^2}$ for $j\ge2$.
+This contradicts \eqref{ex:zpowerlower}.
+
+Consequently any polynomial of the stipulated
+degrees returning a point of the ball to
+the ball has bounded coefficients, with
+a common bound depending on $N,y,r_0$.
+Lemma~\ref{ex:ziterate} bounds the length
+of every path from the chosen start.
+Take a path of maximum length, allowing
+length zero. Its final point $v$ satisfies
+\eqref{ex:znoreturn} by maximality. The start
+exists by polynomial density. Every point
+on the path is a nonzero polynomial value in
+$a$, so Theorem~\ref{ex:zmain} gives $[v^2]=A$.
+\end{proof}
+
+The order of choices in \eqref{ex:znoreturn}
+matters. We can defeat each finite test
+with an input that ultimately succeeds.
+Taking a limit of these inputs to defeat
+all the tests would require a new argument.
+In particular, boundedness in a closed
+ball does not give norm compactness. The
+negative result is compatible with both
+possible answers to \eqref{ex:zone}.
+

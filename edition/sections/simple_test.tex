@@ -1,0 +1,104 @@
+\section{Keeping the test effective}
+\label{ex:sitest}
+
+Let $f\in A^*$ have norm one. Put $f_n=f i_n$
+and $s_n=p_n^*(f_n)$. Then $s_n\uparrow1$
+by density of the union. Write
+$f_{n+1}=(\alpha_n,\beta_n,\kappa_n)$ in the
+three slots of \eqref{ex:sinorm}. The inclusion
+and the sup norm give
+\begin{align*}
+    f_n&=\alpha_n+\beta_n,\qquad \beta_n=f_{n+1}U_n,\\
+    s_{n+1}&=q_n^*(\alpha_n)+p_n^*(\beta_n)
+                      +\|\kappa_n\|_1,\\
+    s_n&\le\gamma q_n^*(\alpha_n)+p_n^*(\beta_n).
+\end{align*}
+The last line uses $q_n\le\gamma p_n$ in the
+dual direction $p_n^*\le\gamma q_n^*$.
+Thus the total loss to the first slot is bounded by
+\[
+        \sum_{j\ge n}p_j^*(\alpha_j)
+                    \le\frac{\gamma}{1-\gamma}(1-s_n).
+ \tag{CI9}\label{ex:siloss}
+\]
+Write $U_{n:N}=U_{N-1}\cdots U_n$ for $N>n$
+and $U_{n:n}=1$. Subtracting consecutive terms
+of $f_j U_{n:j}$ gives $\alpha_j U_{n:j}$
+up to sign, so
+\[
+     p_n^*(f_N U_{n:N}-f_n)
+             \le\frac{\gamma}{1-\gamma}(1-s_n)
+                  \quad(N\ge n).
+ \tag{CI10}\label{ex:sifuture}
+\]
+The bound is uniform in how long the test
+will have to travel. In particular
+$p_{n-1}^*(f_N U_{n-1:N})$ tends to one
+uniformly in $N\ge n$ as $n\to\infty$.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{ex:simain}]
+Fix any $v\in A$ of norm one and any such $f$.
+By \eqref{ex:sistate} and \eqref{ex:sifuture}
+choose \emph{one} $n\ge2$ so large that for
+every $N\ge n$ the pair
+\[
+                    P_n v,\qquad f_N U_{n:N}
+\]
+passes \eqref{ex:sicompact}. Hold $n$ fixed.
+For each $N\ge n$ choose $h_N\in E_n$ with
+$p_n(h_N)\le1$ and
+\[
+       \big|f_N U_{n:N}\big((P_nv)h_N\big)\big|\ge\mu_n .
+ \tag{CI11}\label{ex:sifixed}
+\]
+We must put a multiplier at stage $N$ without
+losing this lower bound. The state at every
+later step can have both a new minus component
+and a new kernel component of its own. However,
+for $h\in E_j$ the temporary product of
+$P_{j+1}v$ with $U_jh$ is \emph{exactly}
+$U_j((P_jv)h)$. This is the reason for putting
+the multiplier in just one place. Lemma~\ref{ex:sisep}
+gives
+\[
+  p_{j+1}\big((P_{j+1}v)(U_jh)-U_j((P_jv)h)\big)
+                      \le\delta_j p_j(h).
+ \tag{CI12}\label{ex:siprop}
+\]
+Apply this successively with $h=U_{n:j}h_N$.
+Each $U_j$ is an isometry, so
+\[
+ p_N\big((P_Nv)(U_{n:N}h_N)
+       -U_{n:N}((P_nv)h_N)\big)
+                     \le\sum_{j=n}^{N-1}\delta_j.
+\]
+Put $w_N=i_N U_{n:N}h_N$, of norm at most one.
+By \eqref{ex:sitail} and \eqref{ex:sifixed},
+\[
+   |f(v w_N)|\ge\mu_n-\tau_n-\|v-i_NP_Nv\| .
+ \tag{CI13}\label{ex:sifinal}
+\]
+This is positive for large $N$, since
+$\tau_n\le2^{-n-5}\mu_n$. In particular no
+nonzero continuous functional kills $vA$.
+Hahn--Banach gives density, and the argument
+at the beginning gives injectivity.
+\end{proof}
+
+\paragraph{Order of choices.}
+There is no comparison between $\mu_n$ and
+the error of approximating $v$ at stage $n$.
+The latter could dominate $\mu_n$ at every
+stage. The first appearance of such an error
+in \eqref{ex:sifinal} is at $N$, which is free
+to increase after $n$ and $\mu_n$ are fixed.
+Likewise \eqref{ex:sifuture} is used only to
+meet the threshold $1/n$. Subtracting its
+right side from $\mu_n$ could destroy the proof.
+
+\paragraph{The original norm of the sequence space.}
+For an isomorphism $S:c_0\to A$ take
+$x\cdot y=bS^{-1}((Sx)(Sy))$ with $b>0$ small
+enough for the sup norm to be submultiplicative.
+Then $bS$ is an algebra isomorphism. Thus one
+can use $c_0$ with its usual norm.

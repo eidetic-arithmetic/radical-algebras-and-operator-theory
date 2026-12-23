@@ -1,0 +1,119 @@
+\section{The full commutant from the two compressions}
+\label{ex:frall}
+
+We now prove the generation and approximation
+assertions of Theorems~\ref{ex:frmain}
+and \ref{ex:frintermediate}. Fix a matrix
+size $k$ and one of the three choices of
+additional commutations. In the second
+case take a fixed primitive $b$ and exponent,
+and in the third case any fixed pair of
+noncommuting unit homogeneous polynomials
+of positive degree. The tests occur at
+all sufficiently large stages by
+Section~\ref{ex:frroot} and the fixed positive
+size of the commutator in the third case.
+
+Let $X$ be any contraction on $H^k$ commuting
+with $T$ and all the chosen tests on $U$.
+For operators acting the same way on every
+coordinate we suppress the amplification.
+Let $P_n$ project to $K_n$, and write $X_n$
+for compression. Then $X_{n+1}$ meets
+\eqref{ex:frcomm} with $\delta_n$, by
+condition 3 of Section~\ref{ex:frlimit}
+and the reducing property of the comparisons.
+Hence the average of the two diagonal
+corners $E_a^* X_{n+1} E_a$, $a=-,+$, is
+within $\epsilon_n$ of some
+\[
+           A_n\in M_k(\mathcal D_{\mathcal P}),\qquad
+                        \|A_n\|\le 1+\epsilon_n .
+ \tag{F33}\label{ex:fraverage}
+\]
+
+\paragraph{Why the omitted corners disappear.}
+Use placement in Proposition~\ref{ex:frstep}
+with $t_n$ on either one of the two copies
+and zero on the other. The placing contractions
+in $\mathcal I(t_{n+1})$ have polynomial
+representatives whose values on $T$ commute
+with $X$. Their values on $T^{[n+1]}$
+differ from these by at most $2^{-n-1}$.
+Consequently the commutators of $X_{n+1}$
+with $E_a t_n E_a^*$ have norm at most
+$2^{-n}+2\epsilon_n$ for either sign.
+For $a\ne b$ put $Y_n=E_a^* X_{n+1} E_b$.
+Taking the indicated corners gives
+\[
+         \|t_nY_n\|,\qquad\|Y_n t_n\|
+                            \le 2^{-n}+2\epsilon_n .
+ \tag{F34}\label{ex:frcorners}
+\]
+On extending by zero, $Y_n$ tends strongly$^*$
+to zero. In fact $t_n P_n z\to Tz$ and
+$t_n^* P_n z\to T^*z$ for each fixed $z$
+by \eqref{ex:frlimits}. Thus $Y_n$ tends to
+zero on the range of $T$ and $Y_n^*$ on
+that of $T^*$. Both ranges are dense since
+the kernel and closed range span of a nonzero
+operator commuting with $T$ are invariant
+under $T$. Apply this to $T$ itself, which
+cannot be zero by transitivity, and use
+the uniform bounds.
+
+The average in \eqref{ex:fraverage} differs
+from $X_n$ by half the sum of the two omitted
+corners since the inclusion is diagonal.
+The zero extensions of $X_n$ converge
+strongly$^*$ to $X$. The same follows for
+$A_n$.
+
+\paragraph{Controlling the entire space.}
+Use Lemma~\ref{ex:frtransferlemma} after
+dividing by $1+\epsilon_n$, and then restore
+the factor. The resulting polynomial $P$
+evaluated at $T^{[n]},U^{[n]}$ restricts to
+$A_n$ on the reducing $K_n^k$, and has
+norm at most
+\[
+                       (1+\epsilon_n)(1+2^{-n})
+ \tag{F35}\label{ex:frglobal}
+\]
+on all of $H^k$. Indeed on all later finite
+blocks the action is repeated twice, with
+only the free part of the polynomial acting
+on a new complement. The latter has the
+stated bound by \eqref{ex:frpolylift} and
+the row inequality. Pass to the dense union.
+The change to $P(T,U)$ costs at most $2^{-n}$
+in norm by the choice of $\omega_n$.
+Since $P_n\to I$ strongly, the uniform bound
+on the complementary action gives strong$^*$
+convergence to $X$. Dividing by the bound
+in \eqref{ex:frglobal} plus $2^{-n}$ gives
+contractions with the same limit.
+
+This proves all the polynomial approximation
+statements. Conversely the generators in
+each answer commute with the prescribed
+tests. Commutants are weak operator closed.
+In particular the answer for no further
+test is \eqref{ex:frcommutant}. With one
+test the answer is abelian and contains
+the two tested operators, so equals its
+own commutant. Two noncommuting tests give
+precisely $\mathcal W(T)$. In particular
+use the first two letters. Any member of
+$\mathcal C'$ already commutes with $T$
+and those letters, and all of $\mathcal W(T)$
+commutes with $\mathcal C$. This proves
+\eqref{ex:frcenter} and completes the proof
+of Theorem~\ref{ex:frintermediate}.
+
+The conclusion controls all operators
+commuting with the limit. Even a commutation
+requested only after the limit has been
+constructed can determine a particular
+maximal abelian algebra inside it.
+

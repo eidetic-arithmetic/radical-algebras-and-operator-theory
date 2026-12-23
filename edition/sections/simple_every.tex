@@ -1,0 +1,289 @@
+\section{The closed subalgebra problem and prescribed series}
+\label{ex:zevery}
+
+There is an extra freedom in the closed ideal
+theorem. To reach a state from $v$ we may supply
+a second state $w$ chosen expressly for this
+purpose. What if all the means have to be made
+out of $v$ itself?
+
+The question of \.{Z}elazko \cite{ex:zproblem},
+in the complex Banach case, is whether there
+can exist an infinite-dimensional algebra $A$
+with
+\[
+  [v]:=\overline{\operatorname{span}}\{v^j:j\ge1\}
+      = A\qquad(0\ne v\in A).
+ \tag{Z1}\label{ex:zone}
+\]
+Indeed $[v]$ is the smallest closed subalgebra
+containing $v$. Such an algebra must be
+commutative, by density of polynomials in any
+one nonzero element, and have no nontrivial
+closed ideals. Every nonzero multiplication
+must have dense range, since otherwise the
+closure of its range would be a proper closed
+ideal or the element would have square zero.
+It is therefore injective, by associativity as
+at the beginning of this paper.
+
+We give a simultaneous result with an explicit
+remaining restriction. Say $v$ generates when
+$[v]=A$. All series below have zero constant term.
+Compactness for formal series is in the topology
+of coefficientwise convergence.
+
+\begin{theorem}[Every prescribed countable union of compact families]
+\label{ex:zmain}
+Let $\mathcal F$ be a countable union of compact
+sets of formal complex power series. There is
+a commutative radical Banach algebra $A$ on a
+space isomorphic to $c_0$ satisfying the closed
+ideal theorem and the arbitrary product bounds
+of Theorem~\ref{ex:siproduct}, with the following
+additional properties.
+\begin{enumerate}
+\item There is a countable union $\mathcal G$ of
+compact families containing $\mathcal F$ and all
+convergent germs at zero with zero constant term,
+closed under addition, scalar multiplication,
+products and composition. Every $h\in\mathcal G$
+converges absolutely on all of $A$.
+\item For a dense $G_\delta$ set of $v\in A$,
+\emph{every} formally nonzero $h\in\mathcal G$
+has $[h(v)]=A$. This holds also for a particular
+generator $a$ specified by the construction.
+\item For each such $v$, evaluation is injective on
+$\mathcal G$. Its image is a dense subalgebra
+each of whose nonzero elements generates $A$.
+It contains a free commutative nonunital algebra
+on continuum many generators.
+\end{enumerate}
+\end{theorem}
+
+Thus arbitrary coefficient bounds can be imposed
+before beginning, however fast they grow. In
+particular we can prescribe divergent series.
+For each of the indicated $b=h(v)\ne0$, the
+positive powers even in any one arithmetic
+progression span densely, with any finite
+initial part discarded. Indeed $b^m$ generates
+for every $m\ge1$ by the theorem, and
+multiplication by $b^r$ has dense range for
+every $r\ge1$.
+
+\subsection{Making a power return to just one copy}
+
+Keep the two norms and the two placements
+of Section~\ref{ex:sistep}. At a step with
+old dimension $d$, choose $D>d$. Replace
+the ring in that section by
+\[
+      \mathbb C[x,y]\big/\big((x+y)^D-\epsilon y,\ y^{d+1}\big).
+ \tag{Z2}\label{ex:zring}
+\]
+Use the maximal ideal at the origin. Take the
+old powers $a^i$ in the minus and plus copies
+to be $x^i,y^i$ respectively, $1\le i\le d$.
+The other basis vectors are the remaining
+$x^i y^j$ with $0\le i<D$, $0\le j\le d$,
+$i+j>0$. Give each of these remaining vectors
+weight $\lambda^{(i+j)^2}$ in the extra sup
+space, using the same factor $\gamma$ there
+for the secondary norm as in \eqref{ex:sinorm}.
+The basis follows by monic division. The
+inherited generator is $t=x+y$.
+
+The separation lemma still holds, with new
+dimension $d'=D(d+1)-1$. To check the metric
+first put $\epsilon=0$. Every reduction of a
+power $x^D$ replaces it by terms of the same
+total degree involving $y$, and decreases
+the $x$ exponent. Since $D>d$, none of the
+surviving terms from such a reduction can be
+on an old axis. A product involving an extra
+basis vector has the same property, as does
+a cross product of the old axes. Pure powers
+above the end of an old axis either vanish
+or have extra coordinates only. Consequently
+every error in the two multiplication tables
+tends to zero with $\lambda$ by the strict
+superadditivity of the square. At fixed
+$\lambda$ all structure constants are
+continuous at $\epsilon=0$. Take $\epsilon>0$
+sufficiently small after $\lambda$.
+
+Now $y=t^D/\epsilon$ and $x=t-t^D/\epsilon$.
+The enlarged algebra is exactly $R_{d'}$ in
+$t$. A nonzero minus component has a first
+term of order at most $d$, untouched by any
+other slot. The principal ideal therefore
+contains all the $y^j$ as before. The proof
+of Theorem~\ref{ex:simain} works without
+further change. In the product bound proof
+use $d'$ in place of the former enlarged
+dimension. It is essential that $D$ be
+chosen before the tolerances at that step.
+
+Here is the extra identity obtained by paying
+for the carry with the \emph{whole} generator.
+If $h(z)=z^k u(z)$, $u(0)\ne0$, and $k$ divides
+$D$, then with $N=D/k$,
+\[
+        \epsilon^{-1}h(t)^N=y\,u(t)^N .
+ \tag{Z3}\label{ex:zpower}
+\]
+The right side has no division by a small
+number. For fixed $D,d$ it approaches
+$U(a u(a)^N)$ in the primary norm as the
+temporary product is approached. Here
+$U b=(0,b,0)$, and we evaluate units in
+the unitizations. Indeed $t=Ja$ and
+$y=Ua$, and in the temporary product the
+minus copy is killed by $y$. All calculations
+can truncate $u$ at $d'$, and the assertion
+is uniform on compact coefficient families.
+It is a polynomial continuity assertion
+about the multiplication table, including
+at the temporary table.
+
+\subsection{Choosing all tolerances in order}
+
+Construct $\mathcal G$ as in the first
+assertion by closing under the indicated
+finitary operations in countably many rounds.
+These operations are continuous on formal
+series with zero constant term, and the
+scalars are a countable union of compact
+disks. The convergent germs are covered by
+the boxes $|h_j|\le m^j$ for integers $m\ge1$.
+Write $\mathcal G=\bigcup_n K_n$ with compact
+increasing $K_n$. Take the product bounds
+$b_j$ small enough that, for $j\ge2$,
+\[
+       b_j j^j\big(1+\max_{h\in K_j}|h_j|\big)\le2^{-j}.
+ \tag{Z4}\label{ex:zbound}
+\]
+This preserves any stricter requested bounds.
+It gives absolute convergence uniformly on
+bounded balls for each $K_n$, using
+$s_j(A)\le b_j$, and the same estimates at
+every finite stage. Evaluation preserves
+sums and products by absolute convergence.
+It also preserves composition. In expanding
+$h(g(v))$ the series of norms grouped by
+outer degree is bounded by the sum of
+$|h_j|s_j(A)(\sum_l |g_l|\|v^l\|)^j$,
+where $s_1=1$. So regrouping by total
+degree is legitimate.
+
+At step $n$ take $D>d$ divisible by all
+integers through $n$. Test $h\in K_n$ with
+order $k\le n$ and $|h_k|\ge1/n$. These
+are finitely many compact pieces, one for
+each $k$. On each piece the old element
+$a u(a)^N$ generates $R_d$ by its nonzero
+linear coefficient. Given any old $b$ of
+norm at most one, take the polynomial $P$
+of degrees $1$ through $d$ satisfying
+\[
+                      P(a u(a)^N)=b .
+\]
+Its coefficients vary continuously with
+$h,b$ on each piece by triangular inversion.
+Thus we may require, simultaneously for
+these tests, that
+\[
+  p_{n+1}\big(P(\epsilon^{-1}h(t)^N)-Ub\big)<2^{-n}.
+ \tag{Z5}\label{ex:zfinite}
+\]
+Indeed use \eqref{ex:zpower} before making
+any estimates. The temporary product gives
+exactly $Ub$. Choose the multiplication error
+small enough for this finite-dimensional
+compact calculation, as well as for all
+previous requirements.
+
+Only now charge the factor $\epsilon^{-1}$
+to the future. With this step fixed the
+polynomials $Q(z)=P(\epsilon^{-1}z^N)$
+form a bounded family of bounded degree.
+Require
+\[
+          \|Q(h(a))-i_{n+1}Q(h(t))\|<2^{-n},
+ \tag{Z6}\label{ex:zfuture}
+\]
+where $a$ on the left now denotes the common
+generator in the completion. To see that
+this is a legitimate future requirement,
+first truncate $h$ beyond a sufficiently
+large index at least $d'$. The bound
+\eqref{ex:zbound} and uniform continuity
+of the polynomial family on bounded balls
+make this cost less than $2^{-n-1}$, while
+the finite evaluation is unchanged. For
+the resulting finite compositions, use the
+power comparison after \eqref{ex:sitail}.
+The error is bounded by $\tau_{n+1}$ times
+a finite bound for the sum of absolute
+coefficients weighted by degree. Impose
+a sufficiently small bound on $\tau_{n+1}$
+by including it in the running minimum
+in \eqref{ex:siorder} from the next step
+onward. This uses no estimate comparing
+$\epsilon$ with the error of its own step.
+
+\begin{proof}[Conclusion of Theorem~\ref{ex:zmain}]
+Fix a formally nonzero $h\in\mathcal G$.
+All sufficiently late steps test it.
+For a unit vector $w\in A$ put $b=P_n w$
+using the old projection in \eqref{ex:siproject}.
+By \eqref{ex:zfinite} and \eqref{ex:zfuture}
+the distance from $w$ to $[h(a)]$ is at most
+\[
+    \|w-i_nP_nw\|+\gamma+2^{1-n},
+\]
+since $p_{n+1}(Jb-Ub)=q_n(b)\le\gamma$.
+Let $n$ increase. A closed linear subspace
+within distance $\gamma<1$ of every unit
+vector is the whole space, by Hahn--Banach.
+This proves generation with no free multiplier.
+
+For each compact piece of the tests above,
+each target from a countable dense set and
+each positive rational tolerance, require
+every series in that piece evaluated at $v$
+to admit a polynomial approximation of
+the target within the strict tolerance,
+using positive degrees. This is open in
+$v$ by joint continuity and compactness.
+Every nonzero polynomial in $a$ without
+constant term meets all these requirements,
+since composing nonzero series of positive
+order adds no zero series and $\mathcal G$
+is composition closed. These polynomials
+are dense. The countable intersection gives
+the claimed dense $G_\delta$.
+
+For any successful $v$ a nonzero series
+cannot evaluate to zero. This proves
+injectivity by subtraction. To see the
+free algebra assertion take $e^{cz}-1$
+for continuum many rationally independent
+positive real $c$. Distinct monomials in
+the exponentials have distinct exponents
+and are linearly independent by the
+Vandermonde determinant. Subtracting one
+preserves algebraic independence.
+\end{proof}
+
+\paragraph{The remaining quantifier.}
+For a fixed successful $v$, the image of
+$\mathcal G$ is a countable union of
+compact sets by continuity on each $K_n$.
+It is meagre in the infinite-dimensional
+Banach space. Even the dense $G_\delta$
+conclusion does not force a single nonzero
+point in an arbitrary closed subalgebra.
+The theorem leaves \eqref{ex:zone} open.
+

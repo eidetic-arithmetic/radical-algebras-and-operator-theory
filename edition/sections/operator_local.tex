@@ -1,0 +1,207 @@
+\section{Why a late requirement cannot secretly answer an early one}
+\label{ex:oplocal}
+
+For a countable original list, membership
+in the union of the finite array tests is a
+countable disjunction. Its complement need
+not be a countable union of compact families.
+Omitting an arbitrary countable collection
+of unwanted answers would therefore be
+insufficient to finish the general theorem.
+The construction itself supplies a stronger
+restriction. We will be able to tell, from
+the input vectors alone, \emph{how early} the
+necessary equations must already have been
+present.
+
+Write $K_{n,i}$ for the space at stage $n$
+in sort $i$, with projections $P_{k,i}$ onto
+earlier spaces using the isometric embeddings.
+Write $P_k$ also for their simultaneous action
+in tuple spaces. Use the extension of
+Proposition~\ref{ex:opomit}, with two conventions
+about placement. Introduce every new specification
+at its birth stage $t$ on fresh coordinates
+orthogonal to the entire preceding stage.
+On each passage to a new stage choose $\eta$
+so small that the norm of the padding in
+\eqref{ex:oppad} on either side is at most
+the norm of the unpadded tuple. This is a
+further upper bound on a freely chosen positive
+number, imposed after the two new metrics are
+fixed.
+
+\begin{lemma}[A uniform angle and a finite prefix]
+\label{ex:opangle}
+If $n\ge k$ and $Z\in D_n$ satisfies
+\[
+       \|(1-P_{k,i})v\|\le\tfrac13\|v\|
+                    \qquad(v\in\operatorname{im} Z_i,\ i\in I),
+ \tag{JO24}\label{ex:opanglebound}
+\]
+then in \eqref{ex:opstagearrays} the coefficient
+arrays for all specifications born after $k$
+are zero.
+\end{lemma}
+\begin{proof}
+Fix one such specification, born at $t>k$.
+A unit tuple $w\in K_k[b^\ell]$, considered
+at stage $t$, belongs to $V_\ell\ominus S_\ell$
+in the notation of the last proof. Indeed both
+the input and test lines are fresh. On the
+passage to $t+1$ the enlarged test space has
+at the minus end the tuple $w$ with its padding,
+and zero at the plus end. Its norm is at most
+$\sqrt2$ and its scalar product with the
+embedded $w$ is $1/\sqrt2$. Thus in every
+stage $n\ge t+1$ the orthogonal projection of
+$w$ on $S_{\ell,n}$ has norm at least $1/2$.
+Taking the complementary projection and then
+the adjoint gives
+\[
+           \|P_k u\|\le\tfrac{\sqrt3}{2}\|u\|,
+           \qquad
+           \|(1-P_k)u\|\ge\tfrac12\|u\|
+                    \quad(u\perp S_{\ell,n}).
+ \tag{JO25}\label{ex:opanglelower}
+\]
+
+How do we use this on one summand when only
+the image of the whole sum is given? Factor
+$Z_i=X_i F_i Y_i^*$ as in \eqref{ex:opstagearrays}.
+The joint $Y_i^*$ is onto. In particular
+\emph{every separate column} of $X_i F_i$
+lies in $\operatorname{im}Z_i$, even if
+several terms contributed to that column.
+
+Fix an array column $\nu$ of the chosen
+specification and let $C^{\alpha\nu}\in L_\ell$
+be its entries. Write $X_{\alpha,i}$ for the
+input matrix in sort $i$ of the $\alpha$th
+basis tuple of $R_{\ell,n}$. Assemble a tuple
+$u\in K_n[b^\ell]$ by taking the columns in
+each sort of
+\[
+                     \sum_\alpha X_{\alpha,i}
+                                      C^{\alpha\nu}_i .
+\]
+All these columns have the angle bound
+\eqref{ex:opanglebound}. By the defining
+orthogonality through $L_\ell$ the assembled
+tuple is perpendicular to $S_{\ell,n}$.
+For $n>t$ the two bounds force $u=0$.
+For $n=t$ the same follows since all the
+input columns in this summand are fresh and
+perpendicular to $K_k$. Finally joint injectivity
+of the input matrices forces every
+$C^{\alpha\nu}_i$ to be zero.
+\end{proof}
+
+There is no lower bound on the angles \emph{among}
+all the different input spaces in this argument.
+The two independent ends enable us to extract
+one column before measuring an angle.
+
+\begin{theorem}[Exact realization with a finite bound from the inputs]
+\label{ex:oplocaltheorem}
+For any finite or countable list as in
+Theorem~\ref{ex:oparraytheorem}, the algebra
+before amplification may be chosen with
+finite-dimensional spaces $K_{k,i}$ increasing
+to dense unions such that the following holds.
+If \eqref{ex:opjoint} is realized by injections
+whose input ranges satisfy
+\[
+               \|(1-P_{k,i})v\|\le\tfrac14\|v\|
+                      \qquad(v\in\operatorname{im}X_i)
+ \tag{JO26}\label{ex:oplocalinputs}
+\]
+then the specification embeds in arrays of
+the finite list present through stage $k$.
+The same assertion holds using the test
+ranges instead. In particular every compact
+family of input frames of fixed sizes can
+require only a finite prefix, regardless of
+the choices of tests.
+\end{theorem}
+\begin{proof}
+At each $k$ the original list through that
+stage is finite. For each fixed choice of
+sizes and basis length, the family of reduced
+specifications failing the array test for
+this prefix is semialgebraic in coordinates
+of an ordered basis. Indeed independence,
+reduction and the bounded array test are
+polynomial conditions with quantifiers,
+which can be eliminated. Exhaust this family
+by countably many compact sets. Write a finite
+union of conditions with equations and strict
+inequalities, bound the coordinates by a
+positive integer $l$ and require each strictly
+positive polynomial to be at least $1/l$.
+Take the union over $l$.
+
+Use all these families, with $k$ attached,
+in the countable schedule of Proposition
+\ref{ex:opomit}. The schedule of births can
+be fixed first. Only use a family at stages
+$n\ge k$ with its sorts present. In the
+compact test \eqref{ex:opbadlists} impose
+one further closed condition on the input
+injections,
+\[
+            \|(1-P_{k,i})X_i c\|\le\tfrac13\|X_i c\|
+                            \quad\text{for all }c .
+\]
+The exclusion at this stage is valid even
+if the proposed specification embeds in later
+arrays. Otherwise all its transformed basis
+matrices would belong to $D_n$, with the
+angle bound of Lemma~\ref{ex:opangle}.
+Consequently only arrays for the prefix could
+be used. Reduction of the specification then
+factors the injections through exactly those
+input and test columns, as in the proof of
+Proposition~\ref{ex:opomit}. This contradicts
+the choice of the compact family.
+
+Now suppose a realization in the limit meets
+\eqref{ex:oplocalinputs} and its specification
+fails the test for the prefix. Its fixed basis
+lies in one of the scheduled compact families
+for $k$. The proof of Proposition~\ref{ex:opomit}
+applies to this basis. On the good branches
+the cross extractions of the input columns are
+arbitrarily close to the original columns in
+the limit spaces, for $n$ large. The stricter
+bound $1/4$ therefore gives the required $1/3$
+on their entire ranges. Indeed for a fixed
+injection $X$ the error on a vector $c$ is
+at most $\|\Delta X\|\|c\|$, while
+$\|Xc\|\ge s\|c\|$ for a fixed $s>0$.
+The simultaneous separation argument now
+gives the same contradiction.
+
+Apply the reflected version of the angle lemma
+to adjoint images using the plus end, and
+include those compact tests as well, to obtain
+the assertion for tests. The finite-rank
+one-place exclusions may still be included
+throughout. Finally the projections to the
+increasing spaces converge uniformly on compact
+sets of vectors, and a compact family of
+injections has positive minimum least singular
+value. This proves the uniform assertion.
+\end{proof}
+
+Every fixed finite-dimensional input space
+eventually satisfies \eqref{ex:oplocalinputs}.
+Thus no specification outside all the finite
+arrays is realized. The amplification preserving
+\eqref{ex:opjoint} gives the two-letter assertion
+and completes Theorem~\ref{ex:oparraytheorem}.
+For countably many requirements we have found
+one practice having exactly their forced finite
+consequences, including the simultaneous exclusion
+of all others.
+

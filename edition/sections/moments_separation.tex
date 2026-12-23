@@ -1,0 +1,97 @@
+\section{Two copies and a quantitative requirement}
+\label{ex:mmsep}
+
+Here is the separation argument from
+\cite{ex:opclaude}, in a form that allows
+a separate choice of norm on the additional
+coordinates. A block $t$ on a finite-dimensional
+Hilbert space $K$ is cyclic nilpotent. In
+dimension $d$ this means one nilpotent chain
+of length $d$. Put
+\[
+           \mathcal I_1(t)=
+              \{A\in t^2\mathbb C[t]:\|A\|\le1\}.
+\]
+Let $t_n$ act on $K_n$, with increasing
+dimensions tending to infinity. At each
+step use an isometry $E_n:K_n\oplus K_n
+\to K_{n+1}$, and identify $K_n$ with its
+image under $b\mapsto E_n(b,b)/\sqrt2$.
+Write $V_n^\pm$ for the two maps from
+$K_{n+1}$ to $K_n$ given by the two components
+of $\sqrt2 E_n^*$. Both are left inverses
+to the identification. Denote the completion
+of the union by $\mathcal X$, with orthogonal
+projections $P_n$.
+
+\begin{lemma}[Passing a test through all later choices]
+\label{ex:mmbranch}
+Suppose the following hold.
+\begin{enumerate}
+\item At arrival to $K_m$, $m\ge2$, there
+is $\mu_m>0$ such that whenever
+$\|v\|,\|w\|\le2$ and
+$\|V_{m-1}^-v\|,\|V_{m-1}^+w\|\ge1/2$,
+some $A\in\mathcal I_1(t_m)$ satisfies
+$\operatorname{Re}\langle Av,w\rangle\ge\mu_m$.
+\item Given $A_\pm\in\mathcal I_1(t_n)$,
+some member of $\mathcal I_1(t_{n+1})$
+is within $\beta_n$ of
+$E_n(A_-\oplus A_+)E_n^*$, with
+$\sum_{n\ge m}\beta_n<\mu_m/4$.
+\item For every $A\in\mathcal I_1(t_n)$
+there is a polynomial $p$ vanishing at zero
+with $p(t_n)=A$ such that, for a fixed
+bounded operator $T$ on $\mathcal X$,
+\[
+    \|p(T)\|\le 2,\qquad
+    \|P_n p(T)|_{K_n}-A\|\le\gamma_n,
+                        \qquad\gamma_n\to0 .
+ \tag{M3}\label{ex:mmtransfer}
+\]
+\end{enumerate}
+Then $T$ is transitive.
+\end{lemma}
+\begin{proof}
+For unit vectors $v,w$ in the limit choose
+$m\ge2$ with $a=P_{m-1}v,b=P_{m-1}w$
+approximating them within $1/8$. For $l\ge m$
+take the maps $V_s:K_l\to K_m$ obtained by
+choosing one of the two maps at each
+intervening step independently and uniformly.
+The expected squared norm at one step is
+at most the original squared norm. Since
+each choice preserves the embedded old input,
+\[
+    \mathbb E\|V_s P_l v-a\|^2\le1/64,\qquad
+    \mathbb E\|V_s P_l w-b\|^2\le1/64 .
+\]
+With probability at least $1/2$ both errors
+are at most $1/4$. The two outputs have norm
+at most $5/4$ and their required readings
+back in $K_{m-1}$ have norm at least
+$7/8-\sqrt2/4>1/2$. Choose $A_s$ at level
+$m$ giving the margin on each good branch
+and zero on the others. Then
+\[
+ \operatorname{Re}\langle
+   (\mathbb E V_s^* A_s V_s)P_l v,P_l w\rangle\ge\mu_m/2 .
+\]
+This average is within $\sum_{n=m}^{l-1}
+\beta_n$ of a member of $\mathcal I_1(t_l)$.
+Indeed condition on the choice at the last
+enlargement. The two factors $\sqrt2$ cancel
+the coefficient $1/2$ in each term. What
+remains is the two-copy placement of the two
+conditional averages at the preceding level.
+Errors combine by maximum, followed by the
+new error $\beta_{l-1}$. This proves the
+assertion by induction.
+
+Apply \eqref{ex:mmtransfer} with $n=l$.
+The loss on the fixed inputs is at most
+$\gamma_l+2\|v-P_l v\|+2\|w-P_l w\|$,
+tending to zero. Thus some polynomial in $T$
+separates every nonzero pair. Orthogonal
+separation now gives transitivity.
+\end{proof}

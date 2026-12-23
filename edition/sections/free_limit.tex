@@ -1,0 +1,146 @@
+\section{One transitive operator and one free row}
+\label{ex:frlimit}
+
+Use Proposition~\ref{ex:frstep} successively,
+with errors $\epsilon_n$. Write $\mu_n$
+for the margin on arrival to $K_n$, with
+$\mu_1=1$, and $\delta_n$ for the tolerance
+of \eqref{ex:frcomm} at the step
+from $n$ to $n+1$. The following choices
+are made \emph{after} $K_n$ is given.
+\begin{enumerate}
+\item Take $\epsilon_n\le 2^{-n-6}
+\min(1,\mu_1,\ldots,\mu_n)$,
+$\epsilon_n\le\epsilon_{n-1}/2$ for $n>1$,
+and $2\epsilon_n\le\omega_n$.
+\item Take $2d_n\epsilon_n\le2^{-n d_n}$
+and $2(m_n+1)\epsilon_n\le2^{-n}$.
+\item At $n>1$ require that changes in
+the operator and row of size at most
+$2\epsilon_n$ change the operator and
+all word tests scheduled at $n-1$ by
+less than $\delta_{n-1}/2$.
+\end{enumerate}
+Here $d_n$ is the nilpotence index of $t_n$.
+The last requirement uses fixed compact
+families of bounded degree. These are all
+upper bounds on a positive number. None
+requires knowledge of the next block.
+
+\paragraph{The two comparisons.}
+Use the diagonal isometries $\iota_n$ and
+complete the union of the $K_n$ to $H$.
+For the comparison starting at $t_n$ take
+successive copies $\mathcal J_E$ with zero
+on each complement. This gives an operator
+$T^{[n]}$ on $H$ because each step reduces
+the old included space and agrees on it.
+The same construction for the row starting
+at $B_n$ puts the chosen complementary
+row contraction of Proposition~\ref{ex:frstep}
+on every new complement, leaving intact
+the two copies on $\operatorname{im}E$.
+This gives a row contraction $U^{[n]}$ on
+$H$. Indeed it defines all the letters
+consistently on the union, and the row
+norm bound passes first to finite lists
+of vectors there and then by continuity
+to their Hilbert direct sum. Each comparison
+reduces $K_n$, and $T^{[n]}$ and the letters
+of $U^{[n]}$ commute.
+
+The two comparisons at $n$ and $n+1$ differ
+by at most $\epsilon_n$ in the respective
+operator and row norms. This holds already
+on $K_{n+1}$ and is preserved by identical
+choices on further complements. Thus there
+are limits $T,U$ with
+\[
+           \|T-T^{[n]}\|,\quad
+           \|U-U^{[n]}\|_{\rm row}\le 2\epsilon_n .
+ \tag{F31}\label{ex:frlimits}
+\]
+The first is a strict contraction since
+$t_1=0$ and the errors sum to less than
+one. It commutes with the row. Also
+\[
+                      \|T^{d_n}\|\le2d_n\epsilon_n
+\]
+by nilpotence of the comparison. This
+proves quasinilpotence.
+
+The row $U$ is pure. The column with
+entries $U_w^*$ for $|w|=l$ differs in
+norm from the corresponding column for
+$U^{[n]}$ by at most $2l\epsilon_n$.
+Indeed iterate the column of adjoints
+of the individual letters, using its
+amplifications by word positions, and
+telescope. For $l=m_n+1$ the comparison
+column vanishes on $K_n$. On each vector
+in the dense union we thus have convergence
+to zero along these lengths. The squared
+column norms on a vector are decreasing
+in $l$, by the row inequality. This proves
+the assertion on the whole space. It gives
+the homomorphism $\pi$ of \eqref{ex:frretract}
+by \eqref{ex:frpoisson}.
+
+\paragraph{Transitivity.}
+Apply the averaging proof of
+Lemma~\ref{ex:mmbranch}. In that proof
+use $\mathcal I(t_n)$ in place of the
+unit ball with order at least two.
+The argument requires the indicated
+placements and arrival tests, not a
+particular nilpotence type. They have
+just been proved. The errors after any
+arrival sum to less than a quarter of
+its margin. Finally the chosen representative
+$p$ of each test at $n$ has
+$\|p(T^{[n]})\|\le1$ by exact repetition
+and $p(0)=0$. Its value at $T$ differs
+by at most $2^{-n}$ by the choice of
+$\omega_n$. This is \eqref{ex:mmtransfer}.
+Hence $T$ is transitive.
+
+\paragraph{The limiting frames.}
+For every $p,a$ the input and reading maps
+in \eqref{ex:frframes} converge in norm under
+the isometric inclusions and their dual
+inclusions, since their changes are bounded
+by $\epsilon_n$ at each step. Use the same
+letters $X_{p,a},Y_{p,a}$ for their limits.
+Their norms are at most $1+2^{-p}$.
+On a fixed word and power, passage to the
+limit using \eqref{ex:frlimits} gives
+\[
+   \frac12\sum_{a=1}^2
+   (Y_{s,a} f)(P(T,U)X_{p,a} v)
+                    =\begin{cases}
+                    f(P(0,L^{r_p,m_p})v)&s=p,\\
+                    0&s\ne p
+                    \end{cases}
+ \tag{F32}\label{ex:frold}
+\]
+for every polynomial $P$. This will
+determine the quotient on the full
+commutant once we have proved generation.
+
+We will also need a joint bound. From
+each birth $p$ choose one input $v_p$ and
+one reading $f_p$ of norm at most one.
+Write $x_p=(X_{p,1}v_p,X_{p,2}v_p)/\sqrt2$
+and $y_p=(Y_{p,1}f_p,Y_{p,2}f_p)/\sqrt2$,
+a vector and a linear functional on $H^2$.
+For every $h$ the two synthesis maps taking
+the basis indexed by $p\ge h$ to $x_p$ and
+$y_p$, respectively, have norm at most
+\[
+                       C_h=1+\Big(\sum_{p\ge h}4^{-p}\Big)^{1/2}.
+\]
+Indeed their birth values are orthogonal
+within each family, and the changes of the
+individual values have norm at most $2^{-p}$.
+Use Cauchy--Schwarz on the changes.
+

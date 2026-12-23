@@ -1,0 +1,119 @@
+\section{All the affirmative answers can conceal the multiplicity}
+\label{ex:opcounts}
+
+Use one sort and fix an integer $m\ge2$.
+Let $\nu(d)$ be a cardinal in
+$\{0,1,2,\ldots,\aleph_0\}$ for each positive
+multiple $d$ of $m$, with $\nu(m)>0$.
+At $d$ take $\nu(d)$ distinct original labels,
+all carrying the line of $I_d$.
+
+\begin{theorem}[The hidden multiplicities]
+\label{ex:opcountthm}
+There is a family of separately constructed
+practices indexed by all these $\nu$, each
+given by two operators as above. They agree
+on the realizability of \emph{every} finite
+system \eqref{ex:opjoint}. Their complete
+spaces \eqref{ex:opwholeframe} recover $\nu$
+exactly.
+
+More precisely take any positive integers
+$d_1,\ldots,d_h$. There are independent
+frames on which the entire space of equations
+is
+\[
+          \{\operatorname{diag}(z_1 I_{d_1},\ldots,z_h I_{d_h})
+                                  :z_1,\ldots,z_h\in\mathbb C\}
+ \tag{JO77}\label{ex:opindependent}
+\]
+if and only if all $d_j$ are multiples of
+$m$ and the count of each $d$ is at most
+$\nu(d)$.
+\end{theorem}
+
+\begin{proof}
+Use Theorem~\ref{ex:opexactthm}. Any realization
+of a system of equations embeds it in the
+corresponding arrays. Each $I_d$ already
+embeds in an array of $I_m$. We can put those
+arrays together using zeros between them,
+because for affirmative answers the extra
+entries do not interfere. Conversely every
+specification embedding in arrays of $I_m$
+is realized, even if its own equations are
+a proper subspace of the full induced space.
+This proves agreement.
+
+Here is a calculation for any complete square
+space containing an invertible member $C_0$.
+Write the transformed member in the array
+space as
+\[
+                   U C_0 V^*=\bigoplus_\lambda
+                                  M_\lambda\otimes I_{d_\lambda}.
+\]
+Its image and adjoint image are the two
+ranges of the injections. Thus they split
+over the labels as the images and adjoint
+images of these blocks. Omit zero blocks,
+and put $s_\lambda=\operatorname{rank} M_\lambda$.
+Allowing all matrices of the array space
+supported between those same two ranges
+gives, after normalizing on the right by
+the inverse of the chosen member on its
+supports, exactly
+\[
+               \bigoplus_\lambda
+                        \operatorname{Mat}_{s_\lambda}(\mathbb C)
+                                              \otimes I_{d_\lambda}.
+ \tag{JO78}\label{ex:opnormalfull}
+\]
+Indeed on one label allow any map from the
+adjoint image of $M_\lambda$ to its image,
+extended by zero and tensored by the identity.
+The inverse in that block identifies the
+two multiplicity spaces. On the original
+frames the normalized space
+$\{C C_0^{-1}:C\in\mathcal E_{\mathcal A}(A,H)\}$
+is similar to this algebra via $U$.
+
+For \eqref{ex:opindependent} the normalized
+algebra is commutative. Thus every $s_\lambda$
+is one. The ranks of its primitive idempotents
+are the $d_\lambda$ of the selected distinct
+labels. This proves the necessity of the
+count condition. Conversely choose just
+those labels with multiplicity spaces of
+dimension one. The resulting induced space
+is exactly \eqref{ex:opindependent}.
+\end{proof}
+
+Already with $m=2$ consider a single question
+on four places. With one label carrying
+$I_2$, a full rank equation on four places
+forces a four-dimensional space of equations
+on those very frames, by \eqref{ex:opnormalfull}.
+Include also one original label carrying $I_4$.
+A full rank equation can now be the only
+one up to scalars. The check
+\texttt{checks/operator\_choices.py} compares
+the two induced spaces by solving linear
+systems. Requesting the four-place equation
+had never been a way to distinguish these
+practices. Forbidding every further independent
+equation on its frames distinguishes them.
+
+Taking each $\nu(d)\in\{0,1\}$ independently
+for $d>m$ gives a continuum of answers even
+at the level of the possible dimensions of
+a \emph{single} full rank equation standing
+alone. If the count is prescribed instead
+of just presence, \eqref{ex:opindependent}
+detects it by asking for independent scalar
+coefficients and retaining the intervening
+positions. Two answers to a question can
+require one common means to make them, or
+two distinct supplies. The difference lies
+in what can be done between them.
+

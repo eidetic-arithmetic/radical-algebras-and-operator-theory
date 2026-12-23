@@ -1,0 +1,172 @@
+\section{The order of choices}
+\label{ex:mmprice}
+
+We now give the estimates needed to repeat
+this step. The dimension $D$ of the output
+may be chosen arbitrarily large. The important
+issue is which constants stay fixed while
+it increases.
+
+Call a family of marked blocks
+$(K_d,t_d,x_d,f_d)$ admissible here if
+the following conditions hold in arbitrarily
+large dimensions $d$ for which $m_{d-1}\ne0$.
+\begin{enumerate}
+\item The $t_d$ are cyclic nilpotent strict
+contractions, $x_d$ is cyclic and
+$f_d(t_d^i x_d)=m_i$ for $0\le i<d$.
+\item For a fixed $C\ge2$ the norms of $x_d,f_d$
+are at most $C$ and for every polynomial $p$
+of degree below $d$,
+\[
+              |[z^i]p|\le C^{i+1}\|p(t_d)x_d\|
+                            \quad(0\le i<d).
+ \tag{M20}\label{ex:mmcoef}
+\]
+\item If there is a preceding block, all
+members are possible next choices over that
+one block with the isometries and prescribed
+splitting and error bounds already established.
+For a fixed $B>1$ they have separation margins
+at least $B^{-d}$.
+\end{enumerate}
+There is an initial family without preceding
+block. Use the truncated shift on the polynomials
+modulo $z^d$ with orthogonal monomials of
+norm $2^{-i}$ in degree $i$, $x_d=1$ and
+$f_d=\Lambda_d$. The norms of the functionals
+are bounded by $\sum_i 2^i|m_i|$.
+
+\begin{proposition}[The step with a specified exponential budget]
+\label{ex:mmadvance}
+Given an admissible family and a fixed $A>1$,
+choose any sufficiently small $r>0$ depending
+on its $C$, for example $rC<1/4$.
+For every sufficiently large available $d$
+one may fix the old block of dimension $d$
+and over it obtain another admissible family
+in arbitrarily large dimensions $D$. With
+$E:K_d\oplus K_d\to K_D$ as above, write
+$\iota b=E(b,b)/\sqrt2$ and let $P_E=EE^*$.
+The following errors can all be made less
+than $A^{-d}$.
+\begin{enumerate}
+\item The marking errors
+$\|x_D-\iota x_d\|$ and $\|f_D-f_d\iota^*\|$.
+\item The splitting error of
+Lemma~\ref{ex:mmbranch}.
+\item The error in
+\[
+                t_D\simeq E(t_d\oplus t_d)E^*+R_D ,
+       \qquad R_D=(I-P_E)R_D(I-P_E),\quad \|R_D\|\le r .
+ \tag{M21}\label{ex:mmpert}
+\]
+\end{enumerate}
+The constants for the new admissible family
+may depend on the entire fixed old block
+and all the choices before $D$.
+\end{proposition}
+\begin{proof}
+Use \eqref{ex:mmpi}--\eqref{ex:mmg}.
+By \eqref{ex:mmcoef} the right inverse bound
+$C_0$ is uniform in $d$. Indeed for
+$p(t_d)x_d=\sqrt2 b$ one has
+\[
+        \|u p(z)\|_{\mathcal H}^2
+                  \le 8C^2\|b\|^2\sum_{i\ge0}(Cr)^{2i},
+\]
+and the other slot has the same estimate.
+In particular $\kappa$ does not enter this bound.
+
+For a unit-ball member
+$t_d^2 p(t_d)$ with $\deg p<d-2$,
+\eqref{ex:mmcoef} applied to $z^2p$ gives
+$|[z^i]p|\le C^{i+4}$. Thus for the requested
+two polynomials $p_\pm$, the multiplier on
+$\mathcal H$ by
+\[
+                   y\big(u p_-(z)+v p_+(z)\big)
+ \tag{M22}\label{ex:mmsplitpol}
+\]
+has norm at most $4\kappa C^4/(1-Cr)$.
+It can be made smaller than $A^{-d}/10$
+by choosing $\kappa$. On the old pair
+of spaces the same polynomial acts exactly
+as the two requested operators. All these
+operators respect the graph, and the kernel
+of the quotient map is invariant under them.
+The compressions to $K_D$ therefore compute
+the products in the quotient, where auxiliary
+coordinates act as the corresponding polynomials
+$h_j(S_D)$. In particular
+\eqref{ex:mmsplitpol} gives a contraction
+in $\mathcal I_1(S_D)$ since $h_y$ vanishes
+to order at least two. The distance from
+the desired placement is bounded by the
+multiplier norm on $\mathcal H$ plus
+$2\|E-J\|$, by compressing the old placement
+with $J$ replaced by $E$.
+
+For $S_D$ itself let $P$ be as in the step
+and use the compression of
+\[
+              J(t_d\oplus t_d)J^*+(0\oplus M_z).
+\]
+Replacing $J$ by $E$ costs at most
+$2\|E-J\|$. In the compression $Z$ of
+$0\oplus M_z$, one has
+$\|ZE\|,\|Z^* E\|\le r\|E-J\|$ because
+that summand and its adjoint vanish on $J$.
+Taking $R_D=(I-P_E)Z(I-P_E)$ now proves
+\eqref{ex:mmpert} with error at most
+$4\|E-J\|$. The norm of $S_D$ itself is
+at most $\max(\|t_d\|,r)<1$.
+
+For the new marks take the class $x_D$ of
+the constant one and $f_D(F)=\Lambda_D(F_h)$
+on quotient representatives. This functional
+is well defined, and the moments up to
+$D-1$ are exact by definition. Compressing
+the graph vector $(e,\eta)$ of one and
+using \eqref{ex:mmpure} on minimum norm
+representatives gives
+\begin{align*}
+   \|x_D-E e\| &\le \eta+C\|E-J\|,\\
+   \|f_D-\varphi E^*\| &\le
+        C\|E-J\|+\eta^{-1}
+                \left(\sigma+\sum_{i\ge d}|m_i|r^{-i}\right).
+\end{align*}
+Here $\varphi E^*=f_d\iota^*$.
+Choose $\eta=(2A)^{-d}$ and $\sigma=\eta^2$.
+For large $d$ all required bounds follow
+from \eqref{ex:mmpolar}. In the last display
+this uses, essentially, that $r$ was fixed
+before increasing $d$. The sum from $d$
+onwards, by the root decay of the moments,
+is smaller than any fixed exponential
+in $d$ with base in $(0,1)$ for large $d$.
+The interpolation accuracies in the proof
+of Lemma~\ref{ex:mmchoose} can then be
+chosen to meet all requests, however costly
+the two finite inverses in that proof.
+
+The quotient is cyclic nilpotent of dimension
+$D$ with cyclic vector $x_D$, since polynomials
+in $z$ alone map onto it. To check the next
+coefficient bound let $F$ be a minimum graph
+representative of $p(S_D)x_D$ for $\deg p<D$.
+On some fixed small circle $|z|=s$ the
+tuple $(z,h(z))$ lies inside a smaller
+closed polydisk. Hence for a fixed $C_2$,
+\[
+       |[z^i]p|=|[z^i] F_h|
+        \le C_2 s^{-i}\eta^{-1}\|p(S_D)x_D\|
+                              \quad(i<D).
+\]
+This gives the next $C$ independently of
+$D$. Lemma~\ref{ex:mmchoose} gives the next
+$B$ independently of $D$ as well. Retain the infinitely many sufficiently
+large $D$ for which $m_{D-1}\ne0$. With
+$t_D=S_D$ this proves admissibility and
+all the assertions of the proposition.
+\end{proof}

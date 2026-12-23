@@ -1,0 +1,172 @@
+\section{All variations obtainable by one substitution}
+\label{ex:mmvariations}
+
+Fix a finite list of $d$ records, without
+assuming independence. Regard them as a
+functional $\Lambda$ on $d$-component analytic
+germs in $z$ by summing their respective
+readings. Define the submodule
+\[
+        P=\{p\in\mathcal O^d:
+                    \Lambda(z^n p)=0\text{ for all sufficiently large }n\}.
+ \tag{M26}\label{ex:mmP}
+\]
+The word \emph{eventually} is essential here.
+A change made sufficiently late cannot alter
+a reading of finite support, even when its
+initial values are nonzero.
+
+\paragraph{Topology of the readings.}
+Write $E_q^d$ for the space of arrays
+$\lambda_{i,\alpha}$ of linear functionals
+on $\mathbb C^d$ with
+\[
+     \|\lambda\|_R=
+             \sum_{i,\alpha}\|\lambda_{i,\alpha}\|R^{i+|\alpha|}
+                    <\infty\qquad(R=1,2,\ldots).
+ \tag{M27}\label{ex:mmrapidspace}
+\]
+Here $i$ is a nonnegative integer, $\alpha$
+has $q$ nonnegative entries, and any one
+fixed norm on the coefficient space suffices.
+The array acts on vector germs $F(z,U)$,
+$U=(U_1,\ldots,U_q)$, by pairing corresponding
+coefficients and summing. This is a Fréchet
+space. Finite arrays are dense by truncation
+and the continuous dual consists precisely of
+the vector germs. Indeed continuity gives
+an exponential bound on all the coefficients
+of a dual vector, by testing on single entries,
+and this bound also suffices.
+
+Substitution of fixed analytic germs vanishing
+at zero induces a continuous map on the
+readings by precomposition. To check this
+for the norm of weight $R$, sum the absolute
+Taylor series of the substituted germs on a
+sufficiently small polydisk of radius $s$
+so that each sum is at most $1/R$.
+The absolute coefficient of any monomial
+of total degree $k$ after substitution, in
+any degree $l$, is at most $R^{-k}s^{-l}$.
+For the sum over input monomials in the norm
+estimate, take the stronger bound $(2R)^{-k}$
+to absorb their polynomially growing count.
+This gives a bound by a constant times the
+norm of a sufficiently large integer weight.
+The same reasoning gives continuity for
+multiplication by a fixed analytic germ on
+the test side.
+
+For a polynomial tuple $h$ vanishing at zero
+define $G(h)\in E_q^d$ by
+\[
+              G(h)(F)=\Lambda(F(z,h(z))).
+\]
+In particular $G(0)$ has only the pure
+$z$ part. Define
+\[
+    \mathcal A_N=\overline{\{G(h): z^N\mid h_j\text{ for each }j\}},
+    \qquad
+    \mathcal A=\bigcap_{N\ge1}\mathcal A_N .
+\]
+These closures use \eqref{ex:mmrapidspace}.
+For $\lambda\in E_q^d$ write $\lambda_\alpha$
+for the reading on vector germs in $z$
+defined by $\lambda_\alpha(p)=\lambda(U^\alpha p)$.
+
+\begin{theorem}[Complete obstruction to late variation]
+\label{ex:mmfullvar}
+One has
+\[
+      \mathcal A=\{G(0)+\delta:
+              \delta_0=0,\quad
+              \delta_\alpha|_P=0\text{ for all }\alpha\ne0\}.
+ \tag{M28}\label{ex:mmallvar}
+\]
+In particular, if the $d$ records are
+independent over $\mathcal O$, all positive
+auxiliary degrees can be prescribed independently.
+\end{theorem}
+\begin{proof}[Proof of necessity]
+For $\alpha\ne0$ and $p\in P$ one has
+$\Lambda(h^\alpha p)=0$ as soon as the
+order of $h$ is large enough. Indeed every
+analytic multiple of $p$ of the required
+order vanishes under $\Lambda$ by summing
+its series. The test on $U^\alpha p$ is
+continuous. Also the pure readings are
+unchanged for every $h$.
+\end{proof}
+
+\paragraph{Which changes can be added?}
+We first prove sufficiency for $q=1$, with
+variable $u$. Call a finite array $\delta$
+a variation if $G(0)+\delta\in\mathcal A$.
+Then
+\[
+                 \mathcal A+\delta\subset\mathcal A .
+ \tag{M29}\label{ex:mmadd}
+\]
+Indeed write $\tau_h$ for the action on
+readings by substituting $u+h(z)$ for $u$.
+It sends $G(b)$ to $G(b+h)$ and preserves
+$\mathcal A_N$ when $z^N$ divides $h$.
+For a fixed finite $\delta$, $\tau_h\delta
+=\delta$ as soon as the order of $h$ exceeds
+every $z$ index of $\delta$. For an arbitrary
+member of $\mathcal A$ approximate by $G(h)$
+of such high order, also at least $N$. We have
+$G(h)+\delta=\tau_h(G(0)+\delta)\in\mathcal A_N$.
+Use closedness and then all $N$ to prove
+\eqref{ex:mmadd}.
+
+Finite variations are a linear space and
+each homogeneous component is again a
+variation. Indeed substitutions $u\mapsto cu$
+preserve $\mathcal A$ and fix $G(0)$.
+For an array with highest positive degree $l$
+sum its transforms over the $l$-th roots of
+unity using \eqref{ex:mmadd}. Only the highest
+degree remains. It can be scaled by any
+complex number using another substitution.
+Subtract it and descend. This proves both
+assertions, since there is no degree zero part.
+
+Let $V_j$ consist of the finite readings
+on vector germs in $z$ that are available as
+variations concentrated in degree $j\ge1$.
+These linear spaces are stable under the
+action of $z$. Indeed substitute
+$(1+t z)u$ for $u$ and extract the coefficient
+of $t$ by finite interpolation. This gives
+$j$ times the desired shift. Since the
+readings are finite they are stable under
+all of $\mathcal O$. Also $V_{j+1}\subset V_j$.
+Apply $u\mapsto u+u^2$ to a variation of
+degree $j+1$ and extract its component of
+degree $j$, whose coefficient is $j$.
+Each indicated substitution acts continuously
+and preserves every $\mathcal A_N$.
+
+Put $W_j=\overline{V_j}$ in $E_0^d$ and
+let $P_j$ be its annihilator in $\mathcal O^d$.
+Then
+\[
+        P\subset P_1\subset P_2\subset\cdots,\qquad
+              W_j=P_j^\perp .
+ \tag{M30}\label{ex:mmchain}
+\]
+The first inclusion is necessity. The equality
+is Hahn--Banach in the topology just described.
+The $P_j$ are submodules. The ring $\mathcal O$
+is a discrete valuation ring, so this ascending
+chain stabilizes, say at $J\ge1$.
+Finally any $\delta\in E_1^d$ with zero
+pure part and $\delta_j\in W_j$ has
+$G(0)+\delta\in\mathcal A$. First truncate
+the auxiliary degree, then approximate the
+finitely many remaining rows, use addition
+of finite variations and take limits.
+It remains to show $P_J=P$.
+

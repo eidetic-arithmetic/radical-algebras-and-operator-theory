@@ -1,0 +1,223 @@
+\section{Which frames have no further equations?}
+\label{ex:opexact}
+
+Theorem~\ref{ex:opwholethm} answers a question
+with only positive requirements. We stipulate
+as many equations as we wish, and we ask
+whether there are independent frames making
+all of them true. If an answer happens to make
+more equations true it is still an answer.
+We used a second notion within the proof.
+Collect \emph{all} the equations on the same
+two actual frames. What happens if we ask
+for this second record itself?
+
+For a practice $\mathcal A$ write
+\[
+       \mathcal E_{\mathcal A}(A,H)
+          =\{C\in\mathcal M(a,b):
+                          (A_i C_i H_i^*)_i\in\mathcal A^\circ\}.
+ \tag{JO74}\label{ex:opwholeframe}
+\]
+The frames are injections throughout. We
+will include even the unused positions. A
+record on those positions can be strictly
+more informative than the result of simply
+deleting them.
+
+\subsection{Inducing a space of equations}
+
+Use a list of original specifications indexed
+by a set of labels. To form an array space
+$F$ take a finite set of labels and
+\emph{one rectangular array per selected label}
+in \eqref{ex:oprect}. Permit arbitrary extra
+coordinates at the two ends on which every
+matrix in $F$ is zero. We say the specification
+$L$ is induced if for some such $F$ and
+injections $U,V$ in the indicated sorts
+\[
+                  L=\{C:(U_i C_i V_i^*)_i\in F\}.
+ \tag{JO75}\label{ex:opinduced}
+\]
+The difference from \eqref{ex:opembed} is
+the equality of spaces. Two arrays of the
+same specification on distinct labels have
+zero entries between them. If we coalesce
+their labels into a single larger array we
+supply all the intervening entries as well.
+
+\begin{theorem}[Exact spaces on the frames]
+\label{ex:opexactthm}
+For any finite or countable list of reduced
+nonzero labelled specifications, none having
+an element of unit rank vector, there is a
+unital weak operator closed algebra transitive
+separately in the sorts, with
+\eqref{ex:opwholeframe} ranging over
+\emph{exactly} the induced specifications
+\eqref{ex:opinduced}. The same assertion holds
+for the positive words in two operators of
+Theorem~\ref{ex:optwo}.
+\end{theorem}
+
+\begin{proof}
+Use the finite stages of Proposition
+\ref{ex:opomit} and Theorem~\ref{ex:oplocaltheorem}.
+Each original label is introduced once,
+including distinct introductions for equal
+specifications if so listed. Keep the angle
+conventions of Lemma~\ref{ex:opangle}.
+
+\paragraph{The finite decision.}
+For a reduced proposed $L$, unused ambient
+coordinates in \eqref{ex:opinduced} can
+be dropped. Indeed their rows of the injections
+are zero by reduction. The multiplicity
+$p_\lambda$ of rows of an array of type
+$a^\lambda,b^\lambda$ can be bounded by
+$\sum_i a_i a_i^\lambda$. Take all vectors
+in the row multiplicity space obtained by
+reading the $a_i$ columns of $U_i$ at each
+of the $a_i^\lambda$ positions of that label
+in sort $i$. Rotate the multiplicity basis
+so that their span uses just this many
+coordinates. Such a rotation preserves the
+array space, even when positions in different
+sorts are coupled. Likewise bound the column
+multiplicity by $\sum_i b_i b_i^\lambda$.
+The compressed test retains equality, since
+it discards only zero coordinates of the
+transformed matrices. Arrays used on just
+one side can again be dropped by reduction.
+Thus the test for a finite prefix is
+semialgebraic, this time with a universal
+condition on $C$ as well as the injections.
+
+\paragraph{Keeping unintended exact spaces out.}
+Exhaust the reduced nonzero specifications
+failing \eqref{ex:opinduced} for each finite
+prefix through $k$ by compact families of
+orthonormal bases. Use the first finite
+segments as in Theorem~\ref{ex:oplocaltheorem},
+including the closed input angle bound $1/3$
+relative to $K_k$, and add the perpendicular
+bound \eqref{ex:opfullgap}. The finite stage
+families of frames and lists are compact.
+For the perpendicular condition, for example,
+the orthogonal projections onto the perpendiculars
+vary continuously, with fixed rank.
+
+No list in the corresponding test can lie
+entirely in $D_n$. If it did, the perpendicular
+bound would give the complete equation
+space exactly, since any extra equation
+could first have its component in $L$ removed.
+Lemma~\ref{ex:opangle} discards all labels
+born after $k$. By reduction the two frames
+then factor through the two coordinate lists
+for the prefix in \eqref{ex:opstagearrays}.
+In these coordinates membership in $D_n$
+is exactly membership in the prefix arrays.
+This would be \eqref{ex:opinduced} for that
+prefix, a contradiction.
+
+By compactness take the positive separation
+and use the estimates of Proposition
+\ref{ex:opomit}. Also include the scalar
+one-place exclusions without the extra
+perpendicular requirement. In the limit,
+for any complete reduced nonzero equation
+space, choose $k$ large enough for the input
+angle bound $1/4$. All good branch approximations
+for sufficiently large $n$ satisfy both the
+$1/3$ bound and the perpendicular estimate,
+as shown after \eqref{ex:opfullgap}. The
+same separation and merging argument excludes
+failure of \eqref{ex:opinduced}. For a
+nonreduced space restrict its frames to
+the two supports. The resulting space is
+complete there by extension by zero, and
+reduced. On returning to the original space,
+supply unused positions on independent
+extra coordinates in the array test. Because
+the two maps are injective, a transformed
+matrix supported on the old rows and columns
+was already supported there before transformation.
+This handles also the zero space.
+
+\paragraph{No extra equations on old coordinates.}
+For the converse we need a feature of the
+construction that does not cost any further
+estimates. On vectors already in $K_n$ the
+limiting annihilator is \emph{exactly} $D_n$:
+\[
+              \mathcal A^\circ\ \cap\
+                        \bigoplus_i B(K_{n,i})=D_n ,
+ \tag{JO76}\label{ex:opcompression}
+\]
+with extension by zero on the left. Inclusion
+of $D_n$ follows by persistence of all the
+input and test tuples. For $Z$ outside $D_n$
+take a contraction $T\in D_n^\perp$ with
+nonzero pairing. The cross map of
+\eqref{ex:opfill} has \emph{exactly} $T$ on
+its old-to-old block. On the embedded $K_n$
+its pairing with $Z$ is half the original
+pairing, since neither end of $Z$ has any
+padding. This operator extends to the limit.
+
+Both tuple multiplicities belonging to a
+label at least double at every later stage.
+Thus any requested finite rectangular arrays
+are available as entire subarrays of
+\eqref{ex:opstagearrays} by choosing basis
+tuples. The restriction to these coordinate
+positions uses only the corresponding array
+entries by joint injectivity. To supply any
+needed unused positions take additional
+fresh orthogonal dimensions on which there
+are no tuple entries at this stage. One may
+append, for instance, $n$ such dimensions
+per present sort on arrival at stage $n$,
+extending older acts by zero on them. This
+was free in every step and can be stipulated
+from the outset. Now \eqref{ex:opcompression}
+gives the requested exact equation space.
+
+\paragraph{The two operators.}
+Amplification preserves this particular
+description. For frames on the amplification
+write their block rows as $A_{ip},H_{iq}$.
+A coefficient $C$ gives an equation exactly
+when
+\[
+              (A_{ip} C_i H_{iq}^*)_i\in\mathcal A^\circ
+                                      \qquad\text{for all }p,q .
+\]
+Use single block operators in one direction
+and strong truncation in the other. Finitely
+many block rows and columns suffice, both
+to retain injectivity of the two stacked
+frames and to impose all the indicated linear
+conditions, since the domains and the space
+of coefficients are finite dimensional.
+
+In each sort span the columns of the retained
+$A_{ip}$ in the original space and choose a
+basis. Do the same for the test columns.
+Their complete equation space is induced
+by what we have proved. The simultaneous
+test over $p,q$ is an array of this last
+test with the two coordinate maps of the
+frames stacked vertically on their respective
+sides. Substituting \eqref{ex:opinduced} gives
+a single enlarged array on each old label,
+with all pairs of its repeated rows and
+columns allowed. This is still an induced
+space. Every original exact space persists
+by using just the first block. Passing to
+positive words preserves all the equations
+and failures on these frames.
+\end{proof}
+

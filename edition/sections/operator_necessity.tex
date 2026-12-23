@@ -1,0 +1,131 @@
+\section{What composition forces}
+\label{ex:opnecessity}
+
+Let $r\in\mathbb N_0^{(I)}$ and put
+\[
+              H[r]=\bigoplus_i H_i^{r_i},\qquad
+              T[r]=\bigoplus_i T_i^{\oplus r_i}.
+\]
+For $x,y\in H[r]$ write $[x,y]$ for the tuple
+whose $i$th component is $\sum_j x_{ij}y_{ij}^*$.
+Then $\langle T,[x,y]\rangle_{\rm tr}
+=\langle T[r]x,y\rangle$. A tuple $x$ is
+independent if its entries within each sort
+are linearly independent.
+
+\begin{classical}[The finite-rank test]
+\label{ex:optest}
+For a linear space of acts $\mathcal A$ every
+independent input list of shape $r$ has dense
+orbit in $H[r]$ exactly when there is no nonzero
+$s\in\mathcal R(\mathcal A)$ with $s\le r$
+coordinatewise.
+\end{classical}
+\begin{proof}
+If the orbit of $x$ fails to be dense, it
+is a linear space with a nonzero orthogonal
+vector $y$. Then $[x,y]$ annihilates
+$\mathcal A$, has ranks at most $r$, and
+is nonzero by independence of $x$. Conversely
+factor a nonzero annihilator of ranks $s\le r$
+as $[x,y]$ with both lists independent of shape
+$s$ by rank factorization. Extend the input
+lists independently to shape $r$ and pad the
+other lists by zeros. This supplies a nonzero
+test vanishing on the whole orbit.
+\end{proof}
+
+This is Azoff's preannihilator criterion
+\cite{ex:opazoff,ex:opspace} with separate
+coordinate ranks. It concerns additive
+combinations of acts. For sets of acts without
+addition the same proof tests the linear span
+of the orbit.
+
+\subsection{Moving a whole subspace off another}
+
+\begin{lemma}[Simultaneous avoidance]
+\label{ex:opavoid}
+Let $\mathcal A$ be linear and transitive in
+each sort, in the one-place sense. For finitely
+many requirements of the following kind, one
+$T\in\mathcal A$ can meet them all. Given a
+finite-dimensional subspace $E$ of one $H_i$
+and an orthogonal projection $P$ on that space
+$H_i$ with infinite-dimensional range, require
+$P T_i|_E$ to be injective. The corresponding
+assertion holds with adjoints.
+\end{lemma}
+\begin{proof}
+First consider one requirement. Choose $B$ in
+the space of compressed maps $P T_i|_E$ of
+maximal rank $s$. For each other compressed
+map $C$,
+\[
+                          C\ker B\subseteq\operatorname{im}B.
+\]
+Indeed in bases exposing the rank-$s$ block
+of $B$ as the identity, take a minor of order
+$s+1$ of $B+t C$ with one further input in
+the kernel and one further output functional
+vanishing on $\operatorname{im}B$. Its linear
+coefficient must vanish. Only finitely many
+input and output places are needed for this
+argument. A nonzero vector of $\ker B$ would
+therefore have all its projected images in
+one finite-dimensional space, contradicting
+density in $P H_i$.
+
+For finitely many requirements take a finite
+linear span containing one success per requirement.
+For each choose one witnessing minor. Their
+product is a nonzero polynomial on this span,
+and hence nonzero somewhere. Adjoint transitivity
+follows from the same one-place test with the
+two vectors interchanged.
+\end{proof}
+
+\begin{proposition}[Addition is necessary]
+\label{ex:opadd}
+For any algebra transitive in each sort,
+even without an identity, the rank record
+is additive and contains no unit vector.
+\end{proposition}
+\begin{proof}
+The latter assertion is the one-place test.
+Take annihilators $Z,W$. For any $A,B$ in
+the algebra, $A W B$ remains an annihilator
+by cyclicity of finite-rank trace. Use the
+lemma on $\operatorname{im}W_i$, projecting
+off $\operatorname{im}Z_i$. This gives one
+$A$ taking those spaces injectively to
+subspaces meeting $\operatorname{im}Z_i$
+trivially. Do the same for the adjoints with
+$B^*$.
+
+Write both original operators in each sort
+as sums of rank-one operators with independent
+lists at each end. The two pairs of lists
+for $Z_i$ and $A_i W_i B_i$ now concatenate
+to lists still independent at each end.
+Consequently $Z+A W B$ has exactly the sum
+of the two rank vectors.
+\end{proof}
+
+Composition has supplied independence even
+when the original witnesses used literally
+the same places. One can move the inputs and
+the tests separately because the equality must
+hold after a continuation on either side.
+
+We will use also the elementary topological
+fact that the finite-rank equations are exactly
+the continuous linear equations in the product
+weak operator topology. For linear spaces the
+strong and weak operator closures agree here.
+Indeed failure of strong approximation is
+witnessed on a finite list. Orthogonal separation
+of its target from the closed span of the
+attained lists gives just such a weakly continuous
+equation.
+

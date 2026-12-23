@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+EideticIdeal.exists_transitive_product :
+  ∃ X _g _s,
+    CompleteSpace X ∧
+      ¬FiniteDimensional ℂ X ∧
+        ∃ M,
+          ‖M‖ ≤ 1 ∧
+            (∀ (x y : X), (M x) y = (M y) x) ∧
+              (∀ (x y z : X), (M ((M x) y)) z = (M x) ((M y) z)) ∧
+                (∀ (x : X), x ≠ 0 → DenseRange ⇑(M x)) ∧
+                  (∀ (x : X), x ≠ 0 → Function.Injective ⇑(M x)) ∧
+                    (∀ (A : Set X), IsClosed A → (∀ a ∈ A, ∀ (z : X), (M a) z ∈ A) → ∀ x ∈ A, x ≠ 0 → A = Set.univ) ∧
+                      ∀ (f : X →L[ℂ] ℂ), (∀ (x y : X), f ((M x) y) = f x * f y) → f = 0
+EideticIdeal.exists_radical_simple :
+  ∃ A _r _s,
+    ∃ (_ : IsScalarTower ℂ A A) (_ : SMulCommClass ℂ A A),
+      CompleteSpace A ∧
+        ¬FiniteDimensional ℂ A ∧
+          (∀ (I : TwoSidedIdeal A), IsClosed ↑I → I = ⊥ ∨ I = ⊤) ∧
+            (∀ (a : A), a ≠ 0 → DenseRange fun x => a * x) ∧
+              (∀ (a : A), a ≠ 0 → Function.Injective fun x => a * x) ∧
+                (∀ (a : A), IsQuasiregular a) ∧ (∀ (a : A), quasispectrum ℂ a = {0}) ∧ ∀ (a : A), spectralRadius ℂ a = 0
+'EideticIdeal.exists_transitive_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EideticIdeal.exists_radical_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPrime.exists_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPrime.exists_with_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedPrime.exists_missed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Closability.example_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Closability.real_example_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

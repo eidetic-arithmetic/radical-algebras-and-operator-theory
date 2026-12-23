@@ -1,0 +1,370 @@
+\section{Following one part through the whole system}
+\label{ex:opfollow}
+
+Here is the main algebraic step for a general
+specification. Repeated roots and higher
+dimensional spaces of forms are allowed.
+Rather than diagonalize a pencil we will
+make an additional equation with a common
+choice on its two sides.
+
+\begin{proposition}[Two estimates at fixed stage]
+\label{ex:opfollowprop}
+For the two finite schedules at stage $n$
+there is $\theta_n>0$ with the following
+properties.
+\begin{enumerate}
+\item On the first schedule suppose all the
+coefficients $Z(C^j)$ have distance less than
+$\theta_n$ from $D_n$. There are a label $x$
+of a present type $\lambda$ and a unit tuple
+$u$ of shape $b^\lambda$ with each component
+in the corresponding $\operatorname{im} A_i$
+such that
+\[
+                \operatorname{dist}_1
+                \big((u_i H_i^0(x)^*)_i,D_n\big)\le 1/n .
+ \tag{JO67}\label{ex:opfitold}
+\]
+Here $u_i$ denotes the matrix of components
+in sort $i$. The bound \eqref{ex:opweakangle}
+holds from the birth of the type through
+$m<n$, for every indicated prefix, including
+the empty one, with the change after
+\eqref{ex:optypes}. If the birth is at $n$,
+the projection of $u$ onto the preceding
+stage has norm at most $1/n$.
+\item On the second schedule at least one
+of the coefficients $Z(C^j)$ and the extra
+operator \eqref{ex:opanchor} has distance
+at least $\theta_n$ from $D_n$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For either assertion suppose we have a
+sequence contradicting it with the required
+distances tending to zero. As in Proposition
+\ref{ex:opfitprop} the stage is fixed in this
+proof. Pass to one compact family and converging
+coefficient bases, writing $C^j$ for the limits,
+$L$ for their span. Replacing the bases by
+their limits in $Z$ costs $o(1)$. On the
+second schedule pass also to a fixed type,
+a limiting projection and a limiting $W\ne0$.
+For every $C\in L^\perp$ of norm one
+the lower limit in \eqref{ex:opfullgap}
+is still at least $1/n$, by projecting $C$
+to the varying perpendiculars and normalizing.
+
+\subsection*{The endomorphisms from multipliers}
+
+As in Section~\ref{ex:opfit} let $U=J_X A$
+and $V=J_Y H$ denote the two coordinate
+frames. They remain uniformly bounded above
+and below, and $X_n U\simeq A$, $Y_n V\simeq H$.
+Indeed use the horizontal concatenation of
+the $C^j$ and likewise of their adjoints
+as in Lemma~\ref{ex:opdiscard}, since a
+single full rank member is no longer required.
+
+Consider a uniformly bounded multiplier $M$
+acting on the path factors, the same on
+every position of each type, with scalar
+action on each $f(x)$. We allow different
+multipliers on the types, including their
+coordinate projections. They may vary along
+the sequence. For a tensor in the coordinate
+reading of $D_n$, applying $M$ at one end
+is equal to applying it at the other, since
+the generators have the same real $f(x)$
+on both sides. Each application preserves
+the space of coordinate tensors. We use
+the tensor convention of \eqref{ex:opmatch},
+so $M$ acts on the right \emph{tensor} factor
+containing $\bar V$, with no conjugation of
+the multiplier.
+
+Consequently, after passing to a subsequence,
+there are matrices $P,Q$ with
+\[
+          M U\simeq U P,\qquad
+          M\bar V\simeq \bar V Q^{\mathsf T},\qquad
+                         P C^j=C^j Q .
+ \tag{JO68}\label{ex:opreadings}
+\]
+Indeed projecting off the first frame and
+using the right dual frame gives the vanishing
+of the complementary part of $M U C^j$ for
+every $j$. Reduction gives it on $M U$.
+The same argument works on the other end.
+Take limits of the bounded finite matrices
+of dual readings and apply both dual frames.
+The matrices preserve the sorts.
+
+In fact $(P,Q)\in\mathcal Z(L)$. Applying
+$M$ to the left, then restoring both coordinate
+maps, shows
+\[
+                  \operatorname{dist}_1
+                 \big((A_i P_i C_i^j H_i^*)_i,D_n\big)\to0 .
+\]
+The multiplier bound is uniform and the
+stage maps are fixed. Subtract the part of
+$P C^j$ in $L$. The perpendicular estimate
+\eqref{ex:opfullgap} implies that the
+remainder is zero. This proves
+\eqref{ex:opcentroid}, the reason for using
+the complete equations.
+
+For multipliers idempotent on the closed
+span of their allowed label vectors the
+pair in \eqref{ex:opreadings} is idempotent.
+Indeed the coordinate columns lie up to $o(1)$
+in the corresponding closed spans tensored
+with the multiplicity and position spaces,
+by reduction. Thus repetition of the
+multiplier agrees with one application
+up to $o(1)$. By indecomposability the
+pair is either zero or identity. Applying
+this to the finite type projections shows
+that \emph{one} type carries both frames
+up to $o(1)$.
+
+\subsection*{The second schedule}
+
+On this schedule the surviving type must
+be the type of the given label $x$ in
+\eqref{ex:opanchor}. The coordinate form
+of this additional operator is asymptotic
+to
+\[
+                          U W V_0(x)^* ,
+\]
+where $V_0(x)$ consists of the columns
+$f(x)\otimes s^0_{\lambda,n}\otimes e_l$
+in their sorts. Its norm stays bounded
+below. Projecting on the right tensor factor
+to this type therefore forces the left
+action to be identity on $U$ by
+\eqref{ex:opreadings}. The same argument
+applies to the indicator of \emph{any fixed
+number of initial digits} of $x$ in any one
+bit tree, using its actual prefix along the
+sequence. The right action fixes $V_0(x)$
+in tensor coordinates. The left action
+cannot have a subsequential zero pair because
+$U W$ stays bounded below in norm. Hence
+each such indicator acts as identity on
+the entire $U$ up to $o(1)$.
+
+For a digit multiplier we thus obtain the
+scalar equal to that digit, up to $o(1)$.
+At a fixed depth there are only finitely
+many possible bit prefixes. Equivalently
+compose with the selected indicator first,
+since the product acts on the allowed vectors
+by the indicated scalar times the indicator.
+By the norm convergence of the binary
+multiplier series, each entry of $\Pi_x$
+as multiplier on $U$ gives that entry as
+scalar, up to $o(1)$. Let $\Pi$ be the limit
+of the projections.
+
+Read a coordinate matrix by its entries in
+the positions of the selected type, leaving
+the path and multiplicity factors as one
+matrix space on each side, common to all
+sorts. On every legitimate coordinate
+tensor this list of entries is unchanged by
+applying the projection onto the specification
+of its label, implemented by the corresponding
+multipliers on the left path factor. This follows
+on the generators, then by trace norm continuity.
+On $U C^j V^*$ the list is therefore unchanged
+up to $o(1)$ by $\Pi$ acting on the positions
+alone.
+
+The finitely many path and multiplicity
+vectors in the positions of $U$ can be put
+isometrically into one fixed finite-dimensional
+space. Do this jointly across sorts, and
+likewise for $V$. Take subsequences with
+limits. The singular value bounds persist.
+In the resulting coordinates, every entry
+of the array of every transformed $C^j$
+belongs to $\operatorname{im}\Pi$. This
+is an array embedding of $L$, contradicting
+membership in the compact family of failing
+pairs. This proves the assertion for the
+second schedule.
+
+\subsection*{Getting a common choice without a simple spectrum}
+
+On the first schedule retain the type just
+found. Write $G=G_\lambda$. As in
+\eqref{ex:optriple}, copying at the two
+ends agrees up to $o(1)$ in Hilbert tensor
+norm for each coefficient. Projecting off
+the two frames and using reduction gives
+expansions
+\[
+ \begin{split}
+       \Delta_l U_i &\simeq
+                          \sum_j U_j\otimes \psi_{ji},\\
+       \Delta_r\bar V_i &\simeq
+                          \sum_j \chi_{ji}\otimes\bar V_j .
+ \end{split}
+ \tag{JO69}\label{ex:opmanymiddle}
+\]
+Here $i,j$ index individual columns on the
+appropriate side, and the vectors $\psi,\chi$
+in $G$ are bounded. More explicitly project
+off the input frame in the first tensor
+factor and read dual test coordinates in
+the last. The remaining map into the first
+and middle factors tends to zero on all
+columns of all $C^j$, hence everywhere on
+the fixed finite domain. This proves the
+first expansion using the dual input readings
+for its coefficients. The second follows by
+exchanging ends.
+
+Choose an orthonormal basis $g_l$ of the
+span of all these middle vectors, passing
+to a fixed number of terms by the finite
+column counts. The $g_l$ may vary. The
+readings of the copied feature by $g_l^*$
+are uniformly bounded multipliers, since
+on $f(x)$ they multiply by
+$\langle f(x),g_l\rangle$. Pass to subsequences
+in \eqref{ex:opreadings} for all of them.
+Thus the matrices of the middle coordinates
+in \eqref{ex:opmanymiddle} may be replaced
+up to $o(1)$ by $P_l,Q_l^{\mathsf T}$ with
+$(P_l,Q_l)\in\mathcal Z(L)$.
+
+Every member of this algebra has just one
+eigenvalue on the direct sum of the two
+coordinate spaces. Otherwise a polynomial
+spectral projection would give a forbidden
+idempotent. Denote that eigenvalue for the
+$l$th pair by $\rho_l$. Subtract the scalar
+pair $\rho_l 1$. These differences are
+commuting nilpotents. Take a longest nonzero
+product $(P,Q)$ of them, allowing the identity
+for the empty product. Its length is bounded
+by the sum of their nilpotence indices since
+they commute. Then
+\[
+                 P_l P=\rho_l P,\qquad
+                 Q Q_l=\rho_l Q .
+\]
+Both $P,Q$ are nonzero by reduction. With
+$\psi=\sum_l\rho_l g_l$ we obtain
+\[
+       \Delta_l(U P)\simeq (U P)\otimes\psi,\qquad
+       \Delta_r(\bar V Q^{\mathsf T})
+                           \simeq \psi\otimes(\bar V Q^{\mathsf T}) .
+ \tag{JO70}\label{ex:opsocle}
+\]
+The identities mean columnwise estimates.
+In this way even a nonsplit family supplies
+a piece on which copying has only one value.
+
+
+Choose $C\in L$ with $P C=C Q\ne0$.
+Then $P C\in L$. Use the coordinate tensor
+$U(P C)V^*$, which still approaches the
+legitimate coordinate space in trace norm.
+Factor the fixed matrix $P C$ into independent
+columns and rows by sort. Its image lies
+in $\operatorname{im}P$ and the transposes
+of its rows lie in $\operatorname{im}Q^{\mathsf T}$.
+Thus the tensor is a nonempty sum of pairs
+of uniformly independent lists satisfying
+\eqref{ex:opmiddle} with the \emph{same}
+$\psi$ throughout by \eqref{ex:opsocle}.
+The remainder of the proof of Theorem
+\ref{ex:oplines} now applies. Root readings
+give \eqref{ex:opgrouplike} and the span
+condition of Lemma~\ref{ex:oppath}. The
+depth trace applied to this single tensor
+gives \eqref{ex:opmass}, since the common
+sum of squares multiplies the entire tensor
+and its norm stays bounded below. Thus
+$\psi\simeq f(x)$ for some varying $x\in B_\lambda$.
+
+\subsection*{Putting the original test back}
+
+Restore the physical input coordinates with
+$X_n$, keeping the formal test coordinates.
+We obtain, up to trace norm $o(1)$, an
+operator $D$ with range in the proposed
+input frame by sort and with a single factor
+$f(x)$ in its test columns. Indeed replace
+$X_n U$ by $A$ in the rank factorization just
+used and replace each formal test column
+by its root reading tensored with $f(x)$.
+The trace norms are bounded and the Hilbert--Schmidt
+norms are bounded below, by the fixed lower
+bounds for the frames and $P C\ne0$.
+
+For a unit vector $h\in S_\lambda$ take
+the tuple with entries
+\[
+                 a_{il}=D_i(e_{\rm root}\otimes h\otimes e_l).
+\]
+There is a choice with $\|a\|$ bounded below
+along the sequence. Indeed the root reading
+of the test factor loses just the fixed
+factor $b(\lambda)$ in Hilbert--Schmidt norm.
+The multiplicity vectors in the finitely
+many positions of the bounded rank factorization
+span a space of bounded finite dimension.
+Sum $\|a\|^2$ over an orthonormal basis of
+that span and use a largest term.
+Set $u=a/\|a\|$.
+
+First restrict the approximating legitimate
+tensors to the joint prefix of $x$ of depth
+$n$. This is a uniformly bounded multiplier
+for this fixed stage, preserving the displayed
+approximation since it fixes $f(x)$. The
+trace functional \eqref{ex:oppadtrace},
+now summed over the sorts and positions,
+vanishes on these restricted generators.
+Indeed the graph in \eqref{ex:opminusgraph}
+is in the test tuple space for every label
+retained, and the column tuple is a scalar
+multiple of the corresponding $(X_y r)C'$
+for $C'\in L_y$. The same trace norm bound
+gives \eqref{ex:opweakangle} for $u$ eventually,
+with $b(\lambda)\sqrt{B(\lambda)}$ in its
+stated place. If the type has just been born,
+the input part of each such generator is
+on fresh coordinates. This gives the required
+bound on the preceding projection.
+
+Finally act on the formal test vectors by
+\[
+         g\otimes s\otimes e_l\longmapsto
+            g\otimes \langle s,h\rangle s^0_{\lambda,n}
+                                                    \otimes e_l .
+ \tag{JO71}\label{ex:opputback}
+\]
+This contraction takes each legitimate
+generator to another legitimate tensor since
+the vector $s^0_{\lambda,n}$ is available for
+every label of the type. Restore the test
+map $Y_n$. On $D$ the result is precisely
+$(a_i H_i^0(x)^*)_i$, since the test factor
+was $f(x)$ and its root coefficient one.
+Dividing by $\|a\|$ proves \eqref{ex:opfitold}
+eventually. Together these conclusions
+contradict failure of the first estimate.
+Take a common positive bound for the finitely
+many families at the stage, at most one,
+using one if the lists are empty.
+\end{proof}
+

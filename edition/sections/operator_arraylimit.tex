@@ -1,0 +1,205 @@
+\section{Supplying exactly the shared equations}
+\label{ex:oparraylimit}
+
+We first show how to exclude a specified
+collection of unwanted realizations. The
+next section will make that collection
+exhaustive.
+
+\begin{proposition}[Omitting whole families of demands]
+\label{ex:opomit}
+Take finite or countably many reduced specifications
+as in the theorem, still excluding unit rank
+vectors. One can realize them by a single
+algebra transitive separately on the sorts
+and simultaneously exclude any countable
+collection of proposed specifications not
+embedding in their finite arrays. One may
+even exclude countably many compact families
+of such proposals, each family given by a
+continuously varying list of basis matrices
+of fixed sizes on fixed sorts. The algebra
+can be unital and weak operator closed, with
+the positive-word realization as before.
+\end{proposition}
+
+\begin{proof}
+We give the full changes to the extension
+and to the limiting test. For the specification
+$L_\ell\subseteq\mathcal M(a^\ell,b^\ell)$
+write
+\[
+        (x,y)_C=\sum_{i,j,k}(C_i)_{jk}
+                                 \langle x_{ij},y_{ik}\rangle ,
+                    \qquad C\in L_\ell .
+\]
+The input space $R_\ell$ now lies in
+$K[a^\ell]$, the test space $S_\ell$ in
+$K[b^\ell]$. Require $(R_\ell,S_\ell)_C=0$
+for every $C\in L_\ell$. Use independence
+\eqref{ex:opfree} with $a^\ell$ on the input
+side and $b^\ell$ on the test side. Use the
+same two invariance conditions in their
+respective spaces. A new specification can again
+be supplied by two lines with mutually orthogonal
+fresh entries.
+
+In the stage space $D$ include all tuples
+\[
+          \left(\sum_{j,k}(C_i)_{jk}
+                      x_{ij} y_{ik}^*\right)_i
+          \qquad (x\in R_\ell,\ y\in S_\ell,\ C\in L_\ell)
+\]
+and take their span. In bases, this is exactly
+\[
+       D=\{(X_i F_i Y_i^*)_i:F\in
+          \bigoplus_\ell\operatorname{Mat}_{\dim R_\ell
+                               \times\dim S_\ell}(L_\ell)\},
+ \tag{JO20}\label{ex:opstagearrays}
+\]
+with $X_i,Y_i$ injective, up to ordering the
+columns in \eqref{ex:oprankblocks}. In particular
+$D$ contains no tuple of unit rank vector.
+Any nonzero block of such a tuple before applying
+the injections would itself give a forbidden
+element of its specification. Also no excluded
+proposal has a realization with all its matrices
+in $D$. Indeed the ranges of its realizing
+injections must lie in the ranges of $X_i,Y_i$
+by the reduced condition. Factoring those
+injections through $X_i,Y_i$ would give
+\eqref{ex:opembed}.
+
+\subsection*{The new padding spaces}
+
+For the plus end take
+\[
+        U_\ell=\{u:(u,S_\ell)_C=0\text{ for all }C\in L_\ell\}
+                         \ \supseteq R_\ell .
+\]
+For the minus end take
+\[
+        V_\ell=\{v:(R_\ell,v)_C=0\text{ for all }C\in L_\ell\}
+                         \ \supseteq S_\ell .
+\]
+The first is invariant for the tuple action
+of $E$, the second for its adjoint, since
+$(A[a^\ell]x,y)_C=(x,A[b^\ell]^*y)_C$.
+Use $U_\ell\ominus R_\ell$ and
+$V_\ell\ominus S_\ell$ respectively for the
+two quotient spaces. Their dimensions may
+differ. The small norms on their actions exist
+as before.
+
+In \eqref{ex:oppad} pad one occurrence per
+input on the plus side and one per test on
+the minus side. Orthogonality through all $C$
+holds since in each end one of the two lists
+has no padding. The diagonal lifts preserve
+the enlarged spaces by the same quotient
+calculation. Now $T\in D^\perp$ means exactly
+that $T[a^\ell]R_\ell\subseteq U_\ell$,
+or equivalently
+$T[b^\ell]^*S_\ell\subseteq V_\ell$. Thus in
+\eqref{ex:opfill} project the first expression
+onto $U_\ell\ominus R_\ell$ and the second
+onto $V_\ell\ominus S_\ell$, using the two
+arities. Independence gives the same uniform
+small extensions at each finite stage. This
+proves both estimates of Lemma~\ref{ex:opstep}
+for the changed system.
+
+\subsection*{Excluding a family with the same two injections}
+
+Add to the exclusions the one-dimensional
+scalar specification of rank one on each
+sort. Each is excluded from the arrays by
+the unit-vector hypothesis. Enumerate all
+the compact families, replacing individual
+proposals by singleton families. Write
+$C^1,\ldots,C^h$ for the varying basis in
+one family.
+
+At stage $n$ take the first $n$ families
+whose sorts have been introduced, or all
+the available ones up to index $n$. For
+each, form all the lists
+\[
+               Z^j=(X_i C_i^j Y_i^*)_i,\qquad 1\le j\le h
+ \tag{JO21}\label{ex:opbadlists}
+\]
+on the current spaces using common injections
+all of whose singular values are in $[1/n,n]$.
+Omit empty families. These are compact sets
+of lists. On each list at least one $Z^j$
+is outside $D_n$. As in \eqref{ex:opcompact},
+there is a common $\mu_n\in(0,1]$ such that
+for each list some $j$ and some contraction
+$T\in D_n^\perp$ have
+$\operatorname{Re}\langle T,Z^j\rangle_{\rm tr}
+\ge\mu_n$. Use $\mu_n=1$ if necessary for
+an empty test. Let $h_n\ge1$ bound all the
+list lengths tested at this stage, and take
+\[
+     \epsilon_n\le\frac{\mu_n}{32n},\qquad
+     \delta_n\le 2^{-n-6}\min_{l\le n}
+                                \frac{\mu_l}{l h_l}.
+\]
+For a list on stage $n+1$ with individual
+trace norms at most $n$, if the cross extraction
+in \eqref{ex:optestcross} gives a list in
+\eqref{ex:opbadlists}, we have the bound
+\eqref{ex:opreach} on at least one of its
+entries. This follows by the identical cross
+term estimate, now with error $n\epsilon_n$.
+
+Suppose an excluded specification were realized
+in the limit, with fixed injections $X_i,Y_i$.
+Their columns form a fixed finite family of
+vectors. Take $n$ large, then $N\ge n+1$.
+On at least half the branches down to $n+1$,
+the images of all these vectors by compression
+to $N$ and application of $V_s$ are as close
+as desired to the corresponding vectors at
+level $n$, embedded at $n+1$. Indeed apply
+the first bound in \eqref{ex:opaveraging}
+to the differences from the level-$n$
+projections and sum over the finite family.
+This works uniformly for $N\ge n+1$.
+
+On those branches the matrices from
+\eqref{ex:opbadlists} after the first compression
+have trace norms at most $n$ for $n$ large,
+by continuity on the fixed lists of columns.
+Their cross extractions replace the two
+injections respectively by the images of
+their columns under $V^-_{n+1}$ and $V^+_{n+1}$.
+These maps have norm $\sqrt2$ and are both
+left inverses on the embedded old space.
+The new injections therefore have singular
+values in $[1/n,n]$ for all sufficiently large
+$n$, by the positive lower bounds of the fixed
+injections. Take $n$ also large enough to include
+the selected family, and now keep it fixed.
+
+Some one basis position works on a fraction
+at least $1/(2h_n)$ of all branches. Take
+its contractions there and zero elsewhere.
+After merging as in \eqref{ex:opmerge}, the
+real part on that basis position is at least
+$\mu_n/(8h_n)$ before the error. The merge
+cost is at most $n\sum_{l\ge n+1}\delta_l$,
+using also that the original trace norms are
+at most $n$ for large $n$. The error of final
+compression tends to zero as $N\to\infty$,
+uniformly over the finitely many basis positions.
+This contradicts simultaneous vanishing.
+
+Thus the required equations persist and
+the specified exclusions all hold. In particular
+the one-place tests give transitivity. The
+amplification argument after \eqref{ex:opembed}
+and Theorem~\ref{ex:optwo}'s construction give
+the assertion for positive words.
+\end{proof}
+

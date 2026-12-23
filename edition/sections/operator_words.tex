@@ -1,0 +1,207 @@
+\section{Only two acts and their repetitions}
+\label{ex:opwords}
+
+In the last proof addition was used freely,
+including averages over exponentially many
+choices. Could one ask for each approximation
+to be made by \emph{one word}, using only
+the choice of the next letter?
+
+\begin{theorem}[Two almost identical generators]
+\label{ex:optwo}
+Let $M$ be as in Theorem~\ref{ex:opmain} and
+let $\varepsilon>0$. There are two simultaneous
+acts $D,V$ with the following properties.
+\begin{enumerate}
+\item In every sort $D$ is the same diagonal
+unitary after choice of bases. We have
+$V_i=S_iD_iS_i^{-1}$ with
+$\|S_i-1\|,\|D_i-1\|,\|V_i-1\|<\varepsilon$
+uniformly.
+\item The closure of the nonempty positive
+words in the product strong operator topology
+is a unital weak operator closed algebra with
+rank record $M$.
+\end{enumerate}
+In particular every independent list of shape
+$r$ can be moved arbitrarily close to arbitrary
+outputs by a single word common to all sorts
+exactly when $[0,r]\cap M=\{0\}$.
+\end{theorem}
+
+\subsection{Adding infinitely many copies without changing any rank}
+
+Take the algebra $\mathcal A$ from the limit
+proof. Use spaces $\ell^2(\mathbb N_0)\otimes H_i$.
+Let $\mathcal B$ consist of the tuples of
+bounded operators on them for which every
+fixed block position, taken over the sorts,
+belongs to $\mathcal A$. This is weak operator
+closed. Products belong by finite block summation
+and strong convergence of truncations.
+In each sort the algebra is transitive by
+using one nonzero input block, arbitrary
+destination blocks and transitivity there.
+
+The rank record is unchanged. A test on
+$\mathcal A$ can be placed at the first
+diagonal block. Conversely suppose $Z$
+annihilates $\mathcal B$. Use Lemma
+\ref{ex:opavoid} for $\mathcal B$, this time
+projecting \emph{onto} the infinite-dimensional
+first block. Choose $B,C\in\mathcal B$ so
+that projection after $B$ is injective on
+the ranges of $Z_i$, and projection after
+$C^*$ is injective on the ranges of $Z_i^*$.
+The first diagonal block of $B Z C$ thus
+has the full rank vector of $Z$ and annihilates
+$\mathcal A$. Indeed one may test using
+operators supported on that block.
+
+\subsection{Writing the supply into a change of basis}
+
+Choose a sequence $X_j$ of tuples of contractions
+generating $\mathcal A$ as a strongly closed
+unital algebra. We may take rescaled bases
+of the successive $E_n$. Use a countable
+directed bipartite graph on the block positions,
+with vertices $v_j,u_j,w_j$ for $j\ge0$.
+The edges
+\[
+                    v_j\to u_j\to v_{j+1}\to w_j\to v_j
+\]
+carry identity labels. Add the edges
+$v_j\to u_{j+2}$ carrying $X_j$. No pair
+has arrows both ways. The two sides are
+the $v$'s and all other vertices. Incoming
+and outgoing degrees are bounded, and the
+identity edges alone give directed paths
+between all positions.
+
+Put each label at the block with row its
+destination and column its source. Let $A$
+be this matrix for arrows leaving the $v$'s
+and $B$ the matrix for arrows coming into
+them, all other blocks zero. They are uniformly
+bounded in norm, by Cauchy--Schwarz and the
+degree bounds. Their squares vanish. For a
+small positive $a$ set
+\[
+              S=(1+a A)(1+a B),\qquad
+              S^{-1}=(1-a B)(1-a A).
+ \tag{JO15}\label{ex:opencode}
+\]
+Both are in $\mathcal B$. Both have diagonal
+blocks equal to the identity because there
+are no opposite arrows. On blocks between
+the sides they have just the edge labels times
+$a$ and $-a$ respectively.
+
+Choose real $\theta_j$ indexed by all positions,
+arbitrarily small uniformly, such that $1$
+and all the $\theta_j$ are linearly independent
+over $\mathbb Q$. On block $j$ use the scalar
+$e^{2\pi i\theta_j}$ for $D$. Put $V=SDS^{-1}$.
+Choose $a$ and then the angles small enough
+for all the claimed estimates. These choices
+also work on taking the same diagonal unitary
+in every sort.
+
+\subsection{Extracting a single arrow by products}
+
+Let $\mathcal C$ be the strong closure of
+the positive words. This is a semigroup by
+separate continuity and is contained in
+$\mathcal B$. It contains the whole torus
+of common block scalar phases, and its
+conjugate by $S$. Indeed Kronecker's
+approximation theorem gives simultaneous
+approximation by positive powers on every
+finite set of positions, and the powers
+have uniform norm bounds. Thus we have also
+the inverses within these two tori.
+
+For a block projection $P_j$ the exponentials
+of real multiples of $i S P_j S^{-1}$
+belong to $\mathcal C$, as do those for its
+conjugates by diagonal phases. The same holds
+for real linear combinations of these generators
+by the product formula for exponentials of
+bounded operators. This uses only products
+and limits in $\mathcal C$.
+
+For an arrow from $j$ to $l$, isolate the
+$(l,j)$ and $(j,l)$ blocks together. Conjugate
+by the four sign choices on $j,l$ and average
+the generators with coefficients the product
+of the two signs. All other blocks cancel.
+The $(l,j)$ block of $i S P_j S^{-1}$ is $i a$
+times the label $X$ of that arrow. Its $(j,l)$
+block vanishes, by \eqref{ex:opencode} and
+absence of the reverse arrow. Conjugating
+again by a phase changes the argument of
+the surviving block freely. Its square is
+zero. Thus for every $z\in\mathbb C$ we obtain
+\[
+                          1+z E_{lj}\otimes X\in\mathcal C ,
+ \tag{JO16}\label{ex:optransvection}
+\]
+where $E_{lj}$ denotes a scalar matrix unit.
+
+For three distinct positions, the elementary
+matrix commutator of $1+E_{ij}\otimes X$ and
+$1+E_{jk}\otimes Y$ is $1+E_{ik}\otimes XY$
+in the convention $aba^{-1}b^{-1}$. Inverses
+are available by changing signs. Follow simple
+paths of identity edges. We obtain every
+scalar elementary matrix, hence also signed
+interchanges of two positions by the usual
+three elementary matrices. We may therefore
+move any label to any off-diagonal position,
+multiply labels by the commutator and add them
+by multiplying at the same position. Taking
+strong limits gives \eqref{ex:optransvection}
+with every $X\in\mathcal A$ in every
+off-diagonal position.
+
+\subsection{Discarding the extra positions}
+
+For a finite initial square of blocks prescribe
+any bounded matrix $T$ there with entries in
+$\mathcal A$. Use a disjoint square of the
+same size farther out. On these two lists of
+positions we have, for every $b>0$,
+\[
+  \begin{pmatrix} T&-b^{-1}1\\ b1&0\end{pmatrix}
+   =
+  \begin{pmatrix}1&b^{-1}T\\0&1\end{pmatrix}
+  \begin{pmatrix}0&-b^{-1}1\\b1&0\end{pmatrix}.
+\]
+The first factor is a product of the obtained
+elementary matrices, since those off-diagonal
+blocks multiply pairwise to zero. The second
+is a product of elementary matrices as well,
+using upper, lower, upper entries $-b^{-1},b,
+-b^{-1}$ separately on each pair. Leave all
+other positions fixed.
+
+For any finite family of test vectors first
+take $b$ small, making the copied inputs on
+the second list small. With this $b$ fixed
+take that list so far out that its original
+values remain negligible even after multiplication
+by $b^{-1}$. This approximates $T$ on the
+first square and the identity outside. Finally
+let the size of the initial square grow. Such
+truncations of any member of $\mathcal B$,
+with the identity on the complement, converge
+strongly to it. This proves $\mathcal C=\mathcal B$
+and Theorem~\ref{ex:optwo}.
+\hfill$\square$
+
+The approximation allows arbitrarily long
+words. Even though the powers of each letter
+separately have a common norm bound, the products
+cannot have such a bound. Their strong closure
+contains all scalar multiples of the identity.
+

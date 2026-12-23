@@ -1,0 +1,136 @@
+\section{Realizing the entire price list}
+\label{ex:oppricelift}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{ex:opcapacitythm}]
+Use the choices of Lemma~\ref{ex:opfiniteranklemma}.
+Set
+\[
+       \mathcal P=\mathcal J+
+              \left\{\sum_i z_i Q_i:z\in\ell^\infty(I)\right\}.
+\]
+The coefficients are read continuously, one
+at a time, by a test using a single original
+tuple of the colour, divided by its length.
+Such a tuple exists by the unit-vector condition.
+Its reading $\chi_i$ has norm one. The sum is
+direct and $\mathcal J$ is an ideal, so the
+readings are multiplicative. The algebra is
+weak operator closed even on unbounded sets.
+Indeed for arbitrary $A\in B(K)$ take the same
+individual readings, bounded by $\|A\|$, and
+subtract the corresponding bounded diagonal.
+Test the difference on each $D_n$, which uses
+only finitely many colours. All the resulting
+tests are continuous and together they determine
+membership by \eqref{ex:opcontractset}.
+
+On $H=G\otimes K$ take $\mathcal D,\mathcal I$
+to consist of bounded block matrices with
+entries in $\mathcal P,\mathcal J$ respectively.
+Take $\rho$ to apply each $\chi_i$ entrywise,
+and use the section
+\[
+                         B\longmapsto\sum_i B_i\otimes Q_i .
+ \tag{JO105}\label{ex:opcolsection}
+\]
+As in \eqref{ex:opmanyquot}, compressing to
+any one original tuple of colour $i$ gives
+the $i$th matrix, completely contractively.
+Products follow by finite block summation
+and weak operator continuity of the individual
+readings. The section is completely isometric
+and multiplicative by orthogonality.
+
+Consider any finite-rank $W$ vanishing on
+$\mathcal I$. Every block annihilates $\mathcal J$
+by testing on one-block matrices. On the section
+the functional is therefore the test
+$Z_i=L_i(W)$ by Lemma~\ref{ex:opfiniteranklemma}
+and trace pairing. The formula follows first
+by finite summation and then by bounded strong
+convergence in \eqref{ex:opcolsection}.
+It holds throughout $\mathcal D$ by subtraction
+of the section. This proves the upper restriction
+on the possible pairs. It also proves that the
+image of every closed intermediate linear space
+is closed. Indeed the space is the intersection
+in $\mathcal D$ of kernels of continuous linear
+functionals, all killing $\mathcal I$. The
+reverse direction uses continuity of $\rho$.
+The ordinary algebraic correspondence completes
+the lattice assertion. Continuity of the section
+for these weak operator topologies was not used.
+
+For a label $(d,p)$, take a test of ranks
+$s\le p$. Write each $Z_i$ as a sum of $s_i$
+balanced singular terms $v_{i\alpha}w_{i\alpha}^*$,
+each vector of squared norm the singular value.
+Set
+\[
+     x_j=d^{-1/2}\sum_{i,\alpha} v_{i\alpha}\otimes e_{i\alpha j},
+ \qquad
+     y_j=d^{-1/2}\sum_{i,\alpha} w_{i\alpha}\otimes e_{i\alpha j}.
+ \tag{JO106}\label{ex:opcollift}
+\]
+Then $\sum_j x_jy_j^*$ reads this whole test
+by \eqref{ex:opcolorth}. On each side the
+$d$ vectors are orthogonal with squared norm
+$\sum_i\|Z_i\|_1/d$. For nonzero $Z$ this gives
+the claimed rank and trace norm. For the
+exact-rank assertion take every pair of positive
+cost as a label.
+
+For a smaller generating list we will also
+use the following consequence at \emph{minimum}
+rank. Split the singular terms among a sum of
+labels covering $s$. Each occurrence must receive
+some term or the cost could be decreased.
+For repeated uses of a label the groups of
+singular terms are disjoint. Orthogonality on
+both sides follows from that of the singular
+vectors within a colour, and from the original
+tuples between colours and different labels.
+Thus we still obtain the required trace norm
+at minimum rank.
+Minimality of the trace norm follows by testing
+on the isometric section.
+
+To finish, the compact exclusions give
+$\mathcal J$ at most the indicated affirmative
+specifications, in particular transitivity.
+Every label gives the equation of its width
+even on $\mathcal P$. Take a nonzero tuple in
+$R_0$ and one in $S_0$ at a common stage.
+Such tuples are available from the two added
+graphs after one step, since for $d\ge2$ even
+a single label has $\dim R,\dim S\le\dim K_n/d$
+by separate independence. They obey all the
+equations including vanishing on every $Q_i$
+and their two lists are separately independent.
+Composition gives the arrays. The argument
+after \eqref{ex:opembed} applies to the block
+amplification of each endpoint, including
+the nonunital one. Thus both endpoints, and
+all intermediate algebras, have precisely the
+stated affirmative specifications. In particular
+the zero readings have every indicated exact
+rank. For a generating list, addition and
+downward closure give all the exact pairs even
+without the norm assertion, by the necessity
+proof. This completes sufficiency.
+\end{proof}
+
+\paragraph{An example of a joint price.}
+With two sorts take only $(2,(2,0))$,
+$(2,(0,2))$ and $(3,(2,2))$ as generators.
+Each pair of directions costs two by itself.
+Both together cost three. For $2a$ and $2b$
+directions the answer is
+$2\max(a,b)+\min(a,b)$. Indeed any group
+of three places used for both sorts saves
+one place, and using it for just one sort
+costs an extra place. The minimum is attained
+with $\min(a,b)$ such groups. A comparison
+of length three made from consecutive
+comparisons of lengths one and two could
+never have earned this saving.

@@ -1,0 +1,104 @@
+\section{Changing the width of every located question}
+\label{ex:opscale}
+
+Keep just one sort downstairs, and one label
+$(m,p)$ with $m\ge2$ and $1\le p<\infty$.
+The comparison with Theorem~\ref{ex:opwidththm}
+is instructive.
+
+\begin{corollary}[A change of scale for reflexive hulls]
+\label{ex:opscalethm}
+There is one weak operator closed unital
+transitive algebra $\mathcal D$ with a quotient
+onto $B(G)$ as above such that the minimum
+number of pairings needed upstairs to read a
+rank-$s$ test downstairs is
+\[
+                         m\lceil s/p\rceil .
+ \tag{JO107}\label{ex:opscalecost}
+\]
+There is no finite reading of an infinite-rank
+trace class test. For every weak operator closed
+linear space $\mathcal B\subseteq B(G)$,
+\[
+     \operatorname{Ref}_j(\rho^{-1}\mathcal B)=
+        \begin{cases}
+            B(H),& j<m,\\
+            \rho^{-1}\!\left(
+             \operatorname{Ref}_{p\lfloor j/m\rfloor}
+                                        (\mathcal B)\right),& j\ge m .
+        \end{cases}
+ \tag{JO108}\label{ex:opscaleanswer}
+\]
+All inverse images have the same affirmative
+specifications. In particular the formula holds
+for every weak operator closed algebra.
+\end{corollary}
+\begin{proof}
+The cost and the topology follow from the
+single-label construction, including
+Lemma~\ref{ex:opfiniteranklemma}. The proof of
+Theorem~\ref{ex:opwidththm} still shows that
+$\mathcal D$ is determined at width $m$. At
+each stage $D_n$ is one rectangular matrix space
+tensored by $I_m$ between injections. The trace
+restriction for adjoining the identity is just
+one linear condition, and its kernel is spanned
+by the rank-one coefficients. Inside $\mathcal D$
+the tests of rank at most $j$ vanishing on the
+inverse image are precisely the pullbacks of
+the tests of rank at most $p\lfloor j/m\rfloor$
+vanishing on $\mathcal B$, by \eqref{ex:opscalecost}
+and the finite source lemma. For $j<m$ the kernel
+itself permits all motions on independent lists.
+\end{proof}
+
+Here is one way to use the change of scale.
+On $G=G_0\oplus G_0$ with $G_0$ infinite
+dimensional take the upper triangular algebra
+with independent scalar diagonals and upper
+right block in the kernel of a trace functional
+of rank $a\ge1$. Its least determining width is
+$a$. In fact below $a$ the upper right block is
+unrestricted, since the relevant block of a
+vanishing test is a scalar multiple of the
+prescribed one. At $a$ all conditions are
+available, the other three blocks being tested
+by rank-one equations. For the scalar condition
+use that preserving every line forces an operator
+to be scalar.
+
+We can also use infinitely many disjoint finite
+blocks in $G_0$ of increasing sizes $a$, with one
+full-rank trace constraint in each. The determining
+width is then infinite. Testing only maps supported
+on any one of these blocks proves the lower bound.
+Thus with one and the same affirmative record
+$\mathbb C I_m$ and its arrays, the least determining
+width of a transitive algebra can be any positive
+multiple of $m$, or infinite. There is even a
+single quotient carrying all these examples.
+
+\paragraph{The price of an error.}
+For a trace class $Z$ on $G$, measure the error
+of a reading in the norm of linear functionals
+on $\mathcal D$. Insist that it be a genuine
+reading of the quotient, hence vanish on the
+kernel. The least error using $j$ pairings is
+\[
+                  \sum_{\nu>p\lfloor j/m\rfloor}\sigma_\nu(Z).
+ \tag{JO109}\label{ex:opscaleerror}
+\]
+Indeed on pullbacks the norm is exactly the
+trace norm by the contractive quotient and
+isometric section. The finite source lemma
+and the lifting formula reduce the problem
+to classical best rank-$b$ approximation in
+trace norm with $b=p\lfloor j/m\rfloor$.
+Truncate a singular decomposition for attainment.
+For the reverse bound, if $\operatorname{rank}Y\le b$
+then $\sigma_{\nu+b}(Z)\le\sigma_\nu(Z-Y)$
+by restricting to $\ker Y$ in the singular
+value minimax formula. Sum over $\nu$.
+The quotient requirement on the approximating
+readings is part of this conclusion.

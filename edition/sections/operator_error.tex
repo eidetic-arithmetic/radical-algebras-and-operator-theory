@@ -1,0 +1,81 @@
+\section{The least error of the repeated two-slot calculation}
+\label{ex:operror}
+
+Here is a smaller price calculation which
+also checks the coefficient $1-a_n^2$ in
+\eqref{ex:opbalanced}. Work with the identity
+as target, no padding, and the scalar
+two-slot recurrence. Start with the zero
+matrix on one dimension. At every step embed
+the old space diagonally with equal weights.
+Use two equal multiples of the preceding
+matrix on the diagonal and a scalar times
+the identity in the lower cross slot.
+The norm and choice of the two scalars
+can even be left unrestricted for the lower
+bound.
+
+Let $v$ be the embedded original unit vector
+and let $z_j$ be its unit difference vector
+at the $j$th step, with positive sign on
+the plus end, then embedded up to the final
+stage. The vectors $v,z_1,\ldots,z_n$ are
+orthonormal. A cross term applied to the
+embedded $v$ contributes equally to $v$
+and the new $z_j$. Consequently after $n$
+steps the result has the form
+\[
+                      \sum_{j=1}^n c_j(v+z_j).
+\]
+Writing $r=\sum c_j$ gives the squared
+error $|1-r|^2+\sum |c_j|^2\ge1/(n+1)$
+by Cauchy--Schwarz on the $n+1$ terms
+summing to one.
+
+The balanced contractions of \eqref{ex:opbalanced}
+with $\epsilon_j=0$ give
+\[
+           c_j=\frac{1-1/(2(j+1))}{n+1}.
+\]
+Indeed the subsequent diagonal coefficients
+multiply to $(j+1)/(n+1)$. Thus the squared
+error, for the adjoint as well as the act,
+is exactly
+\[
+         \frac1{n+1}+
+         \frac{\bigl(\sum_{j=1}^n 1/(j+1)\bigr)^2+
+                      \sum_{j=1}^n 1/(j+1)^2}{4(n+1)^2}.
+ \tag{JO95}\label{ex:opbalerr}
+\]
+For the adjoint all difference signs are
+reversed. The leading term is optimal even
+among the unrestricted recurrences just
+specified. This comparison is confined to
+that procedure, with no general rate asserted
+for the tail of an arbitrary target operator.
+
+\paragraph{Two checks of the prices.}
+The rational calculator
+\texttt{tools/operator\_price.py} gives
+\eqref{ex:opbalerr} and constructs the two
+lists in \eqref{ex:optraceprice} from a
+finite factorization, putting the entire
+factor $1/m$ on one side. Its checks form
+the actual doubled matrices through 128
+coordinates and compare the norms of both
+errors. At 10,000 steps the squared error
+in \eqref{ex:opbalerr} is less than $1.002$
+times the lower bound.
+
+The trace calculation has an independent
+check on all 344,349 entries in four examples.
+For instance on 17 quotient coordinates take
+the diagonal with entries $1^2,\ldots,17^2$.
+For $m=2$ the lift has two nonzero singular
+values, both $1785/2$. The original trace
+norm is retained, although the rank falls
+from seventeen to two. Nonsymmetric tests
+and their readings on squares of block
+operators also check the order of the factors
+in the trace.
+

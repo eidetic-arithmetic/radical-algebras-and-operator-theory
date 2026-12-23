@@ -1,0 +1,119 @@
+\section{Two copies to separate a pair}
+\label{ex:trends}
+
+Here is the other finite step, essentially
+Lemma~3.2 of \cite{ex:opclaude}. We include
+its proof to keep track of the ideal of
+polynomials that is passed through the step.
+Put
+\[
+       \mathcal I(t)=t^2\mathbb C[t],\qquad
+       \mathcal I_1(t)=\{A\in\mathcal I(t):\|A\|\le1\}.
+\]
+We need to perform two independent acts from
+this ball in different copies of $K$.
+
+\begin{lemma}[Claude's two ends]
+\label{ex:trsplit}
+Given $(K,t)$ as before, $d=\dim K\ge3$,
+and $\epsilon>0$, there are $D\ge2d+1$
+and a block $(K^D,S)$ with
+$\|S-t\otimes I_D\|<\epsilon$ and $\|S\|<1$.
+Include $K$ by
+\[
+          E v=([v]_0+[v]_{D-1})/\sqrt2,\qquad
+          V^- u=\sqrt2\,u_0,\quad
+          V^+ u=\sqrt2\,u_{D-1},
+\]
+where brackets denote placement in a slot.
+One can require the following properties.
+\begin{enumerate}
+\item For any $A_\pm\in\mathcal I_1(t)$ the
+block diagonal act $A_-\oplus0\oplus A_+$
+on the two end slots, zero in between, is
+within $\epsilon$ of some $G\in\mathcal I_1(S)$.
+\item There is $\mu>0$ such that for
+$\|v\|,\|w\|\le2$ and
+$\|V^-v\|,\|V^+w\|\ge1/2$ some
+$G\in\mathcal I_1(S)$ satisfies
+$\operatorname{Re}\langle Gv,w\rangle\ge\mu$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Take $0<\tau<1$. Choose scalars $u_j$ with
+ends $-1,1$, other moduli at most $\tau$ and
+$\prod(1-u_j z)\equiv1\bmod z^d$. To see
+this, truncate $(1-z^2)^{-1/L}$ before degree
+$d$. On $|z|\le1/\tau$ this polynomial tends
+uniformly to one as $L\to\infty$. Factor it
+into $1-u z$ with $|u|\le\tau$, use $L$ copies
+of these factors between the two ends and pad
+with zeros to the required length.
+
+Put $x=t\otimes I_D$ and
+$(yv)_j=u_j t v_j+\tau v_{j-1}$, starting
+at $v_{-1}=0$. These operators commute.
+The successive factors $y-u_j x$ eliminate
+the successive slots, so their product vanishes.
+By the multiplier identity this product is
+$y^D$. The $dD$ vectors
+\[
+             g_{ij}=x^i y^j[e]_0,\qquad
+                       0\le i<d,\quad 0\le j<D
+\]
+are a basis. Their span is invariant under $x,y$,
+contains slot zero by cyclicity, and contains
+each next slot by applying $y-u_j x$.
+Let $R g_{d-1,j}=g_{0,j+1}$, using zero at
+overflow, and let $R$ kill the other basis
+members. Choose $\xi>0$ so small that
+$\|\xi R\|<\tau$ and put $S=x+\xi R$.
+This gives one nilpotent chain, with
+$S^d=\xi y$. In particular $\|S\|<1$ for
+sufficiently small $\tau$.
+
+Let $P_\pm$ be the end projections and
+$Z=x(P_+-P_-)$. Then $\|y-Z\|\le2\tau$, and
+\[
+          (y^2\pm S y)/2=x^2 P_\pm+O(\tau).
+\]
+The left side belongs to $\mathcal I(S)$ and
+the bound is independent of $D,\xi$. Write
+$A_\pm=t^2 p_\pm(t)$ with degrees of $p_\pm$
+at most $d-3$. Their coefficients are bounded
+uniformly for the old unit ball by independence
+of $t^2,\ldots,t^{d-1}$. Multiply the last
+approximations by $p_\pm(S)$ respectively
+and add. The error is $O_t(\tau)$ by telescoping
+powers of contractions. Rescaling into the
+unit ball at most doubles the error. Take
+$\tau$ sufficiently small.
+
+The range of $S^{d^2}=\xi^d y^d$ misses
+the first slot in the sense of having zero
+there. Its kernel contains the last slot.
+In a cyclic nilpotent chain of length $dD$
+a vector whose first nonzero coordinate has
+index $l$ is $S^l$ times a unit polynomial
+applied to the cyclic vector. Its image under
+$\mathcal I(S)$ is exactly the tail from
+index $l+2$ on. Here $v_0\ne0$ implies
+$l<d^2$, and the last slot lies in the tail
+from $dD-d^2\ge d^2+1$. Thus one can map
+$v$ to $[w_{D-1}]_{D-1}$ and then rescale.
+The maximum real pairing over the ball is
+positive and continuous on the compact set of
+specified pairs. Its minimum gives $\mu$.
+\end{proof}
+
+For a step of Lemma~\ref{ex:trsubstitute}
+there is instead just one place. Take
+$V^0=E^*$ and approximate $EA E^*$ for
+$A=t^2p(t)$ by $S^2p(S)$, normalized as
+above. This approximation can be made
+uniformly as accurate as desired by taking
+the error on $S$ sufficiently small. Vanishing
+at zero is essential here. Extending the old
+operator by zero and evaluating a polynomial
+with nonzero constant would act also on the
+new complement.

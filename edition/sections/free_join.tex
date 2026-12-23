@@ -1,0 +1,175 @@
+\section{Reading ordered products with powers of a single operator}
+\label{ex:frjoin}
+
+Choose a scalar $g>1$. Define $C:Q_-\to
+Q_+^\vee$ by
+\[
+       (C V)(W)=\sum_{j=0}^{q-1}g^j\,
+                   \phi_j\big(W_{D-1-jH_0} V_{D-1}\big),
+ \tag{F21}\label{ex:frC}
+\]
+where subscripts here are $z$ coefficients
+and their product is the matrix of
+\eqref{ex:frproduct}. We have the exact
+intertwining identity
+\[
+                    C L_a^-=(R_a^+)^\vee C .
+ \tag{F22}\label{ex:frbalance}
+\]
+Indeed $(W_j a)V_i=W_j(a V_i)$, including
+the length cutoff. Thus
+\[
+           S=\begin{pmatrix}S_-&0\\ \lambda C&S_+^\vee\end{pmatrix}
+                           \quad(\lambda>0)
+ \tag{F23}\label{ex:frS}
+\]
+commutes with every letter of the bounded
+row $B^0$. It satisfies $S^{2D}=0$.
+We choose $g$ sufficiently large and then
+$\lambda$ sufficiently small.
+
+\paragraph{High powers.}
+For $0\le s<D$, the diagonal blocks of
+$S^{2D-1-s}$ vanish. For $v=(V,\cdot)$
+and a linear functional $w=(\cdot,W)$,
+\[
+ \frac{w(S^{2D-1-s}v)}{\lambda}
+     =\sum_{jH_0\le s}g^j\,
+                     \phi_j([z^{s-jH_0}]W V).
+ \tag{F24}\label{ex:frhigh}
+\]
+In fact the lower left block of power $k$
+pairs as
+\[
+          \lambda\sum_{a=0}^{k-1}
+                     (C S_-^a V)(S_+^{k-1-a}W).
+\]
+An entry $V_i$ at the crossing must have
+$i+a=D-1$, and $W_l$ must have
+$l+k-1-a=D-1-jH_0$. For the power in
+\eqref{ex:frhigh} these are exactly the
+pairs $i+l=s-jH_0$, each counted once.
+All indicated times are allowed since
+$k\ge D$.
+
+For $s=jH_0+u$ with $0\le u<H_0$, divide
+\eqref{ex:frhigh} by $g^j$. This gives
+$\phi_j([z^u]W V)$ up to $O(g^{-1})$ on
+bounded sets, since the norms and all
+coordinate conversions are already fixed.
+By \eqref{ex:frc} the arrival requirement
+of Proposition~\ref{ex:frstep} follows for
+large $g$ as soon as $S$ is a contraction.
+Indeed some power has a pairing of modulus
+at least $\lambda c/2$, and multiplication
+by a phase gives a positive real pairing.
+The high powers will be used again to
+constrain the commutant.
+
+\paragraph{Every word is visible at the last power.}
+In \eqref{ex:frhigh} with $s=0$ only
+$\phi_0$ occurs. Starting with the constant
+empty word at the auxiliary input $*$ and
+testing on the constant empty word at
+$j(w)$ gives
+\[
+                S^{2D-1}B^0(a)
+                     \quad\text{with pairing}\quad
+                               \lambda [w]a
+                         \qquad(a\in\mathcal A).
+ \tag{F25}\label{ex:frlast}
+\]
+Consequently $\sum_{i<2D} S^i B^0(a_i)=0$
+forces every $a_i=0$. For the first nonzero
+one multiply by $S^{2D-1-i}$ and apply
+\eqref{ex:frlast}. This proves the new
+faithfulness with $d_+=2D$. A test of the
+empty word only at the last power would
+not give this conclusion.
+
+\paragraph{The old readings.}
+Use the following lifts of an old vector $x$
+and reading $f$.
+\[
+         \widetilde x=(J_-x,\pi_+^\vee x)/\sqrt2,
+          \qquad
+         \widetilde f=(\pi_-^\vee f,J_+ f)/\sqrt2 .
+ \tag{F26}\label{ex:frliftframes}
+\]
+By \eqref{ex:frprojection} these are within
+$O(\eta)$ times the respective norms of their
+isometric inclusions. They are injective
+linear lifts, as is seen on the constant
+labels. Use them for all the old frames.
+Consider the two diagonal contributions to
+the new version of \eqref{ex:frframes}.
+For $l<D$ on the first side,
+\[
+             \pi_- S_-^l L_w^- J_-x
+                           =d_l\,t^i t^j 0^k B_w x
+                        \qquad(l=i+Nj+N^2 k).
+\]
+On the second side use the transpose with
+$0^j t^k$ in place of $t^j 0^k$. Here
+$L_w^-$ denotes left multiplication by the
+word, including the empty word. At $l=0$
+the average agrees with the old reading.
+At positive $l$ each diagonal contribution
+averaged over the two copies of the frame
+is zero by \eqref{ex:frframes}. For $l\ge D$
+both diagonal contributions vanish.
+
+For the crossing one uses the constant
+term $J_- x$ with word $w$ and the constant
+$J_+ f$ on the other side. For each crossing time
+the sum over the two copies is evaluated
+by a $\phi_j$ on \eqref{ex:frP} times that
+word. It vanishes exactly, including when
+the two births differ. This proves preservation
+of all \eqref{ex:frframes}.
+
+Finally adjoin two fresh reducing summands
+$\mathcal F_{R,M}$ with operator zero and
+row $L^{R,M}$. This gives $K_+,t_+,B_+$
+and the two new frames with independent
+ranges from all the old ones. The additional
+summands do not affect the first two
+assertions of the proposition. In the
+arrival test projection off the fresh
+summands preserves the required old lower
+bounds and the high powers vanish on those
+summands. For each fixed $g$ take $\lambda$
+sufficiently small to preserve strict
+contraction and the placement and distance
+estimates of Section~\ref{ex:frdigits}.
+This is possible by norm continuity with
+$\xi$ and all the relevant polynomial
+coefficient bounds fixed.
+
+
+\paragraph{Checking the order of multiplication.}
+The calculator \path{tools/free_blocks.py}
+constructs integer matrices in the shift
+coordinates \eqref{ex:frweight}, with
+$\lambda=1$ for these algebraic tests.
+The check \path{checks/free_blocks.py}
+uses two letters, words through length two,
+two births and five members of the annihilator.
+It multiplies by the actual matrices and,
+independently, splits each detected word
+and integer in all possible positions to
+form the right side of \eqref{ex:frhigh}.
+The differences are zero as sparse matrices
+at every high power for $D=8,27,64$.
+All seven words are separated by the last
+power in every case. It also checks 22,176
+entries of the averaged readings including
+those between different births. Taking only
+the first copy gives 442 nonzero high
+readings. Reversing the order at the crossing
+gives 952 nonzero entries in commutators
+that should vanish. See \path{reports/free_blocks.txt}.
+The tests concern the identities. These
+short lists do not exhaust the annihilator
+or implement the limiting norm choices.
+

@@ -1,0 +1,186 @@
+\section{Using the limiting practice twice}
+\label{ex:optwice}
+
+\begin{proof}[Completion of Theorem~\ref{ex:opwholethm}]
+At each stage take $\theta_n\in(0,1]$ from
+Proposition~\ref{ex:opfollowprop}. Let $h_n\ge1$
+bound the lengths of all lists tested there,
+including the extra equation of the second
+schedule. Choose
+\[
+        \epsilon_n\le\theta_n/(64n),\qquad
+        \delta_n\le2^{-n-8}\min_{l\le n}
+                                      \theta_l/(l h_l)
+\]
+and impose also \eqref{ex:opallpad}.
+This makes all choices in the required order.
+Take the completed spaces and the weak operator
+closure $\mathcal A$ of the unital span of the
+increasing union of algebras. Every original
+requirement holds by its initial input and test
+tuples. Each sort is separable and infinite
+dimensional by repeated doubling.
+
+Suppose a nonzero specification is realized.
+By Lemma~\ref{ex:opfull} it suffices to consider
+an indecomposable one $L$, with fixed frames
+$A,H$ giving all its equations as in
+\eqref{ex:opcomplete}. Fix an orthonormal
+basis of $L$.
+
+\paragraph{First use.}
+Take the good branches of the proof of Theorem
+\ref{ex:opanalyticthm} on these frames.
+The proof there gives, for all large $n$,
+frames $A_n,H_n$ on stage $n$ converging to
+$A,H$ and having all basis coefficients at
+distance less than $\theta_n$ from $D_n$.
+Indeed the same sum of squared tails applies
+over the finitely many sorts. Failure on all
+good branches would give one coefficient
+detected with real part at least
+$\theta_n/(8h_n)-n\sum_{j>n}\delta_j>0$
+before final compression error, just as in
+that proof. The frames meet the bound on
+singular values, and \eqref{ex:opfullgap}
+holds by completeness. The first schedule
+eventually includes a compact family containing
+the chosen basis.
+
+Obtain labels $x(n)$, of types $\lambda(n)$,
+and unit tuples $u(n)$ by the first estimate
+of Proposition~\ref{ex:opfollowprop}. We
+first show the birth stages $t(n)$ of these
+types stay bounded. Otherwise pass to a
+subsequence with $t(n)\to\infty$. The entire
+input frames converge on fixed finite-dimensional
+domains to injections. Hence the relative
+distances of their whole ranges to stage
+$t(n)-1$ tend uniformly to zero on the active
+input sorts. This remains true for the unit
+tuples $u(n)$ by summing squares, regardless
+of the number of positions in the varying
+types. A birth at $n$ is therefore impossible
+for large $n$ by the preceding projection
+bound.
+
+For $t=t(n)<n$, the projection $w$ of $u(n)$
+to stage $t-1$ belongs at stage $t$ to
+$V_t[o]$ for the type in question. Indeed all
+its initial input entries are fresh. We have
+$\|w\|\to1$, $\|u(n)-w\|\to0$ and
+$\langle w,w^-\rangle=\|w\|^2/\sqrt2$.
+But \eqref{ex:opweakangle} and
+\eqref{ex:opallpad} give
+$\langle u(n),w^-\rangle\to0$. This is again
+impossible.
+
+Pass to a fixed type $\lambda$. The $u(n)$
+now have a norm convergent subsequence because
+their coordinates in $A_n$ are bounded in
+fixed finite dimensions. Write the limiting
+unit tuple as $u_i=A_i W_i$ in each sort,
+so $W\ne0$. Proposition~\ref{ex:opkeep}
+gives a further subsequence with
+$x(n)\to x\in B_\lambda$. The test tuples
+$H^0(x(n))$ converge in norm to $H^0(x)$.
+By \eqref{ex:opfitold} this proves the extra
+equation
+\[
+                          (A_i W_i H_i^0(x)^*)_i
+                                         \in\mathcal A^\circ .
+ \tag{JO72}\label{ex:opanchored}
+\]
+Indeed pair with any fixed earlier act or
+the identity, all of which annihilate $D_n$
+on every later stage. Both of their norm
+bounds and the trace norm convergence of
+the displayed operators allow passage to
+the limit. Vanishing extends by weak operator
+continuity on these finite lists.
+
+\paragraph{Second use.}
+Suppose $L$ did not embed in the arrays of
+the single original specification $L_x$.
+The second schedule eventually includes the
+pair $(L,\Pi_x)$, and $W$ meets its norm
+bounds for all large $n$. Use the same
+approximation argument again on the basis
+coefficients \emph{and} \eqref{ex:opanchored}.
+This time track the columns of $H^0(x)$ as
+well as $A,H$. On crossing to any stage after
+the birth of the type, all branch maps give
+exactly $H^0(x)$ on these extra columns.
+They already lie in the birth space and
+both branch maps are left inverses of every
+isometric embedding in the tower.
+
+Thus the new approximate lists meet precisely
+\eqref{ex:opanchor} with that same $x,W$.
+Their ordinary frames again meet
+\eqref{ex:opfullgap}. The approach of all
+coefficients to within $\theta_n$ of $D_n$
+contradicts the second estimate of Proposition
+\ref{ex:opfollowprop}. It follows that $L$
+embeds in the arrays of $L_x$ itself.
+
+This proves exclusion for all the unwanted
+specifications, whether or not transitivity
+has yet been established. In particular
+no one-place scalar test is possible, so
+the algebra is transitive on each sort.
+Consequently all the finite array consequences
+are realized, by the necessity argument.
+If the original family was empty one may
+instead take the entire product of the bounded
+operator algebras.
+
+Finally use Section~\ref{ex:opwords}. To
+choose a countable list of contractions this
+time, take a countable strong dense subset
+of the unit ball at each stage of the
+nilpotent construction, available by
+separability. The exact extensions to later
+stages preserve the norm and their actions
+on earlier vectors. Strong convergence on
+the stage alone need not imply convergence
+of the extensions. Instead one may take
+the countable dense subsets \emph{after}
+extension, in the product strong topology
+on uniformly bounded sets, which is still
+second countable. These generate the required
+strongly closed unital algebra. In the empty
+case finite block truncations on finite
+sets of sorts suffice. Amplification preserves
+all finite specifications as already proved.
+\end{proof}
+
+\subsection{Which original work paid for an answer?}
+
+The proof also gives a conclusion with
+the original means retained. Before amplification
+take any two finite independent frames and
+collect every vanishing equation on them.
+Suppress unused positions, and split the
+space by its centroid. For each nonzero
+indecomposable part one original requirement
+suffices for the whole part, and at least
+one of its original test tuples makes a
+nonzero equation with the very inputs under
+consideration. Conversely every consequence
+obtained by finite rectangular arrays is
+paid for in \emph{every} separately transitive
+practice realizing the given family.
+
+There are three distinct operations here.
+Composition produces enough independent
+placements of each original equation.
+Collecting all the equations on fixed frames
+determines which placements can be taken
+apart. Reusing an original test on the
+surviving inputs identifies a single source
+for the whole indecomposable result. Removing
+that last coincidence from the proof would
+leave a possible loss of rank in the changes
+of coordinates at the successive stages.
+

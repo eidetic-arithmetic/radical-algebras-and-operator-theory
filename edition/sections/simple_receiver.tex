@@ -1,0 +1,339 @@
+\section{A complete receiving algebra with a noncompact inclusion}
+\label{ex:qreceiver}
+
+The successful family need not be supplied by
+a compact inclusion from a stronger Banach
+space. It admits a complete algebra of its
+own, with an infinite-dimensional closed
+subspace on which the inclusion is an
+isomorphism. The remaining compactness is
+in its action on the receiving algebra.
+This distinction determines what a construction
+by lifting products would have to change.
+
+\begin{theorem}[A Banach algebra of generators for another algebra]
+\label{ex:qbanachreceiver}
+Keep a fixed algebra $A$ from the construction
+of Theorem~\ref{ex:zlinear}. The receiving
+vectors in that proof can be chosen so that
+there are a separable, singly generated,
+commutative radical Banach integral domain $B$
+and a bounded injective homomorphism
+\[
+                         V:B\longrightarrow A
+ \tag{QRc1}\label{ex:qreceiver-map}
+\]
+with dense range and the following properties.
+Every nonzero $b\in B$ satisfies $[Vb]_A=A$.
+There is a complemented closed copy of $c_0$
+in $B$ on which $V$ is an isomorphism onto
+a complemented closed subspace of $A$.
+In particular $V$ is not compact.
+Nevertheless the bounded linear map
+\[
+       \mathcal R:B\longrightarrow B(A),\qquad
+                     \mathcal R(b)=M_{Vb},
+                     \quad M_x y=xy,
+ \tag{QRc2}\label{ex:qreceiver-action}
+\]
+is compact. No nonzero principal ideal $xA$
+is contained in $V(B)$. In particular $V(B)$
+is not an ideal, and it does not contain all
+squares of $A$.
+\end{theorem}
+
+The algebra $B$ is a new receiving construction
+inside the existing example. The product and
+norm of $A$ remain the ones already constructed.
+The assertion about generation concerns
+$[Vb]_A$, not $[b]_B$. It therefore does not
+answer the Banach closed subalgebra question.
+
+\begin{proof}
+We make the choices of the unit polynomial
+vectors $u_i=p_i(a)$ in the proof of
+Theorem~\ref{ex:zlinear}, with $u_0=a$.
+Keep its summable approximation errors,
+complemented subspace $S$, multiplier bounds
+$\|M_{u_i}\|\le e_i$, and all the subsequent
+requirements involving $H_m(i)$ and the
+finite-alphabet recovery allowances.
+One further requirement will make the source
+algebra radical.
+
+\paragraph{A polynomial can be small at the generator and large away from zero.}
+At the $i$th choice, let $q$ be a polynomial
+without constant term approximating the
+selected unit vector, and put $r=1/i$. Write
+\[
+       q(z)=\sum_k q_kz^k,
+       \qquad D=\sum_k|q_k|r^k+2i .
+\]
+For $N>\deg q$, set
+$\widetilde p(z)=q(z)+D r^{-N}z^N$.
+If $|z|\ge r$, then
+\[
+ \begin{split}
+ |\widetilde p(z)|
+ &\ge D(|z|/r)^N-\sum_k|q_k||z|^k\\
+ &\ge 2i(|z|/r)^N\ge2i .
+ \end{split}
+\]
+On the other hand,
+\[
+        \|\widetilde p(a)-q(a)\|
+                     \le D r^{-N}\|a^N\|\longrightarrow0
+\]
+by quasinilpotence. This perturbation also
+makes an arbitrarily small change in the
+multiplier norm. Choose it inside the remaining
+strict approximation and multiplier budgets,
+then normalize its value in $A$. The original
+approximation and this change can be so small
+that $1/2\le\|\widetilde p(a)\|\le2$.
+The resulting unit vector $u_i=p_i(a)$ satisfies
+\[
+                 |p_i(z)|\ge i\qquad(|z|\ge1/i).
+ \tag{QRc3}\label{ex:qreceiver-polynomial}
+\]
+There is no additional demand on the fixed
+product of $A$. All adjustments take place
+during the selection of the polynomials, before
+the recovery allowance for this finite alphabet
+is determined. Thus the proof of
+Theorem~\ref{ex:zlinear} applies to the new
+sequence with the same stated conclusions.
+
+\paragraph{The absolute sums available for words.}
+Let $W_l=(\mathbb N_0)^l$ be the words of
+length $l$ and put
+\[
+                  K_l=\sum_{w\in W_l}\|u_w\|
+                         \qquad(l\ge2).
+\]
+The estimates used for \eqref{ex:zwords}
+give more than finiteness of each $K_l$:
+\[
+                \sum_{l\ge2}m^lK_l<\infty
+                         \qquad(m=1,2,\ldots).
+ \tag{QRc4}\label{ex:qreceiver-sums}
+\]
+Indeed the word using only zero contributes
+at most $2^{-l^2}$. The words with largest
+index $i>0$ contribute at most
+$(i+1)^l\sqrt{e_i}\,2^{-l^2/2}$.
+After summing over $l$, their total is bounded
+by $\sum_i\sqrt{e_i}H_m(i)$. For $i\ge m$
+this is bounded term by term by $2^{-i}$,
+because $H_m(i)\le H_i(i)$ and the choice
+in that proof gives
+$\sqrt{e_i}(1+H_i(i))\le2^{-i}$.
+The remaining finite list has finite sum.
+This proves \eqref{ex:qreceiver-sums}.
+
+\paragraph{A Banach algebra before evaluation.}
+Let $\mathcal W$ consist of all word
+coefficient arrays $c=(c_w)$ such that each
+homogeneous array belongs to $c_0(W_l)$ and
+\[
+             \|c\|_{\mathcal W}
+                  =\sum_{l\ge1}\sup_{w\in W_l}|c_w|
+                  <\infty .
+ \tag{QRc5}\label{ex:qreceiver-wordnorm}
+\]
+This is the $\ell^1$ sum of countably many
+separable Banach spaces, hence is separable
+and complete. Give it concatenation
+convolution:
+\[
+             (cd)_w=\sum_{w=uv}c_u d_v,
+                     \qquad |u|,|v|\ge1.
+ \tag{QRc6}\label{ex:qreceiver-convolution}
+\]
+For a fixed split of the length, the product
+of two null arrays is a null array on their
+Cartesian product. There are only finitely
+many splits at each length, so the product
+has the required homogeneous arrays. The
+ordinary convolution bound on the lengths
+gives
+$\|cd\|_{\mathcal W}\le
+\|c\|_{\mathcal W}\|d\|_{\mathcal W}$.
+Concatenation proves associativity. Thus
+$\mathcal W$ is a nonunital Banach algebra,
+initially noncommutative. Finite word
+polynomials are dense: first truncate the
+sum over lengths, then truncate the null
+array at each of the finitely many lengths.
+
+Define evaluation by
+\[
+  \Phi(c)=\sum_{i\ge0}c_i u_i+
+                   \sum_{l\ge2}\sum_{w\in W_l}c_w u_w .
+ \tag{QRc7}\label{ex:qreceiver-evaluation}
+\]
+The first sum converges by the $c_0$ basis
+property, together with the single term at
+index zero. Let $C$ bound this linear
+synthesis map. The other sums converge
+absolutely by \eqref{ex:qreceiver-sums}.
+In particular
+\[
+ \|\Phi(c)\|\le
+       \max\{C,\sup_{l\ge2}K_l\}\,
+                               \|c\|_{\mathcal W}.
+\]
+Evaluation is multiplicative on finite word
+polynomials. Its continuity and their density
+prove multiplicativity on $\mathcal W$.
+For each $c$, all coefficients have modulus
+at most $\|c\|_{\mathcal W}$. They therefore
+satisfy the exponential bounds in
+\eqref{ex:zwords} for some integer $m$.
+It follows that every nonzero value of
+$\Phi$ generates $A$.
+
+Take the Banach quotient
+\[
+                  B=\mathcal W/\ker\Phi
+\]
+and let $V$ be the induced map. The kernel
+is a closed two-sided ideal. The map $V$
+is bounded, injective and multiplicative,
+and $B$ is commutative because $\Phi$ kills
+every commutator. Write $b_i\in B$ for the
+image of the word of length one with index
+$i$. Each has norm at most one, and
+\[
+                  b_i=p_i(b_0)\quad(i\ge1),
+                       \qquad Vb_0=a.
+ \tag{QRc8}\label{ex:qreceiver-relations}
+\]
+These relations hold because their evaluations
+vanish. Every finite word polynomial is thus
+a polynomial without constant term in $b_0$.
+Density proves that $b_0$ generates $B$.
+Its image generates $A$, so $V(B)$ is dense.
+
+\paragraph{Radicality is checked in the source.}
+Let $\chi$ be a nonzero character of $B$.
+Characters of a complex Banach algebra are
+continuous and satisfy
+$|\chi(b)|\le\|b\|$. Consequently
+\eqref{ex:qreceiver-relations} gives
+\[
+               |p_i(\chi(b_0))|=|\chi(b_i)|\le1
+                                \qquad(i\ge1).
+\]
+If $\chi(b_0)\ne0$, choosing sufficiently
+large $i>1$ contradicts
+\eqref{ex:qreceiver-polynomial}. Thus
+$\chi(b_0)=0$, which makes $\chi=0$ by
+single generation, again a contradiction.
+The classical character description of the
+radical of a commutative complex Banach algebra
+therefore makes $B$ radical. Injectivity of
+$V$ into the integral domain $A$ makes $B$
+an integral domain as well. Radicality has
+not been inferred from injectivity; the
+extra polynomial choice is what proves it.
+
+\paragraph{The inclusion has a large closed part.}
+Let $L:c_0\to B$ put a null sequence into
+the length-one coefficients at indices
+$i\ge1$, setting all other coefficients to
+zero. Then $VL$ is the original isomorphism
+onto $S=\overline{\operatorname{span}}\{u_i:i\ge1\}$.
+Its bounded lower estimate and boundedness
+of $V$ give a bounded lower estimate for
+$L$. If $P:A\to S$ is the projection from
+Theorem~\ref{ex:zlinear}, then
+\[
+                  L(VL)^{-1}PV:B\longrightarrow B
+\]
+is a bounded projection onto $L(c_0)$.
+Thus this is a complemented closed copy of
+$c_0$ in $B$, and $V$ is an isomorphism
+there. The images $Vb_i=u_i$, $i\ge1$,
+are uniformly separated, whereas
+$\|b_i\|\le1$. This proves noncompactness
+of $V$.
+
+\paragraph{The action is still compact.}
+For the length-one terms,
+$\sum_{i\ge0}\|M_{u_i}\|<\infty$ by
+\eqref{ex:zsmall}, with the single additional
+term $u_0$. For the other terms,
+$\|M_{u_w}\|\le\|u_w\|$ and
+\eqref{ex:qreceiver-sums} applies. Thus
+\[
+                   c\longmapsto M_{\Phi(c)}
+                         \quad(\mathcal W\to B(A))
+\]
+is the operator-norm limit of finite-rank
+maps obtained by retaining finitely many
+word coefficients. The convergence is uniform
+on the unit ball of $\mathcal W$: every
+coefficient there has modulus at most one,
+and the indicated multiplier norms have
+finite total sum. This map is compact.
+It factors through $B$. Every element of
+the unit ball of the quotient has a
+representative of $\mathcal W$-norm at most
+two, so the induced map $\mathcal R$ is
+compact too.
+
+\paragraph{Why the range cannot receive a principal ideal.}
+Suppose $xA\subset V(B)$ for some $x\ne0$.
+The uniquely defined linear map
+\[
+                  L_x:A\longrightarrow B,
+                         \qquad VL_x(y)=xy,
+\]
+has closed graph. Indeed, convergence of
+$y_n$ in $A$ and of $L_x(y_n)$ in $B$
+passes through the continuous map $V$ to
+the defining identity, and injectivity gives
+uniqueness of the limit. The closed graph
+theorem makes $L_x$ bounded. For any fixed
+$z\ne0$ the map
+\[
+             M_{xz}=\operatorname{ev}_z\,
+                                      \mathcal R L_x
+ \tag{QRc9}\label{ex:qreceiver-principal}
+\]
+is then compact, where
+$\operatorname{ev}_z(T)=Tz$ is bounded.
+But $xz\ne0$, and a nonzero multiplier of
+the radical topologically simple algebra $A$
+cannot be compact. The classical Lomonosov
+fixed-point argument recalled in the proof
+of Theorem~\ref{ex:zflinks} applies: dense
+principal ideals provide a transitive algebra
+of multipliers commuting with this compact
+operator, and the fixed point would give
+eigenvalue one to a multiplier of a radical
+algebra. This contradiction excludes $xA$.
+
+Since $V(B)$ contains nonzero elements, it
+cannot be an ideal. If it contained all
+squares, the identity
+$2xy=(x+y)^2-x^2-y^2$ and linearity of the
+range would put every principal ideal there.
+This proves the final assertion.
+\end{proof}
+
+The obstruction in
+\eqref{ex:qreceiver-principal} uses only a
+continuous injective map from a Banach space
+whose induced action on $A$ is compact.
+It does not require the particular word
+model. A proposed construction in which
+every square enters a Banach family of
+generators must therefore escape compactness
+of that action. Making the inclusion itself
+noncompact, even with a complemented $c_0$
+on which it is an isomorphism and with
+radicality on both sides, does not accomplish
+this. The operator action is the part which
+the next positive construction must change.

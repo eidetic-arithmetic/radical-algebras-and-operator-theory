@@ -1,0 +1,3 @@
+Changing order 2 to 4, 108 rational inverse jets recover x^2.
+288 two-term jet tests attain the asserted independent column count.
+164 zero-coupling matrices have full column rank.

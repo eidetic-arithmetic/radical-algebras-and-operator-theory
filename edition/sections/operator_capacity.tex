@@ -1,0 +1,127 @@
+\section{What one comparison can gather}
+\label{ex:opcapacity}
+
+In \eqref{ex:optraceprice} a comparison of length $m$
+could gather any summable list whatever.
+Where was the infinity paid for? There were
+infinitely many mutually orthogonal copies
+of the same reading of a scalar.
+We now vary this multiplicity. We can require
+the ability to gather specified numbers of
+independent comparisons from several different
+practices \emph{in a single sum}. The requirements
+on sharing the cost turn out to be very few.
+
+Let $I$ be a nonempty finite or countable set.
+Use the algebra
+\[
+             \mathcal Q=\ell^\infty(I,B(G))
+\]
+of bounded families on a separable infinite-dimensional
+Hilbert space $G$. Unless specified otherwise give it
+the product weak operator topology restricted to
+these families. Thus continuous linear tests are
+finite sums of finite-rank tests, including on
+unbounded sets of families. Denote a test by $Z$
+and its finitely supported vector of ranks by $s(Z)$.
+
+Suppose $\mathcal D\subseteq B(H)$ is a transitive
+unital algebra on a separable infinite-dimensional
+space and $\rho:\mathcal D\to\mathcal Q$ is a
+weak operator continuous surjective homomorphism
+with nonzero kernel $\mathcal I$. Use \emph{exact}
+ranks in the following record.
+\[
+ \begin{split}
+ (r,s)\in\Gamma(\rho)\quad\Longleftrightarrow\quad&
+ \text{some finite-rank } W \text{ on }H
+       \text{ and test }Z\text{ on }\mathcal Q\\
+ &\text{have }\operatorname{rank}W=r,\ s(Z)=s,
+         \text{ and satisfy}\\
+ &\operatorname{tr}(T W)=\sum_i\operatorname{tr}(\rho(T)_i Z_i)
+                                      \quad(T\in\mathcal D).
+ \end{split}
+ \tag{JO96}\label{ex:opprices}
+\]
+It matters that a nonzero $W$ may give the zero
+reading. Such equations tell us what has been lost
+in making the observation possible.
+
+\begin{theorem}[All simultaneous prices]
+\label{ex:opcapacitythm}
+The possible $\Gamma\subseteq\mathbb N_0\times
+\mathbb N_0^{(I)}$ are precisely the following.
+\begin{enumerate}
+\item They are additive submonoids. At cost zero
+only the zero vector occurs. Cost one never occurs.
+\item With $(r,s)$ they contain $(r,t)$ for
+every $0\le t\le s$.
+\item Every unit vector occurs at some cost.
+\end{enumerate}
+In every positive case $\mathcal D,\mathcal I$ can
+be weak operator closed, $\rho$ completely contractive
+with a completely isometric homomorphic section.
+All the following additional conclusions hold together.
+\begin{enumerate}[resume]
+\item Every prescribed $Z$ of nonzero shape $s$
+can be read at every indicated exact rank $r$
+with $\|W\|_1=\sum_i\|Z_i\|_1$. This norm is minimal.
+\item Every weak operator continuous linear functional
+on $\mathcal D$ killing $\mathcal I$ comes from one of
+these finite tests on $\mathcal Q$. Taking inverse
+images identifies the lattices of closed linear spaces
+on the two sides, restricting upstairs to spaces
+containing $\mathcal I$. This holds also for algebras.
+\item Put $M=\{r:(r,0)\in\Gamma\}$.
+Every algebra between $\mathcal I$ and $\mathcal D$
+has rank record $M$. All have exactly the affirmative
+specifications embedding in the arrays of
+$\mathbb C I_r$ for $0<r\in M$, independently of
+the rest of $\Gamma$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Proof of necessity]
+A test of shape a unit vector pulls back to
+a continuous linear functional on $\mathcal D$,
+hence is given by a finite sum of pairings.
+Surjectivity deals with cost zero. The kernel
+is transitive by Lemma~\ref{ex:opquotprice},
+so no comparison of rank one vanishes on it.
+
+Multiply the two witnesses $W,Z$ on the left
+by $A,\rho(A)$ respectively and on the right by
+$B,\rho(B)$. The result still satisfies
+\eqref{ex:opprices}. In the quotient, left and
+right multiplication can give \emph{any} prescribed
+test of ranks at most the given ones, by rank
+factorization and the finite support. Lift the
+multipliers. We may retain exact rank upstairs.
+Indeed we can add to $A$ a scalar multiple of an
+element of $\mathcal I$ injective on the input
+columns of $W$, by Lemma~\ref{ex:opavoid}.
+Some full minor is then a polynomial with nonzero
+leading coefficient. Use the adjoint version for
+$B$. This proves the second condition.
+
+To add two answers, choose the new test downstairs
+for the second answer with both lists independent
+of the corresponding lists of the first, in each
+sort. This uses infinite dimension. Make the same
+two adjustments upstairs, this time keeping the
+images injective even after projection off the
+corresponding first lists. Addition now adds ranks
+on both sides. The zero pair is immediate.
+\end{proof}
+
+Already in one sort, if all costs $r\ge2$ occur,
+the largest rank available at cost \emph{at most}
+$j$ can be any nonzero nondecreasing superadditive
+sequence with first two terms $c(0)=c(1)=0$,
+allowing the value $\infty$. Take
+$0\le s\le c(r)$ at $r\ge2$. Conversely addition
+and monotonicity give just these restrictions.
+An infinite supremum here need not make even
+\emph{one} infinite-rank test readable, by the
+fifth conclusion. We prove sufficiency in the
+next three sections.

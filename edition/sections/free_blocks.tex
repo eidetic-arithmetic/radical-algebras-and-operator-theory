@@ -1,0 +1,147 @@
+\section{What must be retained at every enlargement?}
+\label{ex:frblocks}
+
+For a finite-dimensional Hilbert space $K$
+write $K^\vee$ for its continuous linear
+dual and $A^\vee$ for the transpose, to
+distinguish it from the Hilbert adjoint
+$A^*$. All evaluations between these two
+spaces are bilinear. Let $\mathcal A_{r,m}$
+be the algebra on words of length at most
+$m$ in $r$ letters, in which longer words
+give zero. Its coefficient space is
+$\mathcal F_{r,m}$.
+
+At stage $n$ let $r=r_n=n+1$. Use an
+integer $m=m_n$ growing to infinity and the
+following finite model on $K=K_n$.
+\begin{enumerate}
+\item There is a strict contraction $t$
+with $t^d=0$ and a row contraction
+$B=(B_1,\ldots,B_r)$ commuting with $t$,
+with $B_w=0$ for $|w|>m$. We extend the
+row by zero letters when needed. Write
+$B(a)$ for word evaluation.
+\item The representation of
+\[
+            (\mathbb C[z]/z^d)\otimes\mathcal A_{r,m}
+                   \longrightarrow B(K),\qquad
+                 z^i\otimes a\longmapsto t^i B(a)
+ \tag{F8}\label{ex:frfaithful}
+\]
+is injective. Denote its image by $\mathcal D$.
+\item The block contains two orthogonal
+reducing copies of $\mathcal F_{r,m}$ on
+which $t=0$ and $B_j=L_j^{r,m}$.
+\end{enumerate}
+Initially take two such copies with $d=1$
+and $m=1$. Faithfulness follows by testing
+the empty word.
+
+\paragraph{The retained readings.}
+For each $p\le n$ keep a pair of input
+maps and a pair of reading maps
+\[
+       X_{p,a}:\mathcal F_{r_p,m_p}\longrightarrow K,
+       \qquad
+       Y_{p,a}:\mathcal F_{r_p,m_p}^\vee\longrightarrow K^\vee
+                         \qquad(a=1,2).
+\]
+The input maps together are injective on
+the direct sum of all their sources. So
+are the reading maps. For $p=n$ use the
+two fresh inclusions and their dual inclusions.
+For every $i\ge0$, every word $w$ and every
+$v$ from birth $p$ and $f$ from the dual
+at birth $s$, require
+\[
+ \frac12\sum_{a=1}^2
+   (Y_{s,a} f)\big(t^i B_w X_{p,a}v\big)
+          =\begin{cases}
+             f(L_w^{r_p,m_p}v)&i=0,\ s=p,\\
+             0&\text{otherwise}.
+           \end{cases}
+ \tag{F9}\label{ex:frframes}
+\]
+This is an exact equality. Its two terms
+will change separately.
+
+\paragraph{The list of commutations.}
+At stage $n$ consider three choices of
+additional tests $\mathcal P$.
+\begin{enumerate}
+\item No test, with target space
+$\mathcal D_{\mathcal P}=\mathcal D$.
+\item One $b^l$ from the compact families
+of Section~\ref{ex:frroot}, with target
+$\mathcal D_{\mathcal P}=\mathbb C[t,b(B)]$.
+\item Two unit homogeneous polynomials $p,q$
+of positive degrees at most $n$ in the
+first $n$ letters, with
+$\|pq-qp\|_2\ge 1/n$ in the word basis.
+Here $\mathcal D_{\mathcal P}=\mathbb C[t]$.
+\end{enumerate}
+We take $m_n\ge n$. The indicated target
+spaces vary continuously on each fixed size
+and degree family. In the second case
+\eqref{ex:frfaithful} gives a basis consisting
+of $t^i b(B)^j$ for $i<d$ and $j\deg b\le m$.
+Its members depend continuously on $b$ and
+remain independent. This is one purpose
+of requiring faithfulness of the whole
+truncated algebra.
+
+\paragraph{The finite step.}
+Let $\mathcal I(t)$ denote the unit ball
+of $t\mathbb C[t]$. When we write $E$
+for an isometry of $K\oplus K$ into a
+new block, put $\iota x=E(x,x)/\sqrt2$
+and $V^\pm=\sqrt2 E_\pm^*$ using the
+individual inclusions $E_\pm$. Write
+$\mathcal J_E(A)=E(A\oplus A)E^*$ for
+the two copies, extended by zero.
+For rows use this notation entrywise.
+
+\begin{proposition}[Enlargement with tests for the full commutant]
+\label{ex:frstep}
+Given the block and any $0<\epsilon<1$,
+one can make a new block $K_+,t_+,B_+$
+at stage $n+1$ with the following properties.
+\begin{enumerate}
+\item $\|t_+-\mathcal J_E(t)\|<\epsilon$.
+The row $B_+$ is within $\epsilon$ in row
+norm of $\mathcal J_E(B)$ plus a row contraction
+supported on the orthogonal complement of
+$\operatorname{im}E$. The old input and
+reading maps change by less than $\epsilon$
+in operator norm under $\iota$ and dual
+inclusion. Equality \eqref{ex:frframes}
+holds on the enlarged block.
+\item For any $A_\pm\in\mathcal I(t)$,
+some member of $\mathcal I(t_+)$ is within
+$\epsilon$ of $E(A_-\oplus A_+)E^*$.
+There is $\mu>0$ such that whenever
+$\|v\|,\|w\|\le2$ and
+$\|V^-v\|,\|V^+w\|\ge1/2$, some
+$A\in\mathcal I(t_+)$ satisfies
+$\operatorname{Re}\langle Av,w\rangle\ge\mu$.
+\item There is $\delta>0$ with the following
+property at all matrix sizes $k\le n$ and
+for all three choices of $\mathcal P$.
+If a contraction $X$ on $K_+^k$ satisfies
+\[
+             \|[X,t_+]\|\le\delta,\qquad
+             \|[X,p(B_+)]\|\le\delta\quad(p\in\mathcal P)
+ \tag{F10}\label{ex:frcomm}
+\]
+using diagonal amplifications, each of
+$E_-^* X E_-$ and $E_+^* X E_+$ has distance
+less than $\epsilon$ to $M_k(\mathcal D_{\mathcal P})$.
+\end{enumerate}
+\end{proposition}
+
+The last assertion concerns the two individual
+compressions. Their average omits two other
+corners of the compression by $\iota$.
+Those corners will be handled separately.
+

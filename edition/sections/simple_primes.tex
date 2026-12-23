@@ -1,0 +1,122 @@
+\section{A closed prime that cannot be approached from above}
+\label{ex:siprimes}
+
+Write $B=\mathbb C1\oplus A$ for the unitization
+with its sum norm. A closed prime $P$ is called
+accessible if it is the intersection of the closed
+ideals strictly containing it.
+
+\begin{corollary}[The unitization]
+\label{ex:siaccess}
+The unital commutative Banach algebra $B$ is an
+integral domain. Its only closed ideals are
+$0,A,B$. In particular $0$ is a nonmaximal
+inaccessible closed prime.
+\end{corollary}
+\begin{proof}
+Every element outside $A$ is a unit since $A$
+is radical. Within $A$ there are no nonzero
+zero divisors by Theorem~\ref{ex:simain}.
+Every proper ideal is contained in $A$ and is
+an ideal there.
+\end{proof}
+
+The implication from topological simplicity to
+inaccessibility is classical. See Runde
+\cite[Theorem~5 and the argument preceding it]{ex:sirunde}.
+For instance $A$ satisfies the usual stability
+condition on a separating ideal in $B$. Given any
+sequence $b_j$ in $B$, the closed ideals
+$\overline{b_1\cdots b_j A}$ are all $A$ until
+a zero factor occurs, and thereafter all zero.
+Thus this stability condition can hold for a
+nonnilpotent ideal in a domain.
+
+The corollary conflicts with Theorems~3.1 and 3.2
+of the May 2025 preprint \cite{ex:sigarim}.
+One can locate the issue in the use of chains
+in Case III of the proof of Theorem~3.1.
+An intersection of a nonempty chain of
+nonclosed prime ideals can be zero even when
+no member contains a nonzero closed ideal.
+We give the chain argument in detail. It also
+shows exactly how countable attempts to see
+the prime fall short.
+
+\begin{lemma}[Common multiples]
+\label{ex:sicommon}
+For any sequence of nonzero elements $v_j$ of
+$A$ the intersection $\bigcap_{j\ge1}v_j A$
+is dense in $A$. In particular the intersection
+of any countable list of nonzero ideals of $B$
+contains a nonzero element.
+\end{lemma}
+\begin{proof}
+Use the elementary dense-range inverse limit
+argument, often called the abstract
+Mittag-Leffler lemma. Put $T_j=M_{v_j}$.
+Given $y_1\in A$ and $\rho>0$, choose
+$y_{j+1}\in A$ so that
+\[
+   \|T_i\cdots T_{j-1}(y_j-T_j y_{j+1})\|
+          <\rho\,2^{-j}\qquad(1\le i\le j)
+\]
+with an empty product equal to the identity.
+This is possible by density of $T_j A$ and
+boundedness of the finitely many prefix maps.
+Then $x_i=\lim_{j\to\infty}T_i\cdots T_{j-1}y_j$
+exists for each $i$, $x_i=T_i x_{i+1}$, and
+$\|x_1-y_1\|\le\rho$. Commutativity puts $x_1$
+in each $v_j A$. Choose a nonzero $v_j$ in
+the intersection with $A$ of each listed ideal.
+\end{proof}
+
+Runde \cite[p.~373]{ex:sirunde} already observes,
+conditionally on existence of the algebra, that
+the common multiples of all powers of a nonzero
+element are dense and give a nonzero prime
+avoiding that element. Localizing the avoidance
+also inside a given prime gives the required
+chain.
+
+\begin{proposition}[The missed intersection]
+\label{ex:sichain}
+Every nonzero prime of $B$ contains a strictly
+smaller nonzero prime. There exists an uncountable
+chain of nonclosed primes of $B$ with intersection
+zero.
+\end{proposition}
+\begin{proof}
+Let $P$ be a nonzero prime and $0\ne v\in P$.
+Choose $0\ne w\in\bigcap_{m\ge1} v^m A$
+by Lemma~\ref{ex:sicommon}. The ideal $wB$
+misses the multiplicative set
+\[
+         \{s v^j:s\in B\setminus P,\ j\ge0\}.
+\]
+Indeed $sv^j\in wB$ would imply
+$sv^j\in v^{j+1}B$, so $s\in vB\subset P$
+by cancellation. The usual prime ideal theorem
+gives a prime $Q$ containing $wB$ and disjoint
+from this set. Then $0\ne Q\subset P$ and
+$v\notin Q$. In particular $Q$ is strictly
+below $A$ and cannot be closed.
+
+Take a maximal chain among the primes strictly
+between $0$ and $A$, using Zorn's lemma on
+chains ordered by inclusion. It is nonempty by
+applying the preceding argument to $A$. Its
+intersection is prime, as for any nonempty
+chain of primes. If nonzero, that intersection
+would admit a still smaller nonzero prime,
+extending the chain. Hence the intersection is
+zero. Lemma~\ref{ex:sicommon} excludes a countable
+chain, even a countable coinitial subset.
+\end{proof}
+
+This argument concerns accessibility. The
+automatic continuity questions for epimorphisms
+and derivations require their own arguments.
+The existence of the algebra alone provides
+neither a discontinuous epimorphism nor a
+discontinuous derivation.

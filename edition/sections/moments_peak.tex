@@ -1,0 +1,100 @@
+\section{One high polynomial and one prescribed coefficient}
+\label{ex:mmpeak}
+
+For the rest of the construction fix any
+complex sequence $(m_i)_{i\ge0}$ of infinite
+support with $\limsup |m_i|^{1/i}=0$. Define
+on holomorphic germs $b(z)=\sum_i b_i z^i$
+\[
+        \Lambda(b)=\sum_{i\ge0}m_i b_i,\qquad
+        \Lambda_D(b)=\sum_{i<D}m_i b_i .
+ \tag{M4}\label{ex:mmLambda}
+\]
+The sums converge absolutely, uniformly on
+families bounded on a fixed disk. A finite
+jet reading of order $k$ uses only
+$b_0,\ldots,b_k$.
+
+\begin{lemma}[A single correction with two adjacent degrees]
+\label{ex:mmpeaklemma}
+Fix $l\ge1$, $k\ge0$, $R\ge1$ and
+$c\in\mathbb C$. There are polynomials $H$
+of the form $t z^N(1+a z)$ with $N$ arbitrarily
+large such that
+\[
+       \Lambda(z^k H^l)=c
+\]
+and the two sums
+\[
+  \sum_{i>k} R^i|\Lambda(z^i H^l)|,\qquad
+  \sum_{j>l,\ i\ge0} R^{i+j}|\Lambda(z^i H^j)|
+ \tag{M5}\label{ex:mmpeaktails}
+\]
+are arbitrarily small. There is no condition
+on any lower power, or on the coefficients
+at indices below $k$ for the specified power.
+\end{lemma}
+\begin{proof}
+Use zero if $c=0$. Otherwise choose a fixed
+integer $b$ so large that
+\[
+              (b-k-r)j/l-b\ge j
+     \qquad(j\ge l+1,\quad 0\le r<l).
+ \tag{M6}\label{ex:mmoffset}
+\]
+It suffices to check $j=l+1$ and $r=l-1$.
+Take arbitrarily late indices $n>b$ at which
+$|m_n|^{1/(n-b)}$ is positive and at least
+as large as every later value. They exist
+by decay and infinite support. With
+$\tau=|m_n|^{1/(n-b)}$ we have
+\[
+         |m_{n+i}|\le |m_n|\tau^i\quad(i\ge0),
+                                  \qquad \tau\to0 .
+\]
+Write $n=lN+k+r$, $0\le r<l$. First choose
+a fixed large $A>R$. There is $a$ on the
+circle of radius $A$ with
+\[
+   |d|=\big|\Lambda(z^{lN+k}(1+a z)^l)\big|
+       \ge \max_{0\le s\le l} A^s |m_{lN+k+s}|
+       \ge |m_n| .
+\]
+Indeed take a maximum and use Cauchy's
+coefficient bound in $a$. Put $t^l=c/d$.
+This matches the required coefficient exactly.
+
+For $i=k+q$, $q\ge1$, the term of index $s$
+in the binomial expansion after division by
+$d$ has modulus at most $\binom ls A^{-q}$
+if $s+q\le l$. If $s+q>l$ it is at most
+$\binom ls A^l \tau^{s+q-r}$ for large $n$.
+Here $s+q-r\ge\max(1,q-l)$.
+The first group contributes at most
+$|c|2^l R^k\sum_{q\ge1}(R/A)^q$ to the first
+sum in \eqref{ex:mmpeaktails}. The other
+group has sum tending to zero with $\tau$
+for every fixed $A$.
+
+For $j>l$ we have $jN\ge n$ once $N$ is
+large. By \eqref{ex:mmoffset},
+\[
+    \frac{|m_{jN+i+s}|}{|m_n|^{j/l}}
+       \le \tau^{(b-k-r)j/l-b+i+s}
+       \le \tau^{j+i+s}.
+\]
+Consequently $|\Lambda(z^i H^j)|$ is bounded
+by $|c|^{j/l}(1+A\tau)^j\tau^{j+i}$.
+This gives a geometric bound tending to
+zero for the second sum. Choosing first
+$A$ and then $n$ proves the lemma.
+\end{proof}
+
+The offset $b$ is useful when consecutive
+roots of the moment magnitudes change very
+slowly. It produces a gain even after rounding
+the high degree to a multiple of $l$ and
+paying for all $j$ copies of the scaling
+factor. Neither regular variation nor absence
+of gaps is needed.
+

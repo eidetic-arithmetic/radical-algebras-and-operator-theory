@@ -1,0 +1,929 @@
+\section{Every nonzero element generates a nuclear Fréchet algebra}
+\label{ex:zfrechet}
+
+On page 242 of \cite{ex:zproblem},
+\.{Z}elazko asks in Problem~1 for an
+infinite-dimensional topological algebra
+without proper nonzero closed subalgebras.
+His example has separately continuous
+multiplication. The question there requires
+joint continuity. Read \cite{ex:zread} answered
+this question with incomplete normed algebras,
+dense in Banach algebras with compact
+multiplication. Here we impose completeness
+as well, using a nuclear Fréchet topology. The Banach
+question on page 239 remains separate.
+
+\begin{theorem}\label{ex:zfnuclear}
+There exists an infinite-dimensional commutative
+complex nuclear Fréchet algebra $A$ with topology
+defined by increasing submultiplicative norms
+such that
+\[
+       \overline{\operatorname{span}}\{v^k:k\ge1\}=A
+                         \qquad(0\ne v\in A).
+ \tag{F1}\label{ex:zfall}
+\]
+It is a radical integral domain in the nonunital
+sense. Every nonzero multiplication is injective
+with dense range and has no proper nonzero
+closed invariant linear subspace.
+\end{theorem}
+
+The proof uses the next norm to protect a
+calculation made in the current norm. For
+each fixed norm the next one is always the
+same, even as the degree of the calculation
+increases. Thus one vector can pass arbitrarily
+late tests without any restriction on the rate
+of growth of its sequence of norms.
+
+\subsection{A step with several norms}
+
+Let $R_d=t\mathbb C[t]/(t^{d+1})$ with the
+usual convention of omitting the constant
+term. Give it finitely many increasing norms
+$p_1,\ldots,p_h$ in each of which the
+bilinear norm of multiplication is strictly
+less than one. Fix $1\le r<h$, an integer
+$D>d$ and a tolerance $\xi>0$.
+Write $d'=D(d+1)-1$. Include $R_d$ linearly
+in $R_{d'}$ by keeping the coefficients of
+degrees $1,\ldots,d$ and setting the rest to
+zero. Denote this map by $I$. It need not
+preserve products.
+
+We construct increasing norms $p'_i$ on
+$R_{d'}$, again with product bounds strictly
+less than one, such that $I$ is isometric
+for every pair of corresponding norms and
+\[
+ \begin{split}
+ p'_i((I b)(I c)-I(bc))&\le\xi p_i(b)p_i(c),\\
+ p'_i(z-I P_i z)&\le\xi p'_{i+1}(z)\qquad(i<h).
+ \end{split}
+ \tag{F2}\label{ex:zfstep}
+\]
+The first line holds also for $i=h$. The
+maps $P_i$ are linear left inverses to $I$,
+contractive from $p'_{i+1}$ to $p_{i+1}$.
+For $i=r$ use ordinary coefficient truncation.
+There will be additional freedom at this
+same index $r$.
+
+\paragraph{Above $r$.}
+For $i>r$ use
+\[
+      p'_i(z)=p_i(z_{\le d})+
+             \sum_{d<j\le d'}\alpha_i^{j^2}|z_j|,
+      \qquad z=\sum_j z_j t^j .
+ \tag{F3}\label{ex:zftail}
+\]
+Choose $\alpha_h$ sufficiently small, then
+successively smaller positive parameters down
+to $\alpha_{r+1}$. The contribution to the
+tail of a product of two old vectors is as
+small as desired on their unit balls. With
+at least one tail factor, a surviving product
+in degrees $j,k$ gains a factor at most
+$\alpha_i^{2jk}$ relative to the weighted
+inputs, up to a fixed coefficient comparison
+on the old space. Thus the bilinear bound
+stays strictly below one and the first line
+of \eqref{ex:zfstep} holds. Ratios of successive
+tail weights give the second line for $i>r$
+by truncation. These norms are now fixed.
+In particular all coefficients are bounded
+on any given $p'_{r+1}$ ball independently
+of the remaining choices.
+
+\paragraph{Through $r$.}
+Use the maximal ideal of the ring
+\[
+ \mathbb C[x,y]/\big((x+y)^D-\epsilon y,\ y^{d+1}\big),
+         \qquad t=x+y,\qquad \epsilon>0 .
+ \tag{F4}\label{ex:zfring}
+\]
+It is exactly $R_{d'}$, since $y=t^D/\epsilon$.
+By monic division the basis consists of
+$x^j y^k$ with $0\le j<D$, $0\le k\le d$,
+$j+k>0$. Separate the two axes $x^j,y^j$
+for $1\le j\le d$, called minus and plus.
+Write $U b=b(y)$ for placement on the plus
+axis. For $i\le r$ use the maximum of
+\begin{itemize}
+\item $p_i$ on the plus axis,
+\item $q_i(\sum b_j x^j)=\max_j\beta_i^{j^2}|b_j|$
+on the minus axis,
+\item the maximum absolute coefficient weighted
+by $\lambda_i^{(j+k)^2}$ on all remaining places.
+\end{itemize}
+Choose all $\beta_i$ small enough that the
+old truncated multiplication in $q_i$ has
+norm below $1/2$ and $q_i\le p_i$. Make the
+ratios of consecutive weights arbitrarily
+small by choosing in descending order.
+Do the same for the $\lambda_i$ after fixing
+the $\beta_i$. Finally choose $\epsilon$
+sufficiently small.
+
+Here are the limiting estimates justifying
+these choices. At $\epsilon=0$ every reduction
+of $x^D$ preserves total degree, introduces
+$y$ and lowers the $x$ degree. Since $D>d$,
+no reduced term can land on an old axis.
+Products across the axes and products involving
+a remaining place have only remaining outputs
+or vanish. The strict superadditivity of
+the square makes all errors from independent
+truncated multiplication on the two axes,
+zero elsewhere, tend to zero as $\lambda_i$
+decreases with $\beta_i$ fixed. At fixed weights
+the entries of multiplication are continuous
+in $\epsilon$ by division. Hence the required
+strict product bounds hold. Also $I b=b(x+y)$
+has exactly the two old axis components $b,b$
+and arbitrarily small remaining part on the
+old unit ball. In particular $p'_i(I b)=p_i(b)$.
+For every $d<j\le d'$ we can make
+$p'_i(t^j)$ arbitrarily small, since at
+$\epsilon=0$ there is no old axis component.
+This proves the first line of \eqref{ex:zfstep}
+by expanding the high terms of the product.
+
+For $i<r$ take $P_i$ to be the plus projection.
+The minus and remaining parts of a $p'_{i+1}$
+unit vector are small in $p'_i$ by the weight
+ratios. Those of $I P_i z$ are also small by
+the absolute choices of weights. This proves
+the second line. For $i=r$ require
+$p'_r(t^j)\le\min(\xi,1)\alpha_{r+1}^{j^2}$
+for every $j>d$ through $d'$. This gives the
+same conclusion by raw truncation and also
+$p'_r\le p'_{r+1}$ by the triangle inequality.
+All other orderings are built into the weights.
+
+\subsection{What one step can recover}
+
+Suppose $k\le d$ divides $D$. Fix $M>0$,
+$\theta>0$, a target $b\in R_d$ and a tolerance
+$\eta>0$. We can additionally ensure that for
+every $z$ with
+\[
+ p'_{r+1}(z)\le M,\qquad z_1=\cdots=z_{k-1}=0,
+                    \qquad |z_k|\ge\theta,
+ \tag{F5}\label{ex:zftest}
+\]
+some polynomial $Q$ with zero constant term
+satisfies $p'_r(Q(z)-I b)<\eta$.
+The inputs may include \emph{all} new
+coefficients allowed by \eqref{ex:zftail}.
+
+Indeed put $z=t^k u(t)$, $N=D/k$. Exactly,
+\[
+                  \epsilon^{-1}z^N=y\,u(t)^N .
+ \tag{F6}\label{ex:zfexact}
+\]
+The right side approaches $U(tu(t)^N\bmod
+t^{d+1})$ in $p'_r$ as the table approaches
+the independent axes. In this formula the
+variable inside $U$ is the old one. To see
+the estimate, multiply $y$ successively by
+$t=x+y$ in the two tables. Each multiplication
+costs at most the table error times bounded
+norms, and on the independent axes $y$ kills
+the minus component. The number of terms and
+all coefficients are bounded once the upper
+norms are fixed. The old element $tu(t)^N$
+has nonzero linear term. Solve for the
+polynomial $P$ of degrees one through $d$
+taking this old element to $b$ by triangular
+inversion. Its coefficients stay bounded on
+the compact input set by \eqref{ex:zftest}.
+The same comparison gives
+$P(\epsilon^{-1}z^N)$ arbitrarily close to
+$U b$. Make $p'_r(U b-I b)$ small too.
+This proves the assertion with
+$Q(w)=P(\epsilon^{-1}w^N)$. The estimates
+are made on the right of \eqref{ex:zfexact}
+before any division is charged.
+
+After the step is fixed, finitely many such
+polynomials suffice by compactness and strict
+inequality. The same finite list works if the
+lower coefficients $z_i$, $i<k$, are merely
+sufficiently small in absolute value. Otherwise
+a sequence of failures with lower coefficients
+tending to zero has a limit satisfying
+\eqref{ex:zftest}. This reasoning includes the
+case of an empty test.
+
+
+\subsection{A finite block removes every order restriction}
+
+Fix a level $r$, an integer $M\ge2$, and a
+target polynomial $b$ already in the current
+space $R_e$. Use the same $r$ throughout the
+block. We will cover \emph{all} inputs $v$
+in the final completion satisfying
+\[
+                 p_{r+1}(v)\le M-1,\qquad
+                          p_r(v)> 2/M .
+ \tag{F7}\label{ex:zfball}
+\]
+Here and below an old polynomial retains its
+norm at every further step. Require all step
+tolerances from the beginning of this block
+onward to have sum less than $1/(2M^2)$.
+Choose $a>0$ so that any vector of $R_e$
+with all coefficients of modulus below $a$
+has $p_r$ norm below $1/M$.
+
+Take $e$ steps in the order $k=e,e-1,\ldots,1$.
+At each step use the current old dimension $d$
+and choose $D>d$ divisible by $k$. The target
+is still $b$. Start with $\theta_e=a$. At
+step $k$ perform \eqref{ex:zftest} with
+$\theta=\theta_k$, bound $M$ and tolerance
+$\eta=1/(4M)$. After seeing the finite list
+and its allowance on earlier coefficients,
+choose $\theta_{k-1}>0$ no larger than
+$\theta_k$ and smaller than that allowance,
+if $k>1$. This order avoids assuming a
+uniform lower bound on the first nonzero
+coefficient.
+
+\paragraph{Protecting a finished calculation.}
+After each list is chosen impose a sufficiently
+small upper bound on the sum of all subsequent
+step tolerances so that an error below $1/(4M)$
+in the current $p_r$ becomes an error below
+$1/M$ on passing back from any later input
+of $p_{r+1}$ norm at most $M$ projecting to
+this test. More explicitly, at each subsequent
+step use $P_r$ of \eqref{ex:zfstep} for the
+then current norms, irrespective of which
+index that step targets. For $p'_{r+1}(z)\le M$
+and $c=P_r z$,
+\[
+ p'_r\big(Q(z)-I Q(c)\big)
+       \le \xi\sum_{l\ge1}|Q_l|(2l-1)M^l .
+ \tag{F8}\label{ex:zfcost}
+\]
+Replacing $z$ by $I c$ costs at most
+$l\xi M^l$ at degree $l$ by the second line
+of \eqref{ex:zfstep}. Comparing $(I c)^l$
+to $I(c^l)$ costs at most $(l-1)\xi M^l$
+by the first. All projections used here
+contract the stronger norm. Sum over the
+steps and use the largest cost on the
+finite list. This demands nothing of the
+step that produced the list. All requests
+on future sums can be met together. At step
+$j$ take $\xi_j$ smaller than $2^{-j-1}$
+times the minimum of one and all bounds
+requested up to that point, including the
+current block bound.
+
+Take any polynomial in a later space with
+$p_{r+1}$ norm at most $M$ and $p_r$ norm
+at least $2/M$. Project it back to the
+beginning of the block by these $P_r$.
+By \eqref{ex:zfstep} and the bound on the
+sum of tolerances its $p_r$ norm is greater
+than $1/M$. Some coefficient among the
+first $e$ has modulus at least $a$. Let
+$k$ be the \emph{least} index there with
+modulus at least $\theta_k$. Throughout
+the block the projections for $r$ are raw
+truncations. Thus at the output of step
+$k$ these same coefficients are present,
+the lower ones within its allowance.
+The test applies and \eqref{ex:zfcost}
+transports its conclusion. In particular
+one of the finitely many polynomials in
+the block gives error less than $1/M$
+in $p_r$ at the later input.
+
+\subsection{Completion and nuclearity}
+
+Begin with $R_1$ with its usual norm and
+repeat blocks indefinitely. Use a countable
+dense list of polynomials with rational real
+and imaginary parts as targets, promoting
+each pair of index $r$ and target infinitely
+often, with $M$ increasing to infinity along
+the repetitions. Postpone a pair until the
+target fits, which eventually happens since
+the dimensions increase at each step. Whenever
+more levels are needed, introduce them as
+copies of the last norm on the current space.
+There are only finitely many levels at each
+step. Once introduced, every level is retained.
+
+The increasing union under $I$ is the space
+of polynomials without constant term. Each
+norm on it is well defined by evaluating at
+any sufficiently late stage. Ordinary polynomial
+multiplication is submultiplicative in each
+norm since any fixed product is eventually
+untruncated. Take the simultaneous Hausdorff
+completion $A$. Multiplication extends jointly
+continuously and the first norm is initially
+only a seminorm on this completion. The
+polynomials embed faithfully since the first
+norm is definite on them.
+
+For $v$ as in \eqref{ex:zfball} approximate
+by polynomials. Eventually these have
+$p_{r+1}$ norm at most $M$ and $p_r$ norm
+at least $2/M$. They may all be viewed
+at stages after the block. Pass to a
+subsequence using one member of the finite
+list. By continuity $p_r(Q(v)-b)\le1/M$.
+Every nonzero $v$ has $p_r(v)>0$ for
+all sufficiently large $r$. For each such
+fixed $r$, $p_{r+1}(v)$ is finite and
+\eqref{ex:zfball} holds at all sufficiently
+late repetitions. Hence each target lies
+in the $p_r$ closure of the positive powers'
+linear span. By monotonicity and density
+this proves \eqref{ex:zfall}. The kernel
+of the first seminorm is a proper closed
+ideal, so it must be zero. Thus all the
+seminorms are norms.
+
+For clarity, the topology can be made
+nuclear. Write $d_j,d_{j+1}$ for the
+dimensions just before and after step $j$.
+Impose also
+\[
+            \xi_j\le 2^{-j}(1+d_{j+1})^{-4}.
+ \tag{F9}\label{ex:zfnuc}
+\]
+The dimension is known before the norms
+are chosen. Fix $i$ and write $A_i$ for
+the Banach completion in $p_i$. The canonical
+map $V:A_{i+1}\to A_i$ takes the unit ball
+within $\sum_{k\ge j}\xi_k$ of $R_{d_j}$,
+for every $j$ after both levels appear.
+This follows by successive projections in
+\eqref{ex:zfstep} on polynomials, then by
+density. Choose a projection $B_j$ in $A_i$
+onto $R_{d_j}$ of norm at most $d_j$ by an
+Auerbach basis and Hahn--Banach. Then
+\[
+       \|V-B_j V\|\le(1+d_j)\sum_{k\ge j}\xi_k.
+\]
+The telescoping series of the $B_j V$ is
+nuclear. Indeed an operator of rank $n$
+has nuclear norm at most $n$ times its
+operator norm by the same basis argument,
+and the differences have rank at most
+$d_{j+1}$. The resulting bounds are summable
+by \eqref{ex:zfnuc}. This gives nuclear
+linking maps, the standard defining criterion
+for a nuclear Fréchet space. In particular
+the topology cannot come from a single norm.
+Otherwise the identity on an infinite-dimensional
+Banach space would be compact.
+
+\paragraph{Algebraic consequences.}
+There is no nonzero continuous character
+by \eqref{ex:zfall}, since its kernel would
+be a proper nonzero closed subalgebra.
+Each Banach completion $A_i$ therefore has
+no nonzero character by density and the
+Banach character theorem. Thus every element
+has spectral radius zero at each level.
+The geometric series for the quasi-inverse
+converges in every norm and hence in $A$,
+proving radicality. No nonzero element has
+square zero by \eqref{ex:zfall}. For $v\ne0$
+the closure of $vA$ is therefore a nonzero
+closed ideal and equals $A$. The kernel
+of multiplication by $v$ is similarly zero.
+Every closed linear subspace invariant under
+this multiplication is invariant under all
+multiplications by \eqref{ex:zfall}, hence
+is zero or the whole space. This proves
+Theorem~\ref{ex:zfnuclear}.
+\hfill$\square$
+
+The missing step for a Banach example is
+visible in \eqref{ex:zfstep}. The estimate
+that protects every later input of bounded
+cost uses the next norm, whereas the recovery
+is in the preceding one. Making these the
+same with summable tolerances would already
+make the identity compact.
+
+
+\subsection{What happens in each individual Banach completion}
+
+There is a sharp distinction between generation
+in a space and generation one norm down.
+
+\begin{theorem}[Every nonzero element generates one level down]
+\label{ex:zflinks}
+The Banach completions in Theorem~\ref{ex:zfnuclear}
+can be arranged in a sequence
+\[
+         A_1\ \longleftarrow\ A_2\
+             \longleftarrow\ A_3\ \longleftarrow\ \cdots
+ \tag{F10}\label{ex:zflink}
+\]
+of injective nuclear homomorphisms of dense
+range. For each arrow $V:A_{i+1}\to A_i$,
+\[
+        \overline{\operatorname{span}}\{V(v)^k:k\ge1\}
+                   =A_i\qquad(0\ne v\in A_{i+1}).
+ \tag{F11}\label{ex:zfdrop}
+\]
+Yet each $A_i$ has a nonzero proper closed
+ideal. Every proper closed subalgebra of $A_i$
+meets $V(A_{i+1})$ only at zero. Every nonzero
+closed subalgebra of $A_{i+1}$ has dense image
+in $A_i$.
+\end{theorem}
+
+\begin{proof}
+At the start of step $j$ take $C_j\ge1$
+such that $p_{i+1}\le C_j p_i$ on the old
+space for every pair of levels then present.
+In addition to the earlier conditions require
+$\sum_{k\ge j}\xi_k<1/(4 C_j)$, possible by
+the same rule as before. For a unit vector
+$v$ in $A_{i+1}$ choose a polynomial $w$
+within $1/8$ in that norm. Choose $j$ so
+late that $w$ belongs to $R_{d_j}$. For
+any polynomial $u$ sufficiently close to $v$
+in this norm, project back from a stage
+containing $u$ by the successive $P_i$ in
+\eqref{ex:zfstep}. The result $c$ is within
+$1/4$ of $w$ in $p_{i+1}$ by contractivity
+and the left inverse property. Consequently
+\[
+    p_i(u)\ge p_i(c)-p_{i+1}(u)\sum_{k\ge j}\xi_k
+           \ge \frac{5}{8C_j}-\frac{2}{4C_j}>0 .
+\]
+The bound is independent of $u$. Thus $V$
+is injective. Density follows from polynomials.
+Now apply the finite lists for $r=i$ to
+polynomials approaching $v$ in $A_{i+1}$.
+For each fixed target the bounds in
+\eqref{ex:zfball} hold with strict margins
+for all sufficiently large $M$, using
+$p_i(Vv)>0$. The same finite subsequence
+argument proves \eqref{ex:zfdrop}, with
+rescaling or the same argument for all
+nonzero $v$. The intersection and density
+assertions follow immediately.
+
+We can also make the linear map induced by
+multiplication
+\[
+          A_i\widehat\otimes_\pi A_i\longrightarrow A_i
+\]
+nuclear at every level. Here $\pi$ denotes
+the projective tensor norm. At each step
+use a contractive projection $D_i$ in the
+\emph{same} norm $p_i$, namely the plus
+projection at and below the active level
+and raw truncation above it. Require
+\[
+       p'_i(zw-I((D_i z)(D_i w)))
+                         \le \xi_j p'_i(z)p'_i(w).
+ \tag{F12}\label{ex:zfmul}
+\]
+Above the active level this follows from
+the tail estimates for \eqref{ex:zftail}.
+At and below it, make the bilinear bound
+on the minus axis as small as desired by
+decreasing $\beta_i$. The bound there is
+at most $d\beta_i^2$ by the weight ratios.
+Make $I-U$ small on the old unit ball
+and use the comparison to independent
+axes. These are compatible finite demands
+before fixing $\epsilon$.
+
+Telescoping \eqref{ex:zfmul} on two polynomial
+unit vectors shows that their product lies
+within $\sum_{k\ge j}\xi_k$ of $R_{d_j}$.
+For the projections $B_j$ used after
+\eqref{ex:zfnuc}, applying $1-B_j$ to the
+product therefore costs at most
+$(1+d_j)\sum_{k\ge j}\xi_k$. This bound on
+a bilinear map is also the operator bound
+on the projective tensor product. The same
+finite rank telescoping proves nuclearity.
+
+Finally each nonzero multiplication operator
+is compact. We include the classical Lomonosov
+fixed point argument to show why this excludes
+simplicity here. Suppose the only closed ideals
+were zero and the whole algebra. Then for
+every nonzero $y$, $y A_i$ would be dense,
+since an annihilating element would span
+an ideal. Fix a nonzero multiplication
+operator $K$ and a closed ball $D$ of positive
+radius missing zero with $0\notin\overline{K D}$,
+possible by continuity. For each point of
+the compact set $\overline{K D}$ some
+multiplication takes it into the interior
+of $D$. Take a finite subcover with multipliers
+$w_l$ and a continuous partition of unity
+$\phi_l$ subordinate to it. The compact map
+\[
+              x\longmapsto \sum_l\phi_l(Kx) w_l Kx
+\]
+takes $D$ into itself by convexity. Schauder's
+theorem gives a fixed point. At that point
+the coefficients are scalars, so a single
+multiplication has eigenvalue one. This
+contradicts radicality. The argument applies
+at each level since the product is nonzero
+already on polynomials.
+\end{proof}
+
+In particular a nonzero proper closed ideal
+at one level is dense one level down whenever
+there is a lower level. No such ideal can
+contain a nonzero element coming from the
+next level up. This explains how the closed
+ideals disappear in the simultaneous completion.
+
+\subsection{Prescribing exactly which Banach levels have closed ideals}
+
+One might suspect that generation one level
+down depends on the presence of proper closed
+ideals in the Banach completions. Their
+presence can in fact be prescribed independently
+at every level.
+
+\begin{theorem}[Arbitrary choices of simplicity]
+\label{ex:zfchoice}
+For every set $J$ of positive integers the
+sequence \eqref{ex:zflink} with injective
+nuclear dense homomorphisms and
+\eqref{ex:zfdrop} can be chosen so that
+\[
+  A_i\text{ has no nonzero proper closed ideal}
+                        \quad\Longleftrightarrow\quad i\in J .
+ \tag{F13}\label{ex:zfarbitrary}
+\]
+The simultaneous completion still satisfies
+Theorem~\ref{ex:zfnuclear}. In particular one
+can take \emph{all} the Banach levels to be
+topologically simple radical algebras.
+\end{theorem}
+
+\begin{proof}
+In addition to the primary norm $p_i$ at
+each current level, keep an auxiliary norm
+$u_i\le p_i/2$ in which the product has
+bilinear bound strictly below one. Start with
+half the original norm. When introducing a
+new level copy both norms. Make every $I$
+isometric for the auxiliary norms too.
+
+\paragraph{Extending the auxiliary norms.}
+At the levels above the active index extend
+$u_i$ by \eqref{ex:zftail} with smaller weights
+than for $p_i$, so that $u'_i\le p'_i/2$.
+At and below the active index use the same
+maximum construction as for $p'_i$, with
+$u_i$ on the plus axis, a sufficiently small
+weighted sup norm on the minus axis and
+sufficiently small weights on the remaining
+places. Require the new weights to be at
+most half the corresponding primary weights,
+choosing them before $\epsilon$. The same
+comparison of tables gives the strict
+product bound and isometry. In particular
+all the ordinary steps can still be taken
+as before. In choosing weights, first choose
+the minus norms, then the remaining weights,
+then the common $\epsilon$.
+
+\paragraph{Extra steps between whole blocks.}
+Give each $i\in J$ infinitely many extra
+steps with active index $i$, scheduling only
+finitely many between any two blocks, after
+both $i$ and $i+1$ have appeared. At such
+a step use $u_i$ itself as the minus norm
+in the construction of $p'_i$. Thus
+\[
+ p'_i(z)=\max\{u_i(z^-),p_i(z^+),\|z^0\|\},
+                    \qquad I b=(b,b,K b),
+ \tag{F14}\label{ex:zfpart}
+\]
+where the remaining coordinates are taken
+in their weighted norm and
+$\|K b\|\le p_i(b)/2$. The primary table
+can be made within $\xi_j$ in bilinear norm
+of independent truncated multiplication on
+the axes and zero on the remaining places.
+This needs only a fixed minus norm with
+product bound below one. The auxiliary norm
+is extended as in the preceding paragraph.
+
+All of \eqref{ex:zfstep} still holds. For
+the pair $i,i+1$ the estimate uses only
+smallness of powers above degree $d$ in
+$p'_i$, which holds even with fixed minus
+norm. For the pair $i-1,i$ choose the lower
+minus norm small relative to $u_i$ by finite
+dimensionality. The other pairs are unchanged.
+We do not request recovery of a target at
+this extra step, so there is no need to make
+$p'_i(U b-I b)$ arbitrarily small.
+In particular no extra step interrupts the
+raw truncations within a block. At every
+level other than the chosen $i$ we still
+require \eqref{ex:zfmul}. The estimates for
+nuclearity and injectivity of the links and
+the proof of \eqref{ex:zfdrop} apply verbatim.
+At levels outside $J$ the proof by compact
+multiplication still applies as well.
+
+\paragraph{Simplicity at a chosen level.}
+Fix $i\in J$. In the remainder of the proof
+write $p,u$ for its two norms, adding stage
+indices when necessary. Use at \emph{every}
+step the projection $D$ defined before
+\eqref{ex:zfmul}, plus or raw according to
+the construction at this level. It contracts
+both norms and undoes $I$. Its iterates
+give contractive projections $P_j$ from $A_i$
+to the space just before step $j$, by first
+defining them on polynomials. Write $i_j$
+for the inclusion of that space into $A_i$.
+We have $i_jP_j v\to v$ by polynomial density.
+The compatible $u$ extends to a continuous
+seminorm on $A_i$ and has zero kernel since
+$u(P_j v)\le u(v)$ and the projections
+separate points.
+
+At an extra step $j$ for $i$, if
+$z^-\ne0$ in the new algebra then
+\[
+                      U R_d\subset z R_{d'} .
+ \tag{F15}\label{ex:zfdivide}
+\]
+Indeed $z$ has order at most $d$ in $t$.
+The low terms of the powers of $x=t-t^D/\epsilon$
+are unchanged, and the other slots have order
+greater than $d$. Thus $z$ is a power of $t$
+times a unit and every positive power of
+$y=t^D/\epsilon$ belongs to its principal
+ideal. By compactness choose a bound $H_j\ge1$
+so that for every $p'$ unit ball input $z$
+with $u(z^-)\ge1/j$ and every old unit ball
+target $b$ one can achieve
+\[
+      p'(zh-U b)<1/16,\qquad p'(h)\le H_j .
+\]
+For this, an exact solution works within the
+strict tolerance on a neighborhood of each
+pair, and a finite subcover suffices. Request
+$H_j\sum_{k>j}\xi_k<1/16$ from all future
+steps, after this step is fixed.
+
+To transport $h$ through a later step $k$
+use $W_k=U$ if it is an extra step for $i$
+and $W_k=I$ otherwise. These maps are
+isometric in $p$. For arbitrary $z$ at the
+new stage and $h$ at the old,
+\[
+  p'\big(z W_k h-W_k((D z)h)\big)
+                  \le \xi_k p'(z)p(h).
+ \tag{F16}\label{ex:zftransport}
+\]
+At an extra step for $i$ this follows by
+the independent tables. At all other steps
+it follows from \eqref{ex:zfmul} and $D I=1$.
+Moreover the transported target starting
+at $U b$ stays within $1/2$ of the iterated
+inclusion of the old unit ball vector $b$.
+An $I$ preserves the distance and at a $U$
+the plus discrepancy is inherited while
+both new discrepancies are bounded by $1/2$
+by \eqref{ex:zfpart}.
+
+Fix unit vectors $v,w\in A_i$. At extra steps
+$j$ for $i$ the minus part of $P_{j+1}v$
+has old auxiliary norm tending to $u(v)>0$,
+since $P_{j+1}v-I P_jv$ tends to zero in
+the primary norm. Choose such a late $j$
+that the compact test applies and
+$\|w-i_j P_j w\|<1/16$. Put $b=P_j w$,
+take the indicated $h$ and transport it to
+stage $N>j+1$ as $h_N$. Apply
+\eqref{ex:zftransport} with $z=P_{k+1}v$
+at each intervening step. The resulting
+product $(P_N v)h_N$ differs from the
+transported target by at most
+$1/16+H_j\sum_{j<k<N}\xi_k$.
+Passing from this finite product to the
+product in $A_i$ costs at most
+$H_j\sum_{k\ge N}\xi_k$ by the first line
+of \eqref{ex:zfstep}. Replacing $i_NP_Nv$
+by $v$ costs at most $H_j\|v-i_NP_Nv\|$,
+less than $1/16$ for sufficiently large $N$.
+Thus
+\[
+                    \|w-v i_N h_N\|\le 3/4 .
+\]
+Iteration on rescaled residuals gives
+$\overline{v A_i}=A_i$, proving simplicity
+and completing \eqref{ex:zfarbitrary}.
+\end{proof}
+
+In the all-simple case each nonzero element
+of $A_{i+1}$ can reach all of $A_{i+1}$ with
+an independently chosen multiplier. Its image
+in $A_i$ reaches all of $A_i$ using its own
+powers alone. The Banach question asks for
+the second assertion at the same level.
+
+
+\subsection{A proper subalgebra at the same level}
+
+We can complete the comparison without
+assuming an answer to the Banach question.
+
+\begin{proposition}\label{ex:zfpersist}
+In Theorem~\ref{ex:zfchoice} one can require
+that the nongenerators be dense in every
+$A_i$, even when $J$ contains every index.
+The generators are also dense in every $A_i$.
+\end{proposition}
+
+\begin{proof}
+Density of generators follows from
+\eqref{ex:zfdrop}. We give the construction
+of nongenerators at a fixed level $i$.
+There are three kinds of steps after this
+level appears. At a step above the active
+index in the sense $i>r$, call the step
+strong for $i$. If $i\le r$, call it weak
+for $i$. Among the weak steps distinguish
+the extra steps for $i$ itself. For
+$i\notin J$ there are no such steps.
+
+Write $p_j,u_j$ for the primary and auxiliary
+norms at this level just before step $j$.
+Use the notation $D_j$ of the preceding proof
+for the projection at that step, and put
+\[
+ W_j=I\ \text{at strong steps},\qquad
+ W_j=U\ \text{at weak steps}.
+\]
+Each $W_j$ is isometric for both norms.
+For any polynomial $G$ without constant term
+and old vector $x$,
+\[
+           u_{j+1}(G(W_jx))\ge u_j(G(x)).
+ \tag{F17}\label{ex:zfpreserve}
+\]
+At a weak step $U$ is multiplicative.
+At a strong step raw truncation is a
+multiplicative contraction undoing $I$.
+This direction of the inequality allows
+a sample to pass through an arbitrary
+succession of the two kinds of steps.
+
+We specify harmless further choices. At
+ordinary weak steps, including extra steps
+for other levels, require
+$\|I-U\|_{p_j\to p_{j+1}}\le2^{-j}$.
+At the extra steps for $i$ make the $K$
+in \eqref{ex:zfpart} have norm at most
+$2^{-j}$. Put
+$C_j=\sup_{u_j(x)\le1}p_j(x)$ and
+$R_j=1+2^{j+2}C_j$.
+Require at an extra step for $i$ that
+\[
+   u_{j+1}((b,0,0))\le 2^{-j}u_j(b)/R_j .
+\]
+This is possible by the choice of auxiliary
+minus weights before fixing $\epsilon$.
+Only finitely many levels are present at
+each step, so these choices can be made
+simultaneously.
+
+Fix a polynomial unit vector $x_m$ at a
+late stage $m$ and define vectors recursively
+by $x_{j+1}=W_jx_j$ except at the extra
+steps for $i$. At such a step put
+\[
+       x_{j+1}=U x_j+H_j,\quad H_j=(y_j,0,0),
+                              \qquad u_j(y_j)\le1.
+\]
+Use $y_j=x_j$ unless the step has been
+reserved for an earlier sample. For each
+extra step $j$ for $i$ and each
+$(d_{j+1}+1)$st root of unity $\omega$
+reserve a distinct later extra step $k$
+for $i$ and set
+\[
+          y_k=W_{k-1}\cdots W_{j+1}
+                         (U x_j+R_j\omega H_j).
+ \tag{F18}\label{ex:zfsample}
+\]
+The empty product is the identity. Enumerate
+the finitely many requests for each $j$ in
+increasing order of $j$ and choose successively
+later eligible steps. If there are no extra
+steps for $i$ there are no requests.
+By induction $p_j(x_j)=1$ and the sample
+has auxiliary norm at most
+$\max(1/2,2^{-j})$. Its difference from $x_k$
+in auxiliary norm is at most $4\cdot2^{-j}$:
+transport the initial discrepancy of at most
+$(R_j+1)2^{-j}/R_j$ and add the subsequent
+auxiliary errors, bounded by $\sum_{l>j}2^{-l}$.
+
+These vectors determine $v\in A_i$ arbitrarily
+close to $i_m x_m$ as $m$ increases, uniformly
+in $x_m$. Here are details since the individual
+sample errors need not be summable. The errors
+$e_j=p_{j+1}(x_{j+1}-I x_j)$ tend to zero
+and have supremum at most $4\cdot2^{-m}$,
+since each source step has finitely many
+requests. At strong steps the errors vanish.
+For fixed $n\ge m$, compare $x_j$, $j\ge n$,
+to the iterated inclusion of $x_n$. At strong
+steps the distance is unchanged. At weak
+steps the plus discrepancy is the previous
+distance $a$, the other discrepancies are
+bounded by $a/2+e_j$ by the weight choices
+and \eqref{ex:zfpart}. Thus all distances
+are bounded by $2\sup_{j\ge n}e_j$. This
+proves convergence of $i_j x_j$ to a unit
+vector $v$ with $P_j v=x_j$.
+
+For an arbitrary polynomial $G$ without
+constant term put $Z_j=G(x_j)$ and
+$S=\sup_{j\ge m}p_j(Z_j)$. We have
+$i_j Z_j\to G(v)$ by \eqref{ex:zfstep}
+applied repeatedly to the fixed polynomial,
+since the sum of all errors from stage $j$
+onward tends to zero. In particular $S$
+is finite. At strong steps and ordinary
+weak steps $D_j Z_{j+1}=Z_j$ exactly.
+At an extra step $j$ for $i$ consider the
+vector polynomial
+\[
+                g(\lambda)=G(U x_j+\lambda H_j).
+\]
+Its degree is at most $d_{j+1}$. At the
+sample in \eqref{ex:zfsample},
+\[
+    u_{j+1}(g(R_j\omega))\le u_k(G(y_k))
+                                 \le p_{k+1}(Z_{k+1}) .
+\]
+The first inequality is \eqref{ex:zfpreserve}.
+For the second, the minus projection is
+multiplicative by setting $y=0$ in
+\eqref{ex:zfring} and truncating at the old
+degree, and its norm into $u_k$ is one.
+Fourier inversion bounds the auxiliary norm
+of the coefficient of degree $l$ by
+$S R_j^{-l}$. Taking the plus projection of
+$g(1)-g(0)$ gives
+\[
+        p_j(D_j Z_{j+1}-Z_j)
+                  \le C_j S/(R_j-1)=2^{-j-2}S .
+\]
+Telescoping yields
+$S\le\|G(v)\|+2^{-m-1}S$.
+Consequently $G(v)\mapsto G(x_m)$ extends
+to a nonzero continuous homomorphism from
+the closed algebra generated by $v$ into
+$R_{d_m}$.
+
+If $i\in J$, this alone proves that $v$ is
+a nongenerator by simplicity. For $i\notin J$
+the same conclusion follows because $A_i$
+has dense products. Indeed $t^2$ belongs
+to the simultaneous completion and generates
+there by \eqref{ex:zfall}, hence generates
+in $A_i$. A nonzero homomorphism onto a
+finite-dimensional nilpotent image is
+impossible for an algebra with dense products,
+since the image would equal its square.
+The argument with dense products works for
+all levels. Approximation of polynomial
+unit vectors and rescaling give the desired
+density.
+\end{proof}
+
+Thus a closed subalgebra generated by a
+suitable nonzero vector can be proper at its
+own level, miss the entire next Banach algebra
+except at zero, and be dense in the previous
+one. This holds even with no nonzero proper
+closed ideals at any level.
+

@@ -1,0 +1,197 @@
+\section{Completing in the price of the action}
+\label{ex:siactions}
+
+\begin{proof}[Proof of Theorem~\ref{ex:siai}]
+Use the construction in Sections~\ref{ex:sistep}--\ref{ex:sidirect}
+with two changes. After each doubling allow
+a single-copy step of Lemma~\ref{ex:trproductthm}
+or Lemma~\ref{ex:sitwocosts}, using $h(x)=\log(1+x)$
+and time one. At these steps use
+\[
+     p_{m+1}=\max(p_m,w),\qquad
+     q_{m+1}=\max(q_m,\gamma w)
+\]
+on the old part and the added Hilbert space.
+Take $U_m=J_m$ in the notation for placements
+and take the old projection as the plus map.
+The new product approximates the old product
+extended by zero to within the requested
+$\delta_m$ in both norms. At a doubling the
+same finite proof works with these norms.
+They need no longer be sup norms on scalar
+coordinates. The finite-dimensional norm
+comparisons and all three-slot maximum
+estimates are unchanged.
+
+Use only arrivals by doubling for the separation
+tests \eqref{ex:sicompact}, assigning $\mu_m=1$
+at other arrivals. The first-coordinate argument
+\eqref{ex:sistate} holds along these doublings.
+At single-copy steps \eqref{ex:siloss} has
+zero loss from the first slot and
+\eqref{ex:siprop} follows from the product
+estimate for one copy. Thus the proof of
+density applies. The same conclusion follows
+from the direct proof, using $C_m=1$ at arrivals
+with no test. The algebra $A$ in the first
+norm is again topologically simple with
+generator $a$. It is a $c_0$ sum of finite
+Hilbert spaces up to isomorphism by the
+difference-coordinate proof, since each
+kernel is a finite maximum of Hilbert spaces.
+
+\paragraph{Topological nilpotence.}
+At every completed stage $m$ record
+$l_m=d_m+1$. We need only
+$s_{l_m}(A)\le 2^{-l_m^2}$ along this sequence.
+At stage $m$ the bound for this length is zero
+in both norms. At each step from $j\ge m$
+make $(l_m-1)\delta_j\le 2^{-j-2-l_m^2}$ and,
+if a third norm $r_j$ is used, require
+$s_{l_m}(E_j,r_j)\le2^{-2-l_m^2}$.
+Only finitely many old lengths are involved.
+The induction of Theorem~\ref{ex:siproduct}
+works unchanged also for extensions by zero.
+Submultiplicativity of $s_l$ gives topological
+nilpotence. The same inverse estimate as in
+\eqref{ex:sigrowth} now forbids any bounded
+subsequence of $x_i$ when $vx_i\to v\ne0$.
+
+\paragraph{Selecting the acts.}
+Choose a countable dense list in the union,
+using countable dense lists in the successive
+finite spaces. Schedule every $b$ on this
+list infinitely often after its arrival,
+and include zero infinitely often.
+At step $m\to m+1$ of the single-copy kind
+obtain a length $n\ge m$ and
+\[
+        y=(1+a_{m+1})^n-1,\qquad W=I+M_y .
+\]
+Use target $b$ in its current inclusion.
+In both new norms $W$ on old inputs differs
+from multiplication by $b$, followed by
+inclusion, by less than $2^{-m}$. For fixed
+$b$ these $W$ have a common norm bound in
+both norms. Indeed the old multiplications
+are contractive in both norms for unit inputs,
+so $R=2+p_m(b)$ suffices. For $b=0$ require
+both $W,I-W$ bounded by $1+2^{-m}$ using
+Lemma~\ref{ex:sitwocosts}.
+
+\paragraph{Protecting an operator whose name may be large.}
+At every later stage use the image of $y$ by
+the diagonal inclusions, of unchanged first
+norm $D_y=p_{m+1}(y)$. At step $j\to j+1$
+the operator $M_y$ on the new space differs
+from the temporary multiplication by at most
+$\delta_j D_y$ in each norm. The same is true
+after adding the identity. In the temporary
+product the two old readings of the operator
+suffice on the old slots, except for the
+third norm at a doubling. There take $r_j$
+so small that $r_j(y)\le2^{-j}$ for every
+earlier request. In this norm the two operators
+have bounds $2^{-j}$ and $1+2^{-j}$.
+On the zero-product complement they have
+bounds zero and one. Thus each maximum of
+the two old norm bounds, enlarged to include
+$1+2^{-m}$, increases by at most $\delta_j D_y$.
+Require $D_y\tau_{m+1}\le2^{-m}$ by future
+choices. These bounds pass to the limit on
+the dense union by convergence of the products.
+
+Finally the actual name $(1+a)^n-1$ differs
+from $i_{m+1}y$ in $A$ by at most
+\[
+                \tau_{m+1}\sum_{k=1}^n
+                              \binom nk(k-1)
+\]
+by \eqref{ex:sitail} and $\|a\|=1$.
+Keep this below $2^{-m}$ as well. All
+possibly large factors have become known
+before charging any error against them.
+
+\paragraph{Passage to both completions.}
+For each fixed target $b$, along its selected
+subsequence we have on $A$
+\[
+              (I+M_a)^n\longrightarrow M_b
+                           \quad\text{strongly}.
+ \tag{CI18}\label{ex:siactreturn}
+\]
+For an input in the union use the finite
+return, \eqref{ex:sitail} with the input
+and $y$, and convergence of its finite
+products with $b$. Extend by the common bound.
+In particular along the zero requests both
+operator bounds in \eqref{ex:sidealunit}
+have upper limit at most one.
+
+Put $D=\overline{\{M_x:x\in A\}}^{\|\cdot\|}$
+on $A$. We have
+\[
+                  B M_x=M_{Bx}\qquad (B\in D)
+ \tag{CI19}\label{ex:simodule}
+\]
+by taking operator norm limits. The inclusion
+$j$ is injective by absence of annihilators.
+Any nonzero closed ideal of $D$ contains
+a nonzero $M_{Bx}$ by \eqref{ex:simodule}.
+Its inverse image under $j$ is a nonzero
+closed ideal in $A$. Hence it contains $j(A)$
+and equals $D$. As before, $D$ is radical
+and all nonzero elements generate dense
+principal ideals.
+
+By \eqref{ex:simodule}, strong convergence
+\eqref{ex:siactreturn} gives norm convergence
+after multiplication on the right by any
+$M_x$. Extend to every $B\in D$ by the common
+bounds. This proves \eqref{ex:sidealunit} using
+the zero target. For the lower bounds use the
+approximation on a nonzero $B$ and spectral
+radius one of $(I+M_a)^n$. Dividing $e_i$
+by $\max(1,\|e_i\|)$ gives the claimed
+contractive approximate identity.
+
+On $A$, for any nonzero $v$ the set of $bv$
+on the dense list is dense. On $D$, for
+any nonzero $B$ the set of $M_b B$ on the
+same list is dense. Hence both dense orbit
+assertions follow from the returns. In each
+algebra the map $(v,w)\mapsto yv-xw$
+annihilates every iterate of $(x,y)$ and is
+nonzero for $(x,y)\ne(0,0)$. This proves
+the last assertion.
+\end{proof}
+
+\paragraph{A further constraint on the inverse question.}
+When a commutative Banach algebra with a bounded
+approximate identity acts nondegenerately on
+itself, Cohen's factorization theorem \cite{ex:sicohen} gives
+actual products throughout the algebra. Here the
+approximate identity is in $j(A)$, a proper
+dense ideal since the two costs give inequivalent
+norms. Thus even knowing where all the approximating
+means can be taken does not determine the price
+of a universal return.
+
+For completeness, in the first norm even the
+map from the completed projective tensor product
+\[
+                 A\widehat\otimes_\pi A\to A,
+                        \qquad x\otimes y\mapsto xy
+\]
+fails to be onto. This is the usual factorization
+obstruction for topologically nilpotent algebras.
+Otherwise by the open mapping theorem every $v$
+could be written as $\sum_i x_i y_i$ with
+$\sum_i\|x_i\|\|y_i\|\le C\|v\|$ for a fixed
+$C$. Iterating on one factor gives a series
+of $m$-fold products at total projective cost
+at most $C^{m-1}\|v\|$. This yields
+$1\le C^{m-1}s_m(A)$ for $v\ne0$, which is
+impossible. In particular the algebraic square
+of $A$ is a proper dense ideal. Thus $D$ and
+$A$ differ already as abstract algebras.

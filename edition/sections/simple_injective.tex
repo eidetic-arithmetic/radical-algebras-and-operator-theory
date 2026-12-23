@@ -1,0 +1,114 @@
+\section{Products tested by separate readings}
+\label{ex:siinjective}
+
+For a finite tensor $u=\sum_i x_i\otimes y_i$
+in a normed space $X$ put
+\[
+       \|u\|_\varepsilon=
+        \sup_{\|f\|,\|g\|\le1}\left|\sum_i f(x_i)g(y_i)\right|
+ \tag{CI20}\label{ex:siinjectivenorm}
+\]
+where $f,g\in X^*$. This is the injective
+tensor norm. It prices the whole proposed
+combination by the strongest test that reads
+the two inputs separately. An \emph{injective
+Banach algebra} in the sense used here is
+one for which multiplication extends to the
+completed injective tensor product. See
+\cite[Section~2.1]{ex:silss}.
+
+\begin{theorem}[A bound from separate readings]
+\label{ex:siinjectivethm}
+The construction of Theorems~\ref{ex:simain}
+and \ref{ex:siproduct} can simultaneously give
+\[
+             \left\|\sum_i x_i y_i\right\|
+                       \le \tfrac14\left\|\sum_i
+                             x_i\otimes y_i\right\|_\varepsilon .
+ \tag{CI21}\label{ex:sieps}
+\]
+The same holds for $A$ in Theorem~\ref{ex:siai}.
+\end{theorem}
+\begin{proof}
+For a maximum of norms on separate slots, a
+product acting independently within each slot
+has injective bound at most the maximum of
+the bounds for the slots. Indeed taking either
+projection is contractive and \eqref{ex:siinjectivenorm}
+does not increase under a pair of contractions.
+
+At a doubling, make the third norm's injective
+product bound at most $1/8$. In its weighted
+coordinates every entry of a tensor is bounded
+by its injective norm, and the estimate in
+Lemma~\ref{ex:sithird} applies to their sum in
+each output coordinate. Require the bilinear
+errors in both norms to be at most $\delta_m$
+also on the injective tensor ball. The proof of
+Lemma~\ref{ex:sisep} gives this at once since
+the dimension and the norms were fixed before
+the small parameters. The old product started
+at zero. The upper bound therefore stays below
+$1/8+\sum_m\delta_m<1/4$. Passage to the limit
+follows by applying the bound to each $B_n$
+of Section~\ref{ex:sispace}, using the
+contractive projections.
+
+\paragraph{An estimate independent of the quotient dimension.}
+For the assertion about Theorem~\ref{ex:siai},
+there is also a single-copy step. Its final
+dimension depends on the required accuracy.
+We detail why it too works with the injective
+norm. In Lemma~\ref{ex:trproductthm} increase
+$s$ to $s>k+1$. Then the product estimate
+in \eqref{ex:trconvolution} holds on the
+injective tensor product, with a possibly
+larger $C$. Indeed in normalized coefficient
+coordinates a tensor of injective norm one
+is a matrix whose rows and columns have
+$\ell^2$ norms at most one. For indices
+$\alpha,\beta$ now including the $x$ index,
+put $d_\alpha=(1+\theta|\alpha|)^s$. In the
+product sum at $\alpha+\beta$ the coefficient
+factor has modulus
+\[
+     \frac{d_{\alpha+\beta}}{L d_\alpha d_\beta}
+           \le \frac{2^s}{L}
+                   (d_\alpha^{-1}+d_\beta^{-1}).
+\]
+For the first summand sum the translated
+absolute rows in $\ell^2$ by the triangle
+inequality, and for the second sum the
+translated absolute columns. The result is
+bounded by $2^{s+1}L^{-1}\sum_\alpha d_\alpha^{-1}$.
+This proof also works in the centered variable
+of Lemma~\ref{ex:sitwocosts}.
+
+To transfer the estimate, let $R$ lift from
+the quotient to the perpendicular representative
+in the weighted space. Its norm from either
+enlarged norm to $w$ is bounded independently
+of the quotient dimension, as shown after
+\eqref{ex:trapproxpi}. On this lift,
+$\pi R=P+O(\eta)$ and $\chi R=O(1/L)$ as
+linear maps to fixed finite-dimensional spaces.
+The term $w(zz')$ on the injective ball is
+$O(1/L)$ by the preceding matrix estimate
+applied after $R\otimes R$. For $P(zz')$
+use \eqref{ex:trapproxpi} on this product
+and \eqref{ex:trpieq} on the lifts.
+Each old product is a fixed finite-dimensional
+map of bounded injective norm. Functoriality
+of the injective norm therefore gives the same
+$O(\eta+1/L)$ error on the entire tensor ball.
+The kernel estimate follows by subtraction
+as before. This proves the required strengthened
+error in both norms. Summing the errors completes
+the proof.
+\end{proof}
+
+The examples have bounded multiplication even
+for the smaller of the two tensor norms and
+fail to factor every vector even for the larger
+one. These assertions concern opposite directions
+of the product map.

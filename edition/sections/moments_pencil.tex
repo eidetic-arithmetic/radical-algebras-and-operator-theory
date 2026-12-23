@@ -1,0 +1,82 @@
+\section{The inverse problem for an entire pencil}
+\label{ex:mmpencil}
+
+Fix a transitive quasinilpotent operator $T$
+and a rank-one perturbation $F$ on Hilbert
+space. For each complex $\alpha$, retain the
+nonzero spectrum of $T+\alpha F$ with algebraic
+multiplicities. Ask now for the whole record
+as $\alpha$ varies. A choice at one parameter
+constrains every other parameter.
+
+\begin{theorem}[The full list of spectral records]
+\label{ex:mmrecords}
+The possible records, even requiring $T$
+to be a contraction, are precisely the following.
+Choose a nonpolynomial entire function $g$
+with $g(0)=0$. At $\alpha$ take the reciprocals
+of the zeros of $1+\alpha g$, with their
+multiplicities. Every resulting nonzero
+eigenvalue has geometric multiplicity one.
+The record with all parameters named determines
+$g$ uniquely.
+\end{theorem}
+\begin{proof}
+Take $F=-x\otimes f$. By Theorem~\ref{ex:mmuniv}
+and \eqref{ex:mmdet} it remains only to check
+multiplicities and uniqueness. Write
+$A(\lambda)=(\lambda I-T)^{-1}$ and
+$D(\lambda)=1+\alpha f(A(\lambda)x)$
+for $\lambda\ne0$. Off the perturbed spectrum
+the resolvent difference is
+\[
+     (\lambda I-T-\alpha F)^{-1}-A(\lambda)
+                =-\frac{\alpha}{D(\lambda)}
+                       A(\lambda)x\otimes(f A(\lambda)).
+\]
+Its trace is $D'(\lambda)/D(\lambda)$.
+Integrating with factor $1/(2\pi i)$ on a
+small positively oriented circle about a zero
+gives the order of the zero. The left integral
+is the spectral projection of the perturbed
+operator at that point. It has finite rank by
+the Laurent expansion and its trace gives
+the algebraic multiplicity. The kernel is
+one-dimensional by the same rank-one equation.
+Reciprocation preserves zero orders off zero.
+Finally for $z\ne0$ the occurrence of $1/z$
+at $\alpha$ forces $g(z)=-1/\alpha$. If it
+occurs at no parameter then $g(z)=0$.
+\end{proof}
+
+\begin{corollary}[At a single parameter]
+\label{ex:mmonepencil}
+Any finite or countably infinite multiset
+of nonzero complex numbers, with finite
+multiplicities and only finitely many terms
+outside each disk about zero, is the nonzero
+spectrum with algebraic multiplicities of
+$T+F$ for such a pair. The empty list is
+allowed.
+\end{corollary}
+\begin{proof}
+Use the Weierstrass product theorem for
+the reciprocal list, with the entire product
+normalized to one at zero. For a finite list
+multiply the normalized polynomial by $e^z$,
+also in the empty case. The resulting function
+$D$ is nonpolynomial. Take $g=D-1$.
+\end{proof}
+
+These uses of the rank-one resolvent formula,
+the logarithmic derivative and Weierstrass
+products are classical. What the realization
+theorem adds is freedom to prescribe the
+entire function under transitivity of the
+original operator. For example the scalar
+record of any cyclic input and cyclic reading
+of any injective quasinilpotent operator can
+be duplicated by a transitive operator.
+The original space may have many closed
+invariant subspaces.
+

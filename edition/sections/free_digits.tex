@@ -1,0 +1,164 @@
+\section{Keeping order on two sides}
+\label{ex:frdigits}
+
+We construct the block of
+Proposition~\ref{ex:frstep}. Put
+$R=r_{n+1}$ and choose
+$M=m_{n+1}\ge 2m+n+3$. Write
+$\mathcal A=\mathcal A_{R,M}$.
+Let $\mathcal D_0$ be an auxiliary space of
+dimension at least $\dim\mathcal A+1$, and
+put $G=K\oplus\mathcal D_0$. Project labels
+in $G,G^\vee$ to $K,K^\vee$ when evaluating
+on the old space. The extra labels are
+otherwise independent. Mark one of them
+by $*$, and its dual by the same sign.
+
+\paragraph{Three digits and a word.}
+For a large integer $N>d$ let $D=N^3$.
+Take spaces $Q_-,Q_+$ of arrays with
+positions
+\[
+                (i,j,k),\qquad 0\le i,j,k<N.
+\]
+The entries are in $\mathcal A\otimes G$
+and $\mathcal A\otimes G^\vee$, respectively.
+Thus an individual term is a word $w$ with
+a label $x$ or $f$ at a specified position.
+Define maps $\pi_-,\pi_+$ to $K,K^\vee$
+on these terms, writing $\bar x,\bar f$
+for the projected labels.
+\[
+ \begin{split}
+      \pi_-(i,j,k,w,x)&=t^i t^j 0^k B_w\bar x,\\
+      \pi_+(i,j,k,w,f)&=(t^\vee)^i 0^j(t^\vee)^k B_w^\vee\bar f .
+ \end{split}
+ \tag{F11}\label{ex:frdigitsmap}
+\]
+An exponent zero always gives the identity.
+The upper bounds $N>d$ and $M>m$ make
+the formulas compatible with truncated
+increases of the digits and truncated
+multiplication by a letter. On the first
+space add the letter on the \emph{left}
+of the word. On the second add it on the
+\emph{right}. Denote the operators by
+$L_a^-,R_a^+$ for $a=1,\ldots,R$. In
+particular $\pi_+ R_a^+=B_a^\vee\pi_+$,
+using the reversal in transposing a product.
+
+Give the two spaces the graph norms
+\[
+              \|F\|_\pm^2=\|\pi_\pm F\|^2
+                                      +\eta^2\|F\|_{0,\pm}^2 ,
+ \tag{F12}\label{ex:frnorm}
+\]
+where the second norms make distinct digit
+and word positions orthogonal. Give a unit
+label at such a position length
+$\tau^{i+j+k}$ on the first side and length
+$\tau^{i+j+k}R^{-|w|/2}$ on the second.
+Here $\eta,\tau$ are small positive numbers.
+The first side has a contractive row of
+left multiplications. The second has a
+contractive \emph{column} of right
+multiplications. Indeed the unweighted
+left shifts have orthogonal ranges, and
+each weighted right shift on the function
+part has norm at most $1/\sqrt R$. The old
+row and its transposed column have the same
+bound one. Restrict to the graphs, which are
+invariant under each of the indicated maps
+on the ambient summands.
+
+On
+\[
+                      K^0=Q_-\oplus Q_+^\vee
+\]
+use the row $B_a^0=L_a^-\oplus(R_a^+)^\vee$.
+This is a row contraction, and a polynomial
+in this row acts by its left multiplication
+and the transpose of its right multiplication
+in the respective summands. Words longer
+than $M$ act by zero.
+
+\paragraph{The two isometries.}
+Write $J_\pm$ for placing an old label
+on the empty word at position $(0,0,0)$.
+Then $e_\pm=J_\pm/\sqrt{1+\eta^2}$ are
+isometries. In the ambient graph description
+they differ from inclusion into the first
+summand by at most $2\eta$ for $\eta<1$.
+In particular
+\[
+                  \|\pi_\pm-e_\pm^*\|\le2\eta .
+ \tag{F13}\label{ex:frprojection}
+\]
+Take $E_-=e_-$ and $E_+=(e_+^*)^\vee$
+in their respective summands, identifying
+double duals canonically. The row $B^0$
+differs by $O(\eta)$ in row norm from
+$\mathcal J_E(B)$ plus its own compression
+to the complement of $\operatorname{im}E$.
+Indeed in the ambient description the
+first summands reduce every operator and
+the indicated row has norm at most one.
+Replacing the inclusions by the isometries
+costs $O(\eta)$ on both the input direct
+sum and the output. The two cross terms
+to the complement have the same bound,
+by applying the row and its adjoint. The
+estimate applies also to the transposed
+column by duality.
+
+\paragraph{Incorporating the other digits in the first.}
+Consider first the three ordinary truncated
+digit shifts. Each is the restriction of
+the old operator from \eqref{ex:frdigitsmap}
+together with a shift of norm at most $\tau$
+on the function part. Combining the two
+sides as above, they differ by $O(\eta+\tau)$
+from, respectively,
+\[
+        \mathcal J_E(t),\qquad E(t\oplus0)E^*,
+                                   \qquad E(0\oplus t)E^* .
+ \tag{F14}\label{ex:frthree}
+\]
+The first shift has norm at most
+$\max(\|t\|,\tau)<1$.
+
+Number the positions by $l=i+Nj+N^2 k$.
+On each graph let $S_\pm$ advance by one
+position, paying a factor $\xi>0$ for
+each carry between digits and killing
+overflow. Define $S_0=S_-\oplus S_+^\vee$.
+Then
+\[
+    S_0,\qquad h_1(S_0)=\xi^{-1} S_0^N,\qquad
+             h_2(S_0)=\xi^{-N-1} S_0^{N^2}
+ \tag{F15}\label{ex:frcarries}
+\]
+tend in norm to the three ordinary shifts
+as $\xi\downarrow0$ for fixed $N,\eta,\tau$.
+Indeed $N$ steps advance the middle digit
+with one compulsory carry, and $N^2$ steps
+advance the last digit with $N+1$ compulsory
+carries. Any remaining carry vanishes in
+the limit. The same formulas hold transposed.
+
+Thus the estimates needed in the first
+assertion for $S_0,B^0$ and the placement
+in the second assertion are available
+with arbitrarily small errors. For placement
+represent $A_\pm$ by polynomials $p_\pm(t)$
+of degree below $d$ and zero constant term.
+Their coefficients are uniformly bounded
+since $t$ has nilpotence index $d$ by
+\eqref{ex:frfaithful}. Use
+$p_-(h_1(S_0))+p_+(h_2(S_0))$. Its error
+is uniformly small by \eqref{ex:frthree}
+and \eqref{ex:frcarries}. Normalizing down
+to a contraction at most doubles the error.
+We keep room for a final arbitrarily small
+perturbation of $S_0$ at fixed $\xi$.
+

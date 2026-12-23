@@ -1,0 +1,206 @@
+\section{Keeping every forbidden rank out of the limit}
+\label{ex:oplimit}
+
+For sufficiency in Theorem~\ref{ex:opmain}
+we must allow countably many stages of a
+construction which can introduce new sorts
+and new equations. Also, the least nonzero
+separation we achieve on one finite stage may
+be arbitrarily small. Simply giving a dense
+sequence of successful tests does not settle
+the assertion for all lists.
+
+\subsection{Finite separation}
+
+Number the stages $n\ge1$. Exhaust the sorts
+by finite sets, and list all nonzero members
+of $M$, introducing at most finitely many at
+each stage, once their sorts have appeared.
+Start with the zero algebra, using the rule
+after \eqref{ex:opstable} for the first demands.
+Give each new sort at least one dimension.
+
+At stage $n$ consider the compact set $\mathcal K_n$
+of tuples $Z$ on the current spaces for which
+\[
+     \|Z\|_1\le2,\quad (\operatorname{rank}Z_i)_i\notin M,
+     \quad\text{each positive singular value is at least }1/n .
+ \tag{JO10}\label{ex:opcompact}
+\]
+The rank vector is extended by zeros on inactive
+sorts. Compactness holds because only finitely
+many rank patterns can occur here and the
+specified gap makes each pattern closed.
+By \eqref{ex:oprankblocks} none of these
+tuples belongs to $D_n$. Hence for some
+$0<\mu_n\le1$, for each $Z\in\mathcal K_n$
+some contraction $T\in D_n^\perp$ satisfies
+\[
+                 \operatorname{Re}\langle T,Z\rangle_{\rm tr}
+                           \ge\mu_n .
+\]
+Indeed the maximum on the compact unit ball
+is positive and continuous in $Z$. Take
+$\mu_n=1$ if the test set is empty.
+
+Apply Lemma~\ref{ex:opstep} from $n$ to $n+1$
+with
+\[
+                 \epsilon_n\le\mu_n/32,\qquad
+                 \delta_n\le 2^{-n-6}\min_{j\le n}\mu_j .
+\]
+For that step put $V^\pm=\sqrt2\,P_\pm$.
+If $Z'$ on the new spaces has $\|Z'\|_1\le2$
+and
+\[
+                         V^- Z'(V^+)^*\in\mathcal K_n ,
+ \tag{JO11}\label{ex:optestcross}
+\]
+then some contraction $A\in E_{n+1}$ gives
+\[
+                 \operatorname{Re}\langle A,Z'\rangle_{\rm tr}
+                         \ge\mu_n/4 .
+ \tag{JO12}\label{ex:opreach}
+\]
+In fact the ideal cross block in the lemma
+gives at least $\mu_n/2$ by cyclicity of trace.
+The error costs at most $2\epsilon_n$, and
+division by $1+\epsilon_n$ suffices to
+restore contractivity.
+
+\subsection{Keeping both copies available}
+
+For clarity, every transition has its own
+$V^\pm$, indexed below by its arrival stage.
+Both are left inverses of the isometric
+embedding. Also
+\[
+                \tfrac12\bigl(\|V^- v\|^2+\|V^+v\|^2\bigr)
+                         \le\|v\|^2 .
+\]
+For $N\ge k$ use all $2^{N-k}$ composites
+$V_s=V_{k+1}^{s_{k+1}}\cdots V_N^{s_N}$
+with the uniform average $\mathbb E_s$.
+Then
+\[
+ \begin{split}
+       \mathbb E_s\|V_s v\|^2&\le\|v\|^2 ,\\
+       \mathbb E_s\|V_s Z V_s^*\|_1&\le\|Z\|_1 .
+ \end{split}
+ \tag{JO13}\label{ex:opaveraging}
+\]
+The second inequality follows from the first
+by singular value decomposition, Cauchy--Schwarz
+on each pair of vectors and summation over
+the sorts.
+
+For arbitrary contractions $A_s\in E_k$
+there is a contraction in $E_N$ within
+$\sum_{j=k}^{N-1}\delta_j$ of
+\[
+                        \mathbb E_s V_s^* A_s V_s .
+ \tag{JO14}\label{ex:opmerge}
+\]
+Induct on $N-k$, grouping by the last sign.
+The two earlier averages are placed on the
+two old slots, since $\frac12(V^\pm)^* A V^\pm
+=P_\pm^* A P_\pm$. The error for this direct
+sum is the larger of the two earlier errors.
+The first estimate in Lemma~\ref{ex:opstep}
+adds at most $\delta_{N-1}$.
+
+\subsection{The infinite algebra}
+
+Complete each increasing union of spaces
+using the isometric embeddings. Every sort
+becomes a separable infinite-dimensional
+Hilbert space by doubling. By the equal
+diagonal embeddings each member of $E_k$
+acts consistently at every later stage with
+unchanged norm and so gives a bounded family
+on the completed spaces. Write $E_\infty$
+for the union of these algebras. Every finite
+subset is contained in a finite-dimensional
+nilpotent algebra.
+
+For each demand let $R_\ell^\infty,S_\ell^\infty$
+be the respective closed unions. They are
+orthogonal and \eqref{ex:opstable} holds on
+them for $E_\infty$ and its weakly closed
+unital hull. Indeed one first applies an
+operator and tests it at any common later
+stage, then passes to closure. Consequently
+every prescribed rank vector occurs in the
+annihilator of that hull, using the original
+independent lists for its two lines. This
+also follows when several sorts are introduced
+late, since there are always common later stages.
+The zero vector of ranks is automatic.
+
+\begin{proof}[Exclusion of all other ranks]
+Suppose $Z$ is a tuple of finite-rank operators
+of finite support in the limit, with ranks
+outside $M$. Normalize $\|Z\|_1=1$ and let
+$\sigma>0$ be the least positive singular
+value over the nonzero entries. Write $Z_j$
+for the two-sided compression to level $j$,
+also viewed by extension by zero on later
+spaces. Then $\|Z-Z_j\|_1\to0$, by rank-one
+decomposition. Choose
+$0<\xi<\min(1/8,\sigma/8)$ and fix $n$ so
+large that every sort in the support is present,
+$1/n<\sigma/2$ and $\|Z-Z_n\|_1<\xi/4$.
+
+Take $N\ge n+1$ and use the branches down
+to $k=n+1$. For $Z_s=V_s Z_N V_s^*$,
+\[
+           \mathbb E_s\|Z_s-Z_n\|_1
+             \le\|Z_N-Z_n\|_1<\xi/4 ,
+\]
+since each branch fixes the embedded $n$th
+space and \eqref{ex:opaveraging} applies to
+the difference. Thus at least half the branches
+satisfy $\|Z_s-Z_n\|_1\le\xi$. On them
+$\|Z_s\|_1\le2$ and the cross extraction
+$V^-_{n+1} Z_s(V^+_{n+1})^*$ differs from $Z_n$
+by at most $2\xi$ in trace norm. Viewed on
+the full spaces it is within $3\xi$ of $Z$.
+It cannot increase any of the original ranks,
+since it is a two-sided compression of $Z$
+by possibly different maps. Nor can it lose a
+positive singular value, by the singular value
+perturbation bound in operator norm. Its positive
+singular values are at least $\sigma/2$.
+This is precisely \eqref{ex:optestcross}.
+
+Use \eqref{ex:opreach} independently on the
+good branches and zero elsewhere. Pairing
+\eqref{ex:opmerge} with $Z_N$ gives real
+part at least $\mu_n/8$. Its replacement by
+a contraction of $E_N$ loses at most
+$\sum_{j\ge n+1}\delta_j\le\mu_n/64$.
+Extend that contraction to $E_\infty$ and
+pair with $Z$ itself. The further loss is at
+most $\|Z-Z_N\|_1$, which tends to zero
+while $n$ is fixed. Hence some member of
+$E_\infty$ detects $Z$.
+\end{proof}
+
+The union and its weakly closed unital hull
+therefore have exactly the required rank
+record. The hull can be taken as the weak
+closure of $E_\infty+\mathbb C1$, since
+multiplication is separately continuous.
+The one-place tests give transitivity. Together
+with Proposition~\ref{ex:opadd} this proves
+Theorem~\ref{ex:opmain}.
+
+In the limit argument the accuracy $\xi$
+needed to choose the first stage used only
+the positive singular values of the proposed
+test. The much smaller accuracy needed to
+keep a successful distinction was paid at
+the \emph{second} choice of stage. Requiring
+these two choices to coincide would leave
+a gap in the argument.
+

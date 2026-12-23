@@ -1,0 +1,346 @@
+\section{What interpolation obstructs, independently of the coordinates}
+\label{ex:qobstruction}
+
+The conclusion of Section~\ref{ex:zinterpolate} is stronger
+than failure of one recovery schedule. It makes finite
+algebraic readings continuous on an entire closed
+subalgebra. We first check the strengthened estimates,
+then isolate the implication which a different construction
+must avoid.
+
+\paragraph{Source and scope of the check.}
+The argument (Z15)--(Z18) was checked at
+\href{https://github.com/Jason1649/Math/commit/9647d3b9fd1ca71b3f8c64a0816cba6b4fd90996}{commit
+\texttt{9647d3b9}} against the norm, division and coefficient
+estimates in Sections~\ref{ex:sistep}--\ref{ex:sidirect}.
+The relevant argument is unchanged in the manuscript
+snapshot
+\href{https://github.com/Jason1649/Math/commit/9df0c2e313bcf1f22f52df0096698449b19f2dd3}{\texttt{9df0c2e3}},
+which also contains Sections~\ref{ex:zvariables}
+and~\ref{ex:zfrechet}. The check below is a proof check,
+not a new Lean verification. It uses the stated third-norm
+product bound from Theorem~\ref{ex:zlinear}; it does not
+impose an additional smallness hypothesis.
+
+\subsection{The four estimates}
+
+For a primary unit vector supported on the minus slot
+of $E_i$, the functional reading the original coordinate
+along the plus projections has primary dual norm one,
+secondary dual norm two, and restriction of primary dual
+norm one on $U_{i-1}E_{i-1}$. Both compact-test thresholds
+in \eqref{ex:sicompact} hold. Since $q_i(h)\le1/2$ on
+the primary unit ball and multiplication has secondary
+bilinear norm at most one,
+\[
+ \mu_i\le\max_{p_i(h)\le1}|f(zh)|
+     \le\max_{p_i(h)\le1}2q_i(z)q_i(h)\le q_i(z).
+\]
+The minus-slot comparison constant is therefore at most
+$\mu_i^{-1}$.
+The maximum norm in \eqref{ex:sinorm} retains the old
+comparison constant on the plus slot and gives two
+on the extra slot. This proves
+\[
+ C_j\le\max\bigl(2,\max_{2\le i\le j}\mu_i^{-1}\bigr),
+ \qquad
+ \delta_jC_j\le2^{-j-5},\qquad
+ \delta_jL_j\le2^{-j-6}.
+ \tag{QI1}\label{ex:qicompare}
+\]
+
+The small third norm is required only on a true plus
+slot. Every vector on that slot has order at least
+$d_{j-1}+1$ in $a_j$ in either ring presentation.
+For $d_{j-1}\ge4$, the third-norm product bound therefore
+gives $r_j(a_j^\ell)\le\delta_j^{\ell-1}\le\delta_j^4$
+for every power which occurs. The coefficient estimate
+for $L_j$ yields
+\[
+ r_j(b)\le\delta_j^4L_jp_j(b)
+       \le\delta_j^4L_jC_jq_j(b).
+\]
+To check the numerical budget explicitly, put
+$R_j=1+2^{j+2}C_j$. Then
+$\delta_jR_j\le\delta_j+1/8<1$, and hence
+\[
+ R_j\delta_j^4L_jC_j
+ =(\delta_jL_j)(\delta_jC_j)\delta_j(\delta_jR_j)
+ \le2^{-2j-11}\le2^{-j-1}.
+ \tag{QI2}\label{ex:qiplusbudget}
+\]
+This proves the plus-slot estimate used in the
+strengthened argument. Applying its fourth power
+of $\delta_j$ to an arbitrary vector would be invalid.
+
+The delayed start is also necessary. For fixed $m$ let
+$\alpha_j=\|J_{m:j}\|_{p_m\to r_j}$. Splitting the last
+inclusion into plus and minus parts gives, once the
+preceding estimate applies,
+\[
+ \alpha_j\le\gamma\alpha_{j-1}
+                  +\gamma\,2^{-j-1}/R_j .
+\]
+Thus $\alpha_j\to0$, and the stipulated choice
+$\alpha_{s-1}\le2^{-m}$ is available without changing
+the earlier inclusions. At a reserved sample
+\eqref{ex:zsample}, the condition $k\ge j+2$ puts its
+image on a true plus slot. Its secondary norm is at
+most $\max(\gamma,2^{-j})$, so \eqref{ex:qiplusbudget}
+supplies the third-norm bound. Each fixed source stage
+has only finitely many samples. The source index
+therefore tends to infinity along the reserved steps,
+and the discrepancy from the diagonal inclusion tends
+to zero. At unreserved steps the added linear
+coefficient has the stipulated arbitrarily small norm.
+The difference-coordinate description of
+Section~\ref{ex:sispace} then gives the isometry $L$ and
+the bound
+$\|L-i_m\|\le2^{2-m}/(1-\gamma)$.
+Retaining the initial inclusions is what subsequently
+recovers $T_mL=1$.
+
+For a fixed polynomial $F$, convergence of the temporary
+products first gives $i_jZ_j\to Z$, and thus
+$S=\sup_{j\ge s}p_j(Z_j)<\infty$. This precedes every
+estimate meant to be uniform in $F$. Nilpotence bounds
+the degree of $G(\lambda)$ by $d_{j+1}$, regardless of
+the degree of $F$. The exact multiplicativity of $U$
+and of the minus projection $M$ gives the exact sample
+identity in the proof of \eqref{ex:zsample}. Fourier
+inversion at the $d_{j+1}+1$ roots of unity gives the
+coefficient bound $S R_j^{-\ell}$ in the secondary
+norm. Taking the plus projection uses $C_j$, not the
+new comparison constant $C_{j+1}$, and proves (Z17).
+
+Finally set $\varepsilon_n=2^{-n-1}$ and
+$K_s=(1-\varepsilon_s)^{-1}$. Telescoping and absorption
+give the explicit bounds
+\[
+ S\le K_s\|Z\|,\qquad
+ \|T_n\|\le K_s,\qquad
+ \|T_n-P_n|_B\|\le K_s\varepsilon_n
+                        \quad(n\ge s).
+ \tag{QI3}\label{ex:qiauditbounds}
+\]
+They prove that polynomial relations descend, that the
+finite evaluations are continuous, and that their
+extensions separate points. The minus projections
+recover the earlier maps. The recurring first-order
+coefficients give the compatible formal-series readings
+on each $[v]$, exactly as claimed in
+Theorem~\ref{ex:znegative}. The strengthened obstruction
+therefore survives the independent check under its
+stated hypotheses.
+
+\subsection{An observation theorem without the particular tower}
+
+Write $A^2$ for the linear span of products of two
+elements. The following argument separates the analytic
+obstruction from the presentation of the finite rings.
+
+\begin{theorem}[Summably stable polynomial observations]
+\label{ex:qobservation}
+Let $A$ be a Banach algebra and let $\mathcal P$ be a
+nonunital commutative polynomial algebra, with each
+polynomial involving finitely many variables. Suppose
+there are homomorphisms
+\[
+ \rho:\mathcal P\to A,\qquad
+ \rho_n:\mathcal P\to E_n\quad(n\ge s),
+\]
+where the $E_n$ are finite-dimensional normed algebras.
+Let $B=\overline{\rho(\mathcal P)}$.
+Suppose there are linear isometries $i_n:E_n\to A$,
+contractions $P_n:A\to E_n$ and
+$\pi_n:E_{n+1}\to E_n$ such that
+\[
+ P_n i_j=\pi_n\cdots\pi_{j-1}\quad(j>n),\qquad
+ P_n i_n=1,\qquad i_nP_nx\longrightarrow x.
+\]
+Assume also that $i_n\rho_n(F)\to\rho(F)$ for every $F$.
+Put $S(F)=\sup_{j\ge s}\|\rho_j(F)\|$, which is finite
+by this convergence. If nonnegative numbers $\eta_n$
+satisfy
+\[
+ \|\pi_n\rho_{n+1}(F)-\rho_n(F)\|
+       \le\eta_nS(F),\qquad
+ \varepsilon_s:=\sum_{n\ge s}\eta_n<1,
+ \tag{QI4}\label{ex:qistability}
+\]
+then $\rho_n$ factors through $\rho$ and extends to a
+continuous homomorphism $T_n:B\to E_n$. With
+$\varepsilon_n=\sum_{j\ge n}\eta_j$,
+\[
+ \|T_n\|\le(1-\varepsilon_s)^{-1},\qquad
+ \|T_n-P_n|_B\|
+       \le\frac{\varepsilon_n}{1-\varepsilon_s}.
+ \tag{QI5}\label{ex:qiobservations}
+\]
+These homomorphisms separate points.
+
+If $\overline{A^2}=A$, some $\rho_n$ is nonzero, and
+the $E_n$ are nilpotent, then $B\ne A$. The same
+conclusion holds for arbitrary finite-dimensional
+$E_n$ when $A$ is commutative and radical.
+\end{theorem}
+
+\begin{proof}
+Telescope \eqref{ex:qistability} through the contractions
+and pass to the limit using $i_j\rho_j(F)\to\rho(F)$.
+This gives
+\[
+ \|P_n\rho(F)-\rho_n(F)\|\le\varepsilon_nS(F).
+\]
+Taking the supremum gives
+$S(F)\le\|\rho(F)\|+\varepsilon_sS(F)$.
+Absorption proves both that $\rho(F)=0$ forces
+$\rho_n(F)=0$ and that the factored maps have the
+bounds in \eqref{ex:qiobservations}. Complete them on
+$B$. Multiplicativity passes to the limit because the
+products in $B$ and $E_n$ are continuous.
+If every $T_nb$ vanishes, the second bound and
+$i_nP_nb\to b$ force $b=0$.
+
+If $B=A$, a nonzero finite image $N=T_n(A)$ satisfies
+$N=N^2$: approximate elements of $A$ by sums of products,
+and use that the linear subspace $N^2$ of the
+finite-dimensional space $N$ is closed.
+A nilpotent algebra with $N=N^2$ is zero, by iteration,
+a contradiction. If $A$ is commutative radical, each
+element of $N$ is nilpotent, by the spectral radius
+formula and continuity of $T_n$. A finite-dimensional
+commutative algebra consisting of nilpotent elements
+is nilpotent: choose a basis, choose an annihilating
+power for each basis element, and expand a sufficiently
+long product. This proves the final assertion.
+\end{proof}
+
+\begin{corollary}[The obstruction inside every smaller subalgebra]
+\label{ex:qihereditary}
+Under the nilpotence conclusion of
+Theorem~\ref{ex:qobservation}, every nonzero closed
+subalgebra $C\subset B$ has a nonzero continuous
+linear functional annihilating $C^2$. In particular
+$\overline{C^2}\ne C$. If the ambient algebra is a
+radical integral domain, $C$ has a nonzero proper
+closed ideal of codimension one.
+\end{corollary}
+
+\begin{proof}
+Some $T_n|_C$ is nonzero by separation. Its image $N$
+is a nonzero finite-dimensional nilpotent algebra, so
+$N/N^2\ne0$. A nonzero linear functional on this
+quotient, composed with $T_n|_C$, has the required
+property. Its kernel is an ideal of codimension one.
+In a radical integral domain, the positive powers of
+any nonzero element are linearly independent: factor
+a hypothetical relation as $z^ku(z)$ with $u(0)\ne0$
+and use invertibility of $u$ in the unitization.
+Thus $C$ is infinite-dimensional and this kernel
+is nonzero.
+\end{proof}
+
+The properness argument needs dense products, which
+the successful ideal machinery already supplies.
+It does not need an estimate on an inverse multiplier.
+Its hereditary conclusion is stronger than the
+existence of one nongenerator: every nonzero closed
+subalgebra inside the sampled $B$ loses the ambient
+density of products.
+
+\begin{lemma}[The interpolation budget]
+\label{ex:qifourier}
+In the notation of Theorem~\ref{ex:qobservation},
+suppose $\pi_nU_n=1$ and for each $F$ there is an
+$E_{n+1}$-valued polynomial $G_{n,F}$ of degree at most
+$d_n$ such that
+\[
+ G_{n,F}(0)=U_n\rho_n(F),\qquad
+ G_{n,F}(1)=\rho_{n+1}(F).
+\]
+Let $q_{n+1}$ be a norm satisfying
+$\|\pi_nz\|\le C_nq_{n+1}(z)$.
+If $R_n>1$ and, at all $(d_n+1)$st roots of unity,
+\[
+ q_{n+1}\bigl(G_{n,F}(R_n\omega)\bigr)
+                                      \le H_nS(F),
+\]
+then \eqref{ex:qistability} holds with
+\[
+                 \eta_n=\frac{C_nH_n}{R_n-1}.
+ \tag{QI6}\label{ex:qiinterpolation}
+\]
+\end{lemma}
+
+\begin{proof}
+Writing $G_{n,F}(\lambda)=\sum_{\ell=0}^{d_n}g_\ell
+\lambda^\ell$, the finite Fourier formula gives
+$q_{n+1}(g_\ell)\le H_nS(F)R_n^{-\ell}$.
+Apply $\pi_n$ to $G_{n,F}(1)-G_{n,F}(0)$ and sum the
+geometric series over $\ell\ge1$.
+\end{proof}
+
+For (Z15)--(Z18), $H_n=1$ and
+$\eta_n=2^{-n-2}$. What matters is bounded degree of
+the path in the sampling parameter, not bounded degree
+of the polynomial being tested. Even this path bound
+does not require the whole model algebra to be
+nilpotent: in a commutative model it suffices that the
+perturbations belong to an ideal whose sufficiently
+long products vanish. A different finite presentation
+alone therefore does not remove the obstruction.
+Conversely, small bilinear defects alone do not imply
+\eqref{ex:qistability}; controlling every polynomial
+with the same relative budget is a separate demand.
+
+\subsection{What a generator must do to every finite reading}
+
+\begin{classical}[Dense tails and prescribed Taylor data]
+\label{ex:qijets}
+Let $A\ne0$ be a commutative radical Banach algebra
+with $\overline{A^2}=A$, and suppose $[v]=A$.
+For every $N\ge1$, every $a\in A$, every prescribed
+$c_1,\ldots,c_N\in\mathbb C$ and every $\epsilon>0$,
+there is a polynomial $p$ without constant term with
+\[
+ p(z)\equiv\sum_{j=1}^{N}c_jz^j\pmod{z^{N+1}},
+             \qquad \|p(v)-a\|<\epsilon.
+ \tag{QI7}\label{ex:qijetdensity}
+\]
+Equivalently, the graph of the algebraic map
+$p(v)\mapsto p(z)\bmod z^{N+1}$ is dense in
+$A\times R_N$. Its graph in
+$A\times z\mathbb C[[z]]$, with the coefficientwise
+topology in the second factor, is dense as well.
+\end{classical}
+
+\begin{proof}
+Density of $A^2$ and continuity of multiplication
+give $\overline{A^k}=A$ for every $k$. Approximate
+each factor by a positive polynomial in $v$.
+Consequently
+\[
+       \overline{\operatorname{span}}\{v^j:j\ge k\}=A.
+\]
+Subtract the prescribed polynomial from $a$, approximate
+the remainder using degrees at least $N+1$, and add it
+back. This proves \eqref{ex:qijetdensity}.
+The polynomial readings are algebraically well defined:
+a nonzero relation would, by radicality, force a power
+of $v$ to vanish, making $A$ a finite-dimensional
+nilpotent algebra with dense products, which is
+impossible. Finite coefficient neighbourhoods give
+the final graph-density assertion.
+\end{proof}
+
+Thus every finite Taylor record of a generator can
+occur in polynomials whose ambient norm is arbitrarily
+small. The interpolation theorem makes precisely such
+records continuous on the bad subalgebras. A successful
+new construction has to prevent this continuity for
+every nonzero input. This necessary condition is not
+sufficient for Q13: within a proper $[v]$, dense
+products could already erase finite Taylor records
+without making $[v]$ equal to the ambient algebra.
+

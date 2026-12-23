@@ -1,0 +1,95 @@
+\section{Computing the parts of one system}
+\label{ex:opcheckcopy}
+
+The calculator \texttt{tools/operator\_choices.py}
+works over the rationals on one sort. In
+addition to the two linear systems
+\eqref{ex:opendo} and \eqref{ex:opcentroid},
+it needs only one scalar matrix to count
+the parts over $\mathbb C$. In a basis
+$(P_i,Q_i)$ of $\mathcal Z(L)$ use
+\[
+                         B_{ij}=\operatorname{tr}(P_i P_j).
+ \tag{JO73}\label{ex:opcentroidtrace}
+\]
+Then $\operatorname{rank}B$ is exactly the
+number of nonzero indecomposable summands,
+and the kernel gives the nilpotent radical
+in this basis. These are classical facts
+about the trace pairing of a faithful
+representation of a finite-dimensional
+commutative algebra in characteristic zero.
+Here is a direct verification.
+
+Split the specification by idempotents until
+none of the pieces splits further. The centroid
+is the product of their centroids. Indeed
+every member commutes with the splitting
+idempotents and arbitrary members on the
+parts can be used independently. On each
+part a member has just one eigenvalue by
+polynomial spectral projection. This scalar
+is a character, as one sees also by simultaneous
+triangularization. The trace pairing adds
+the products of the characters weighted by
+the positive input dimensions of the parts.
+The characters are independent by the
+projections onto the parts. A member in
+all the kernels is nilpotent on each part,
+proving the assertions. The rational rank
+is unchanged on extending scalars. For example
+the span of the two-by-two identity and a
+quarter turn has two parts over $\mathbb C$,
+though the projections are not rational.
+
+For one part the calculator returns a longest
+nonzero product of radical basis members,
+the identity if there are none. It carries
+a basis of the span of \emph{all} products
+of a given length to the next length, retaining
+actual products at pivot positions. A greedy
+choice of one nonzero product can stop too
+early. In the algebra of polynomials in a
+nilpotent Jordan block of size $d$ the first
+choice could already be its $(d-1)$st power.
+
+\subsection{Separate checks}
+
+For a space spanned by matrix units, make
+a bipartite graph with the row and column
+positions as vertices and the chosen entries
+as edges. Reduction excludes isolated vertices.
+The first centroid equation on each matrix
+unit forces both matrices to be diagonal
+with the two entries at the ends of every
+edge equal. Conversely any such scalars
+work. Thus the components count the parts.
+The independent comparison in
+\texttt{checks/operator\_choices.py} gives
+\[
+\begin{array}{c|rrr}
+   \text{parts}&1&2&3\\ \hline
+   \text{systems}&253&68&6
+\end{array}
+\]
+over all positive rectangular sizes through
+three by three. It also checks radical powers
+through two copies of a four-dimensional
+Jordan block.
+
+The tree calculation uses all 81 words of
+length four on three letters. The check
+compares 9,801 prefix readings with direct
+substring tests, contracts the traces for
+405 matching and 1,215 nonmatching pairs
+with depth specified, and tests a signed sum.
+All 121 node vectors pass their copying
+equations and fail the test for a further
+letter. An independent matrix calculation
+also checks the adjoint orientation in
+\eqref{ex:opputback} on two nonorthogonal
+codes with different test vectors.
+These finite computations test identities
+in the proof. The assertions about completion
+still use the infinite estimates.
+

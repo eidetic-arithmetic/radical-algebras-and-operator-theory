@@ -1,0 +1,274 @@
+\section{Fitting a proposed configuration at one stage}
+\label{ex:opfit}
+
+At a \emph{fixed} stage $n$, the Hilbert
+space is already infinite dimensional.
+To control all proposed answers we have to
+replace the compactness used in
+\eqref{ex:opbadlists}.
+
+For a list $Q$ of $k$ unit forms let
+$\gamma(Q)$ be the least absolute value of
+a $t$-row minor of its coefficient matrix.
+For $\gamma(Q)>0$ let $\omega(Q)$ be its
+ordered normalization in $\Omega$. Write
+$[P]$ for the finite orbit of $P\in\Omega$.
+Use Euclidean distance to this orbit.
+
+\begin{proposition}[The alternative at one stage]
+\label{ex:opfitprop}
+Fix $n$ and a compact subset $F\subseteq\Omega$.
+Test either a configuration $P\in F$ using
+the continuous unit representatives, or the
+single scalar matrix of rank one. Write its
+diagonal pencil as $\operatorname{diag}(p_i(z))$,
+with a single variable and a single form
+$p_1(z)=z$ for the scalar test. Use injections
+$A,H$ with all singular values in $[1/n,n]$,
+giving
+\[
+                Z(z)=A\operatorname{diag}(p_i(z))H^*
+                          \quad\text{on } K_n .
+ \tag{JO51}\label{ex:oppenciltest}
+\]
+There exists $\theta_n>0$ such that, if
+every coefficient of $Z$ is within $\theta_n$
+in trace norm of $D_n$, there exist a label
+$x\in B$ and a unit tuple $u\in(\operatorname{im} A)^k$
+satisfying \eqref{ex:opweakangle} for this $n$
+and $x$, with one of the following properties.
+\begin{enumerate}
+\item $\gamma(Q(x))<1/n$.
+\item The test is a configuration and
+$\operatorname{dist}(\omega(Q(x)),[P])\le1/n$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+If this fails there is a sequence of failing
+tests with all the distances tending to zero.
+Throughout the proof only this auxiliary
+sequence varies. In particular the norms and
+inverse bounds of \eqref{ex:opfeaturemaps}
+are fixed. Pass to one kind of test and to
+convergent form lists, using compactness of
+$F$ in the configuration case.
+
+\subsection*{Reading both coordinate systems}
+
+Choose bounded left inverses $J_X,J_Y$ for
+$X_n,Y_n$, zero on the orthogonal complements
+of their ranges. For any $z$ with the limiting
+forms all nonzero, the distances of the columns
+of $A,H$ to the respective ranges tend to zero.
+Indeed project \eqref{ex:oppenciltest} off
+the range of $X_n$ on the left. Every member
+of $D_n$ gives zero, and
+$\operatorname{diag}(p_i(z))H^*$ has a uniformly
+bounded right inverse. Use adjoints for the
+other columns.
+
+Read the pencil as $J_X Z J_Y^*$. Its two
+coordinate lists are still uniformly bounded
+above and below. Its coefficients approach
+the closed span of the tensors
+\[
+           \sum_{j,l} C_{jl}\,
+               (f(x)\otimes r\otimes e_j)
+                 \otimes(f(x)\otimes\bar s\otimes e_l)
+ \tag{JO52}\label{ex:opfitgen}
+\]
+for one type at a time, $C\in L_x$,
+$r\in\widehat R_x$, $s\in\widehat S_x$,
+using that $f(x)$ is real. They therefore
+approach $\mathcal D_B$ in the notation
+of \eqref{ex:opmatch}. By Theorem
+\ref{ex:oplines} and \eqref{ex:opprojectors}
+we may write the coordinate columns up to
+$o(1)$ as
+\[
+               f(x_i)\otimes r_i\otimes e_{l_i},
+          \qquad f(x_i)\otimes s_i\otimes e_{l_i}
+ \tag{JO53}\label{ex:opfitlin}
+\]
+using actual columns here, with conjugation
+on the right in the tensor formula. Both have
+the same type and position $l_i$ within that
+type, since all $C$ are diagonal. Pass to
+fixed assignments of the types and positions.
+At this point no membership in $\widehat R_{x_i}$
+or $\widehat S_{x_i}$ is claimed.
+
+Group the lines first by type, then by
+$\|f(x_i)-f(x_j)\|\to0$ as at the end of
+Section~\ref{ex:opremember}. Select any
+nonempty group. After a projection to the
+type and a joint prefix multiplier we still
+have approximation in trace norm by the
+closed span of \eqref{ex:opfitgen}, now using
+only that type and labels with the selected
+prefix. Indeed on its own type the multiplier
+retains or deletes each whole generator.
+The prefix depth can be chosen at least $n$
+and is fixed along this sequence. Replace
+all $x_i$ in the selected group by one of
+them, called $x$. This changes the displayed
+columns by $o(1)$. The vectors $r_i$ within
+each occupied position consequently remain
+uniformly independent, and so do the $s_i$.
+For a position $l$ put
+\[
+                  F_l(z)=\sum_{i:\,l_i=l}
+                                    p_i(z) r_i s_i^*
+ \tag{JO54}\label{ex:opslot}
+\]
+with the indices only in this group.
+
+\subsection*{The finite calculation which remains}
+
+For types two and three all $F_l$ must
+coincide up to $o(1)$. This follows by
+taking root readings of \eqref{ex:opfitgen}
+in the diagonal blocks. For type $k$ we have
+\[
+                     F_l(z)\simeq
+                           \sum_{j=1}^t q_{lj}(x) F_j(z).
+ \tag{JO55}\label{ex:opforms}
+\]
+To see this for varying labels, before
+reading the roots apply the multiplier
+for $q_{lj}$ to the left choice in block $j$.
+The resulting equality with block $l$ after
+summation holds exactly on every generator
+by the coordinate forms in the first $t$
+places. All the maps used are bounded.
+On \eqref{ex:opfitlin} the multipliers give
+the asserted coefficients. This is where
+recovering a common choice within a group
+is used.
+
+Move the at most $k$ vectors $r_i$ isometrically
+into one fixed $\mathbb C^k$, and likewise the
+$s_i$ into another, keeping all inner products
+on each side. After a subsequence these vectors
+converge, retaining independence within
+positions. Pass also to a limit $Q_*$ of the
+bounded normalized lists $Q(x)$ in type $k$.
+We now have exact equalities on the limiting
+forms \eqref{ex:opslot}. No control of the
+inverse bounds as the stage increases is
+being assumed.
+
+Two nonempty identical blocks are impossible.
+In each block take a generic $z_0$ and compare
+$F_l(z)$ with $F_l(z_0)$ between their common
+supports as in Theorem~\ref{ex:opcatalogue}.
+The lists of normalized eigenvalue forms
+in different positions are disjoint, since
+the original forms are projectively distinct.
+Also a nonempty position gives a nonzero
+block by independence. This excludes both
+types two and three.
+
+In type $k$ suppose first $\gamma(Q_*)>0$.
+By \eqref{ex:opforms} the $k$ limiting blocks
+depend linearly on the rows of $Q_*$. The
+argument about vanishing blocks in the proof
+of Theorem~\ref{ex:opcatalogue} applies to
+this single array using \emph{at most} $k$
+lines. In detail, if $c>0$ blocks vanish then
+$c<t$, and $t-c+1$ nonzero blocks can be
+selected using altogether at most $t$ lines.
+If their sizes are all one this is immediate.
+Otherwise discard a largest block and
+$k-t-2$ others first. The selected forms are
+independent by general position in the test.
+For a scalar test even the required number
+of nonzero blocks exceeds one. The selected
+nonzero matrix forms would therefore be
+independent, contrary to their span having
+dimension at most $t-c$. Thus all $k$ positions
+are occupied, using exactly one line each.
+The test is a configuration. Applying one
+functional nonzero on every constant rank-one
+factor in \eqref{ex:opslot} gives projective
+equivalence to the limiting configuration,
+as before. Continuity gives alternative 2
+eventually. If $\gamma(Q_*)=0$, alternative 1
+holds eventually.
+
+\subsection*{The column which remembers the prefix}
+
+It remains to obtain \eqref{ex:opweakangle}
+for the same $x$. This step is needed even in
+alternative 1. Use the selected group at a
+fixed $z_0$ where all limiting forms are
+nonzero. Apply $X_n$ back on the left, keeping
+the coordinate reading on the right. The
+result, up to $o(1)$ in trace norm, is the
+operator
+\[
+         W=\sum_i p_i(z_0) A_i
+                         (f(x)\otimes s_i\otimes e_{l_i})^*
+ \tag{JO56}\label{ex:opwindow}
+\]
+where $A_i$ is the \emph{original} $i$th column
+of $A$ and $i$ ranges over the group. This
+uses the approximation to the range of $X_n$
+proved above. Take a unit vector $h$ in the
+test multiplicity space and form a tuple
+\[
+                     a_l=W(e_{\rm root}\otimes h\otimes e_l),
+                 \qquad 1\le l\le k .
+\]
+Here $e_{\rm root}$ reads all roots together.
+Choose $h$ parallel to one of the $s_i$.
+Then $\|a\|$ stays bounded below, by the
+lower frame bound for $A$ and the positive
+lower bounds on $\|s_i\|$ and $|p_i(z_0)|$.
+
+For $m<n$, any natural-number prefix $s$
+of $x_0$ of depth at most $n$, and $w\in V_m[s]$,
+consider the functional on such operators
+$W$ given by
+\[
+  \langle a,w^-\rangle+
+   \eta_m\sum_{\alpha,l}
+       \big\langle W(e_\alpha\otimes h\otimes e_l),
+                  \iota_m(e_\alpha\otimes w\otimes e_l)\big\rangle .
+ \tag{JO57}\label{ex:oppadtrace}
+\]
+Here $\alpha$ runs over the product basis
+of $G$ and $\iota_m$ embeds the minus padding
+at $m$ into the present space. This is
+continuous in trace norm uniformly for unit
+$w,h$. Indeed the second sum is a trace,
+using the map inserting $h$ in the source
+and the map inserting $w$ in the target.
+Their operator norms are at most $1,\|w\|$
+since the minus norm is at most the old norm.
+
+On a generator \eqref{ex:opfitgen} with the
+left map restored and label $y$ sharing the
+selected prefix, \eqref{ex:oppadtrace} is zero.
+The tuple $a$ is a scalar multiple of
+$(X_y r)C$, and the extra coordinates in
+the sum pair it with the padding for $f(y)$.
+Together these use exactly the test
+\eqref{ex:opminusgraph}, which has persisted
+through all the embeddings. Hence on $W$ of
+\eqref{ex:opwindow} the functional is $o(1)$
+uniformly on the unit balls in question.
+But this last $W$ has the \emph{one} $f(x)$
+on the right. Thus the second term is just
+the pairing of $a$ with its indicated padded
+test part and has modulus at most
+$\eta_m b\sqrt{k}\,\|a\|\|w\|$.
+Dividing by $\|a\|$ gives
+\eqref{ex:opweakangle} for $u=a/\|a\|$
+eventually, since the number of earlier
+stages and indicated depths is finite.
+This contradicts failure of the assertion
+and proves the proposition.
+\end{proof}
+

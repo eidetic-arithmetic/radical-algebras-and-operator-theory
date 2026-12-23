@@ -1,0 +1,204 @@
+\section{Every operator practice inside the first failure}
+\label{ex:opuniversal}
+
+We can now answer a more general inverse
+question. Suppose the shorter lists are
+required to admit every simultaneous motion.
+How much of a further practice can appear
+exactly at the first length where this
+unrestricted possibility fails?
+
+Throughout this section $G$ is any nonzero
+separable complex Hilbert space, including
+finite dimensions. Recall the distinction
+between two classical topologies on $B(G)$.
+The weak operator topology tests finite sums
+of vector pairings. The ultraweak topology
+allows the trace pairing with any trace class
+operator, equivalently sums on two square
+summable sequences of vectors. They agree
+on bounded sets but in infinite dimension
+they need not have the same closed linear
+spaces. We will keep track of them on
+\emph{all} operators.
+
+\begin{theorem}[A universal quotient at the first failure]
+\label{ex:opunivthm}
+Fix $m\ge2$. On one separable infinite-dimensional
+Hilbert space there are weak operator closed
+algebras $\mathcal I\subseteq\mathcal D$,
+with $\mathcal I$ a nonzero ideal, and a
+unital surjective homomorphism
+\[
+                 \rho:\mathcal D\longrightarrow B(G),
+                      \qquad\ker\rho=\mathcal I ,
+ \tag{JO82}\label{ex:opunivquot}
+\]
+with the following properties.
+\begin{enumerate}
+\item $\rho$ is completely contractive and
+has a completely isometric unital homomorphic
+section. It is continuous from the weak
+operator topology to the ultraweak topology.
+The section is continuous in reverse.
+\item Every intermediate algebra, including
+both endpoints, has exactly the same
+affirmative finite specifications. They
+are the array consequences of the line of
+$I_m$. In particular each algebra is
+$(m-1)$-transitive, fails $m$-transitivity
+and has rank record $m\mathbb N_0$.
+\item Taking inverse images is an order
+isomorphism from all ultraweakly closed
+subalgebras of $B(G)$ onto the interval
+of weak operator closed algebras between
+$\mathcal I$ and $\mathcal D$. It preserves
+unitality. The same correspondence holds
+for closed linear subspaces containing
+the kernel on the given side.
+\item For each nonzero trace class $Z$ on
+$G$, the functional $T\mapsto
+\operatorname{tr}(\rho(T)Z)$ on $\mathcal D$
+is represented by a trace tensor of rank
+exactly $m$ and trace norm $\|Z\|_1$.
+These two prices are simultaneously minimal.
+\end{enumerate}
+Here complete bounds mean the stated norm
+bounds at every finite matrix size.
+\end{theorem}
+
+\begin{proof}
+Use $G\otimes K$ with $\mathcal P,\mathcal J$
+as in Proposition~\ref{ex:opscalar}. Relative
+to a basis of $G$, take $\mathcal D$ to
+consist of all bounded block matrices with
+entries in $\mathcal P$ and $\mathcal I$
+those with entries in $\mathcal J$. They
+are weak operator closed. Products, including
+the ideal properties, follow by inserting
+finite block projections and passing to
+the strong limit.
+
+For each $\alpha$ define the isometry
+\[
+        J_\alpha:G\longrightarrow(G\otimes K)^m,\qquad
+         v\longmapsto
+            m^{-1/2}(v\otimes e_{\alpha j})_{1\le j\le m}.
+\]
+Their ranges are orthogonal. Equation
+\eqref{ex:opcharacter} on matrix entries
+gives
+\[
+             J_\beta^* T^{\oplus m} J_\alpha
+                     =\delta_{\alpha\beta}\rho(T),\qquad
+                \rho(T)_{ij}=\chi(T_{ij}).
+ \tag{JO83}\label{ex:opmanyquot}
+\]
+In particular these scalar entries give a
+bounded operator. The same compression in
+each matrix size proves complete contractivity.
+Finite block summation and weak operator
+continuity of $\chi$ on entries show that
+$\rho$ is multiplicative. Its kernel is
+$\mathcal I$ and the map $B\mapsto B\otimes1_K$
+is the asserted section.
+
+Use a singular value decomposition to write
+$Z=\sum_\alpha v_\alpha w_\alpha^*$ with
+$\sum\|v_\alpha\|^2=\sum\|w_\alpha\|^2=\|Z\|_1$.
+Take the two vectors
+\[
+                x=\sum_\alpha J_\alpha v_\alpha,\qquad
+                y=\sum_\alpha J_\alpha w_\alpha .
+\]
+They have squared norm $\|Z\|_1$. Orthogonality
+and \eqref{ex:opmanyquot} give
+\[
+       \operatorname{tr}(\rho(T)Z)
+             =\langle T^{\oplus m}x,y\rangle
+             =\operatorname{tr}\left(T\sum_{j=1}^m x_j y_j^*\right).
+ \tag{JO84}\label{ex:optraceprice}
+\]
+The lists on both sides are orthogonal
+with each squared norm $\|Z\|_1/m$ by the
+orthonormal family in \eqref{ex:opcharacter}.
+Thus we have exactly the asserted rank
+and trace norm, as well as continuity from
+weak operator to ultraweak. Testing on the
+isometric section proves the norm lower
+bound by trace duality. For continuity in
+reverse, a vector pairing on $B\otimes1_K$
+is the sum of the pairings on the coordinates
+of the two vectors in a basis of $K$.
+Both sequences are square summable.
+
+Both $\mathcal D$ and $\mathcal I$ are
+transitive by one-block motions, using the
+transitivity of $\mathcal P,\mathcal J$.
+The compression and avoidance argument after
+\eqref{ex:opembed} applies to either endpoint,
+also in the nonunital case. It uses left
+and right products and finite-rank trace
+tests alone. Thus the affirmative records
+agree with the old ones, and any intermediate
+record lies between identical bounds.
+The finite-rank criterion gives the assertions
+about lengths, and Lemma~\ref{ex:opquotprice}
+gives the rank lower bound. Finally the ordinary
+correspondence for a surjective homomorphism
+gives the order isomorphisms algebraically.
+The two continuity statements give closedness
+in both directions, using the section to
+test membership in the image of an intermediate
+space.
+\end{proof}
+
+\subsection{The position of the prescribed algebra}
+
+For any ultraweakly closed unital algebra
+$\mathcal B\subseteq B(G)$ put
+$\mathcal A_\mathcal B=\rho^{-1}(\mathcal B)$.
+In the $m$th diagonal power there is a fixed
+pair of closed invariant subspaces $N\subset R$
+for the entire $\mathcal D$ such that the
+algebra induced by $\mathcal A_\mathcal B$
+on $R/N$ is just $\mathcal B$ up to a unitary
+identification. To see this, take
+\[
+       N=\overline{\operatorname{span}}\{
+              T^{\oplus m}J_1 v:T\in\mathcal I,\ v\in G\},
+                \qquad R=N\oplus J_1G .
+ \tag{JO85}\label{ex:opinterval}
+\]
+Orthogonality follows from \eqref{ex:opmanyquot},
+and $N$ is invariant by the ideal condition.
+Since $T-\rho(T)\otimes1_K\in\mathcal I$ and
+the section acts on $J_1G$ by the prescribed
+operator, $R$ is invariant and the assertion
+follows.
+
+In particular the interval between $N$ and
+$R$ in the lattice of closed invariant
+subspaces of $\mathcal A_\mathcal B^{\oplus m}$
+is the whole lattice of closed invariant
+subspaces of $\mathcal B$. The correspondence
+takes $L$ to $N\oplus J_1 L$. No shorter
+diagonal power can have an invariant
+subquotient read by this quotient map. A
+nonzero pairing there, lifted to the two
+representatives of its vectors in the
+orthogonal difference, would read a nonzero
+functional killing $\mathcal I$ in fewer
+than $m$ places. The proof includes also
+the case of a one-dimensional quotient algebra.
+
+This is an exact price for carrying an entire
+practice, including the maps it admits,
+as an observation inside another. The same
+pair of surrounding spaces and the same
+cost work for every choice of $\mathcal B$.
+Even allowing a different finite list of
+affirmative equations in every proposed
+distinction cannot distinguish any two
+of the resulting algebras.
+

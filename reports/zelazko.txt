@@ -1,0 +1,10 @@
+d=1 D=2: 9 basis products, 6 recoveries, row bound 6.104e-05, largest recovery error 0.001877
+  Two norms: F2 tail, F2 product, F12 strong, F12 weak bounds = 6.624e-170 0.0002441 0.0002518 8.185e-12
+d=2 D=4: 121 basis products, 18 recoveries, row bound 3.052e-05, largest recovery error 7.629e-06
+  Two norms: F2 tail, F2 product, F12 strong, F12 weak bounds = 6.353e-22 2.98e-08 5.972e-08 0.0009918
+d=3 D=6: 529 basis products, 36 recoveries, row bound 3.052e-05, largest recovery error 1.144e-05
+  Two norms: F2 tail, F2 product, F12 strong, F12 weak bounds = 1.763e-38 1.172e-13 1.17e-10 0.0009918
+d=4 D=6: 841 basis products, 48 recoveries, row bound 3.052e-05, largest recovery error 1.144e-05
+  Two norms: F2 tail, F2 product, F12 strong, F12 weak bounds = 6.223e-60 2.721e-20 4.565e-13 0.0009918
+d=3 D=12: 2209 basis products, 54 recoveries, row bound 3.052e-05, largest recovery error 2.289e-05
+  Two norms: F2 tail, F2 product, F12 strong, F12 weak bounds = 1.763e-38 1.172e-13 1.17e-10 0.0009918

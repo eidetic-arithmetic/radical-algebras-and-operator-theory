@@ -1,0 +1,259 @@
+\section{The obstruction survives completion in the norm of the action}
+\label{ex:qpersistence}
+
+Changing the norm is a substantial operation in the
+closed ideal construction. Section~\ref{ex:siactions}
+shows that the norm of a multiplication operator can
+produce a completion with a bounded approximate
+identity. Nevertheless, continuous formal coefficients
+in a closed subalgebra survive this particular change
+of norm. Multiplying once by a fixed element makes
+each old reading visible at the new price.
+
+Let
+\[
+ \mathcal F=\mathbb C[[z_1,z_2,\ldots]]_+
+\]
+have the meaning and coefficientwise topology of
+Theorem~\ref{ex:zcount}; the one-variable algebra is
+allowed as well. Each coefficient of a product is a
+finite sum. Denote a coefficient reading by
+$\ell_\alpha$, where $\alpha$ is a nonconstant monomial.
+
+\begin{theorem}[Persistence under regular multiplier completion]
+\label{ex:qmultiplierpersist}
+Let $A$ be an infinite-dimensional commutative
+topologically simple radical Banach algebra. Suppose
+a nonzero closed subalgebra $B$ has a continuous
+injective homomorphism $\Phi:B\to\mathcal F$ and
+contains $w$ with $\Phi(w)=z_1$. Put
+\[
+ D=\overline{\{M_a:a\in A\}}^{\|\cdot\|_{B(A)}},
+ \qquad
+ C=\overline{\{M_b:b\in B\}}^{\|\cdot\|_{B(A)}}.
+ \tag{QM1}\label{ex:qmclosures}
+\]
+Then $\Phi$ extends to a continuous injective
+homomorphism $\widetilde\Phi:C\to\mathcal F$ satisfying
+$\widetilde\Phi(M_b)=\Phi(b)$.
+The algebra $C$ is a nonzero proper closed subalgebra
+of $D$.
+
+In particular, if $B=[v]$ and $\Phi(v)=z$, then
+$[M_v]\ne D$. That formal-series nongenerator stays
+a nongenerator in the regular multiplier completion.
+\end{theorem}
+
+\begin{proof}
+Every nonzero multiplication on $A$ is injective with
+dense range, as in Section~\ref{ex:siproblem}.
+For $b\in B$, multiplication by $w$ shifts coefficients:
+\[
+ \ell_\alpha(b)=\ell_{\alpha+e_1}(bw),\qquad
+ |\ell_\alpha(b)|
+ \le\|\ell_{\alpha+e_1}\|\,\|w\|\,\|M_b\|.
+ \tag{QM2}\label{ex:qmshift}
+\]
+Thus every coefficient reading is bounded for the
+multiplier norm and extends to $C$. Finite convolution
+of coefficients shows, by continuity, that the
+extensions define a homomorphism to $\mathcal F$.
+
+Suppose $T\in C$ has all extended coefficients zero,
+and choose $b_k\in B$ with $M_{b_k}\to T$ in operator
+norm. Then $b_kw\to Tw$ in $A$. Closedness gives
+$Tw\in B$. All its coefficients vanish: the
+coefficients divisible by $z_1$ are the shifted
+coefficients of $T$, and the others vanish already
+on every $b_kw$. Hence $Tw=0$ by injectivity of
+$\Phi$. The operator $T$ commutes with every $M_a$,
+being a norm limit of multiplications. It therefore
+vanishes on the dense set $wA$, and $T=0$.
+This proves injectivity of the extended map.
+
+The algebra $A$ has dense products, so $D$ does too.
+Indeed approximate each $a\in A$ by sums of products,
+apply the continuous map $a\mapsto M_a$, and then
+use density of its image in $D$. The coefficient
+of $z_1$ in $\widetilde\Phi$ is nonzero, taking
+value one on $M_w$, and vanishes on $C^2$.
+Consequently $C$ cannot equal $D$.
+Finally $C=[M_v]$ in the singly generated case,
+because $M_{p(v)}=p(M_v)$ and $M$ is continuous
+on $A$.
+\end{proof}
+
+The argument does not assume that the old and new
+norms are equivalent. The coefficient of degree $j$
+in $b$ is recovered by reading degree $j+1$ in $bv$,
+whose old norm is controlled by the new norm of $b$.
+This is why a weaker completion can retain all the
+readings that made the original closed subalgebra
+proper.
+
+\begin{proposition}[A completion that still acts on the old algebra]
+\label{ex:qactionpersist}
+Under the hypotheses on $A,B,\Phi,w$ above, let
+$\rho:A\to D_0$ be a continuous homomorphism with
+dense image in a Banach algebra. Suppose multiplication
+by $w$ extends to a bounded linear map $S:D_0\to A$:
+\[
+                       S\rho(a)=aw\qquad(a\in A).
+\]
+For $C_0=\overline{\rho(B)}$, the formal readings extend
+to a continuous homomorphism
+$\Phi_0:C_0\to\mathcal F$, and
+\[
+ S(C_0)\subset B,\qquad
+ \Phi(Sx)=z_1\Phi_0(x),\qquad
+       \ker\Phi_0=\ker(S|_{C_0}).
+ \tag{QM3}\label{ex:qmaction}
+\]
+The subalgebra $C_0$ is proper in $D_0$.
+If $S$ is injective on $C_0$, then $\Phi_0$ is
+injective as well.
+\end{proposition}
+
+\begin{proof}
+Replace $\|M_b\|\|w\|$ in \eqref{ex:qmshift} by
+$\|S\|\|\rho(b)\|$. The same completion and finite
+convolution argument gives $\Phi_0$. Passing to
+limits in $S\rho(b)=bw$ proves the first two
+assertions in \eqref{ex:qmaction}. Since $\Phi$ is
+injective and multiplication by $z_1$ in
+$\mathcal F$ is injective, they give the kernel
+identity. The algebra $D_0$ has dense products by
+density of $\rho(A)$ and of $A^2$ in $A$.
+The coefficient of $z_1$ in $\Phi_0$ is a nonzero
+continuous functional annihilating $C_0^2$, so
+$C_0\ne D_0$.
+\end{proof}
+
+\paragraph{Which construction this excludes.}
+Theorem~\ref{ex:qmultiplierpersist} applies to the
+algebras carrying the subalgebras from
+Theorems~\ref{ex:znegative} and~\ref{ex:zcount}.
+Their regular multiplier completions cannot settle Q13.
+The particular pair in Theorem~\ref{ex:siai} uses
+additional single-copy graph steps. At those steps
+the placement $U=J$ is not supplied as an exact
+multiplicative embedding, whereas the interpolation
+argument uses exact multiplicativity. Section~\ref{ex:graphjets}
+provides a different argument for a choice of
+this variant with long strings of doublings.
+The present theorem then applies.
+
+\subsection{All finite nilpotent quotients inside one closed subalgebra}
+
+The countably many variables in Theorem~\ref{ex:zcount}
+already imply a strong universality statement.
+The following consequences use that existing
+construction; they do not construct a new ambient
+algebra.
+
+\begin{corollary}[Every allowable finite local quotient]
+\label{ex:qfiniteuniversal}
+Let $B\subset A$ be the subalgebra of
+Theorem~\ref{ex:zcount}. Every finite-dimensional
+commutative nilpotent complex algebra is a continuous
+quotient of $B$. Every finite-dimensional commutative
+local unital complex algebra is a continuous unital
+quotient of $B^\#$.
+
+Both assertions hold as well for
+$C=\overline{\{M_b:b\in B\}}$ in the regular
+multiplier completion $D$. Every nonzero closed
+subalgebra of either $B$ or $C$ has nondense products
+and a nonzero proper closed ideal of codimension one.
+\end{corollary}
+
+\begin{proof}
+Fix $r,d\ge1$. Set every variable after $z_r$ to
+zero and discard all monomials of total degree
+greater than $d$. Composing this finite coefficient
+projection with the formal embedding gives a
+continuous homomorphism onto
+\[
+ N_{r,d}=
+ \frac{(z_1,\ldots,z_r)}
+      {(z_1,\ldots,z_r)^{d+1}}.
+ \tag{QM4}\label{ex:qmuniversalquotient}
+\]
+It is onto because every target monomial lifts to
+the same monomial in $v_1,\ldots,v_r$.
+
+For a finite-dimensional commutative nilpotent
+algebra $N$, choose generators $n_1,\ldots,n_r$
+and $d$ with $N^{d+1}=0$. Evaluation $z_i\mapsto n_i$
+gives a surjection $N_{r,d}\to N$.
+Composition proves the first assertion.
+A finite-dimensional commutative local unital
+complex algebra is the scalar unitization of its
+nilpotent maximal ideal, so unitization proves
+the second. The formal embedding supplied by
+Theorem~\ref{ex:qmultiplierpersist} has the same
+polynomials in its image, with $M_{v_i}$ in place
+of $v_i$, so the proof applies unchanged to $C$.
+
+These finite coefficient projections separate
+points. Given a nonzero series, some monomial
+with nonzero coefficient survives one of them.
+Restrict the projections to any nonzero closed
+subalgebra and apply the proof of
+Corollary~\ref{ex:qihereditary}. The formal embeddings
+also show that these subalgebras are integral
+domains with independent positive powers, so their
+codimension-one ideals are nonzero.
+\end{proof}
+
+The ambient $A$, and its completion $D$, have dense
+products and hence no nonzero finite nilpotent
+quotient. Nevertheless one proper closed subalgebra
+has every finite quotient of that kind. Within a
+commutative radical algebra these are precisely
+the finite-dimensional algebra images that can
+occur. Ideal simplicity therefore leaves room for
+the full finite local algebraic complexity inside
+a closed subalgebra.
+
+\begin{corollary}[Continuum many closed subalgebras with zero intersection]
+\label{ex:qdisjoint}
+With the same $B$ and $C$, the closed subalgebras
+\[
+ B_\lambda=[v_1+\lambda v_2]\subset A,\qquad
+ C_\lambda=[M_{v_1}+\lambda M_{v_2}]\subset D,
+                       \quad\lambda\in\mathbb C,
+ \tag{QM5}\label{ex:qmdisjoint}
+\]
+are proper and infinite-dimensional.
+For $\lambda\ne\mu$,
+$B_\lambda\cap B_\mu=0$ and
+$C_\lambda\cap C_\mu=0$.
+\end{corollary}
+
+\begin{proof}
+Their formal images consist of series in
+$z_1+\lambda z_2$ without constant term.
+This condition is coefficientwise closed: at each
+homogeneous degree $k$, the component belongs to
+the one-dimensional span of $(z_1+\lambda z_2)^k$.
+If a nonzero series belonged to the images for
+both $\lambda$ and $\mu$, its first nonzero
+homogeneous component would make
+$(z_1+\lambda z_2)^k$ proportional to
+$(z_1+\mu z_2)^k$. Comparing the coefficients of
+$z_1^k$ and $z_1^{k-1}z_2$ forces $\lambda=\mu$.
+Injectivity of the formal embeddings proves the
+intersection assertions. Independent positive
+powers give infinite dimension. Containment in
+the proper closed $B$ or $C$ proves properness.
+\end{proof}
+
+These conclusions preserve the successful
+topological simplicity result while giving a more
+precise account of its limitation. A change of price
+which continues to control multiplication on the
+old algebra cannot erase the formal readings.
+Changing the product itself is a separate possibility;
+it must be assessed through the new positive powers.
+

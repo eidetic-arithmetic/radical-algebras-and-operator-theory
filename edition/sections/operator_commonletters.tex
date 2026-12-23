@@ -1,0 +1,108 @@
+\section{Two letters in common to every law}
+\label{ex:opcommonletters}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{ex:oplawthm}]
+Use Corollary~\ref{ex:opscalethm} with $p=1$ and
+$G$ as in \eqref{ex:optreealg}. Abbreviate
+\[
+            \mathcal L_S=\rho^{-1}\mathcal B(B_S),
+       \qquad    A_x=H_x\otimes 1_K .
+\]
+The background is $\mathcal L_\varnothing$ and
+the added operators are $A_x$. The correspondence
+of closed algebras and Proposition~\ref{ex:oplawgenerate}
+show that these generate $\mathcal L_S$ for
+every $S$. Indeed the background already contains
+the entire kernel. Each $\mathcal L_S$ is determined
+at width $m$, by \eqref{ex:opscaleanswer} and the
+rank-one test for \eqref{ex:optreealg}.
+
+Now amplify by countably many copies, writing
+$\mathcal L_S^{\rm mat}$ for all bounded matrices
+with entries in $\mathcal L_S$. The affirmative
+specifications are unchanged by the argument after
+\eqref{ex:opembed}. Width $m$ still suffices to
+determine the algebra since one can test any block.
+
+Use the construction of Section~\ref{ex:opwords}
+on $\mathcal L_\varnothing$ to obtain $D,V$.
+It works for any separably acting unital weak
+operator closed algebra. One needs only a countable
+generating list of contractions, and on the unit
+ball the strong operator topology is second
+countable. Thus the strong closure of the positive
+words in these two letters is exactly
+$\mathcal L_\varnothing^{\rm mat}$.
+All the choices through this point are independent
+of $X$ and $C$.
+
+Choose two distinct block positions $i,j$.
+Their phases $\lambda_i,\lambda_j$ in $D$ are
+different. With one sufficiently small constant
+$a>0$ take
+\[
+ \begin{split}
+          S_x &=1+a E_{ij}\otimes A_x,\\
+          U_x &= S_x D S_x^{-1}
+             =D+a(\lambda_j-\lambda_i)E_{ij}\otimes A_x .
+ \end{split}
+ \tag{JO117}\label{ex:opcommonletter}
+\]
+This proves all compactness, separation, Lipschitz
+and smallness assertions about the letters,
+choosing $\|D-1\|<\varepsilon/2$ at the outset.
+
+Every positive word with $x\in S$ belongs to
+$\mathcal L_S^{\rm mat}$. Conversely its strong
+semigroup closure, meaning the closure of all
+such words together with the background words,
+contains $D^{-1}$ and hence $U_xD^{-1}$. This
+is one elementary matrix with a nonzero scalar
+multiple of $A_x$ in position $(i,j)$.
+Conjugation by invertible scalar block diagonals
+supplies all complex multiples. We already have
+all scalar elementary matrices and all those
+with entries from $\mathcal L_\varnothing$.
+The commutator, addition and truncation arguments
+following \eqref{ex:optransvection} therefore
+give the entire $\mathcal L_S^{\rm mat}$ in the
+strong closure, including for infinite $S$.
+The strong and weak operator closures of the
+words are equal, since this algebra is weak
+operator closed. Finally \eqref{ex:opcommonletter}
+places $U_y$ in this algebra exactly when
+$A_y\in\mathcal L_S$, which is equivalent to
+$y\in C(S)$. Nonmembership is witnessed at width
+$m$, and transitivity below $m$ excludes a
+shorter witness. This proves the theorem.
+\end{proof}
+
+No sum, inverse or negative letter need be offered
+as a separate choice to the user of the means.
+A single nonempty word suffices for approximation
+on each finite experiment. To approximate all
+members of the algebra this way requires unbounded
+lengths, since the letters are uniformly bounded
+and the algebra contains all scalar multiples of
+the identity.
+
+\subsection{A quantitative reading of a failed implication}
+
+Let $b$ be a branch containing $S$ in its theory
+but excluding $y$. The construction gives the
+explicit lower bound
+\[
+     \operatorname{dist}(U_y,\mathcal A(S))\ \ge\
+         a|\lambda_j-\lambda_i|\,
+             \frac{\operatorname{tr}(T_y Z_b)}{\|f(b)\|^2}>0 .
+ \tag{JO118}\label{ex:opcommonmargin}
+\]
+Read the indicated block, pass through the
+contractive quotient and read the upper right
+at $f(b)$. This tests at precisely the promised
+width by \eqref{ex:opcollift}. A specific open
+rectangle witnessing $(y,b)\notin R$ already
+gives a positive computable expression in the
+corresponding distance, weight and prefix length
+by \eqref{ex:opincidencevec}. No decision procedure
+for finding a witnessing branch is presumed.

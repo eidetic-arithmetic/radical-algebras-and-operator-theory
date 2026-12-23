@@ -1,0 +1,158 @@
+\section{Several equations sharing the same vectors}
+\label{ex:oparrays}
+
+A list of ranks forgets that several equations
+may be using the same input vectors and the
+same tests. We now prescribe those coincidences
+as well. They lead to a stronger inverse theorem.
+
+Take two finitely supported lists of sizes $a,b$
+on $I$. Write
+\[
+          \mathcal M(a,b)=
+                 \bigoplus_i\operatorname{Mat}_{a_i\times b_i}(\mathbb C).
+\]
+A specification is a linear subspace $L$ of
+this space. It is \emph{realized} by a set of
+acts $\mathcal P$ if there are linear injections
+\[
+             X_i:\mathbb C^{a_i}\to H_i,\qquad
+             Y_i:\mathbb C^{b_i}\to H_i
+\]
+such that
+\[
+          \sum_i\operatorname{tr}(T_i X_i C_i Y_i^*)=0
+                \qquad(T\in\mathcal P,\ C\in L).
+ \tag{JO17}\label{ex:opjoint}
+\]
+The same injections have to serve every $C$.
+We may and do take $L$ reduced. This means
+that the images of its matrices at each sort
+together span the indicated row space
+$\mathbb C^{a_i}$ and the images of their
+adjoints span $\mathbb C^{b_i}$. Otherwise
+restrict to those spaces. Spare vectors can
+always be supplied afterwards. The zero
+specification has empty support.
+
+\subsection{The finite test}
+
+From given specifications $L_\ell$ form
+rectangular arrays with entries in $L_\ell$.
+One entry is itself a tuple of matrices. Read
+them as blocks separately in each sort, keeping
+any requirement between sorts on that entry.
+Place the arrays for different $\ell$ on a
+block diagonal. In symbols the space is
+\[
+                     F=\bigoplus_\ell
+                       \operatorname{Mat}_{p_\ell\times q_\ell}(L_\ell).
+ \tag{JO18}\label{ex:oprect}
+\]
+Use finitely many arrays, possibly omitting
+some specifications. Say that $L$ \emph{embeds
+in the arrays} if for some such $F$ there are
+injections $U_i,V_i$ from its two coordinate
+spaces to those of $F$ such that
+\[
+                       (U_i C_i V_i^*)_i\in F\qquad(C\in L).
+ \tag{JO19}\label{ex:opembed}
+\]
+
+\begin{theorem}[Which shared equations are forced]
+\label{ex:oparraytheorem}
+Take a finite or countable list of reduced
+specifications.
+Suppose none contains an element whose rank
+vector is a unit vector.
+\begin{enumerate}
+\item Every algebra transitive separately in
+each sort which realizes the list must realize
+every specification embedding in the arrays.
+\item There is one such unital weak operator
+closed algebra realizing \emph{exactly} those
+specifications. It may also be obtained as the
+strong closure of positive words in two acts
+as in Theorem~\ref{ex:optwo}.
+\item In the array test it suffices to use
+$\sum_\ell p_\ell\le\sum_i a_i$ and
+$\sum_\ell q_\ell\le\sum_i b_i$ for the proposed
+$L\subseteq\mathcal M(a,b)$. In particular
+the forcing question for a finite original
+list is decidable on algebraic coefficients.
+\end{enumerate}
+The hypothesis on unit vectors is necessary.
+\end{theorem}
+
+\begin{proof}[Necessity and the size of the test]
+An element with a unit rank vector would give
+a one-place obstruction by injectivity. For
+each $L_\ell$ choose a realizing pair of
+families $X^\ell,Y^\ell$. In each row of its
+array use a left multiplier $A$ in the algebra
+on the $X^\ell_i$. By Lemma~\ref{ex:opavoid}
+we can take these images jointly independent,
+over all rows and all arrays within each sort,
+by choosing them successively and projecting
+off what is already in use. Likewise take
+independent copies of the $Y^\ell_i$ by adjoints
+of right multipliers $B$ for all the columns.
+A block in that row and column gives the
+annihilator with entries
+$A_i X^\ell_i C_i (Y_i^\ell)^* B_i$ by
+composition. All blocks can be added and
+give the required independent realization of
+$F$. Restrict along \eqref{ex:opembed}.
+
+For the bound, from the rows of $U_i$ retain
+$a_i$ witnessing full rank. Keep every whole
+array row in which one of these lies, over
+all sorts. Do the same for the columns by
+using the rows of $V_i$. Compression to the
+resulting subarrays still has the required
+form and both injections remain injective.
+Drop arrays with a missing side. To justify
+this last deletion, the reduced condition
+on $L$ implies that an entire block row
+vanishing on all transformed matrices of $L$
+can have only zero rows of $U_i$ there,
+because $V_i^*$ is surjective. The column
+assertion is dual.
+
+For a finite original list we thus have a finite disjunction of polynomial
+conditions with auxiliary variables. Use a
+full-row-rank matrix as the variable for
+$V_i^*$, and check membership on a basis of
+$L$. Over algebraic numbers the effective
+elimination theorem for algebraically closed
+fields gives the decision procedure. Equivalently
+one can split real and imaginary parts and
+use real quantifier elimination
+\cite{ex:rootiso}.
+\end{proof}
+
+The assertion about the two acts will follow
+from the same amplification as before. Indeed
+placing the specification in the first diagonal
+block gives one direction. In reverse, apply
+the simultaneous avoidance lemma to the whole
+input and test spaces of \eqref{ex:opjoint}.
+Moving both ends by algebra elements and
+projecting onto that block preserves their
+injectivity and gives a realization for the
+original algebra. Thus amplification preserves
+all the specifications together.
+
+\subsection{A first consequence for statement and proof}
+
+If a single specification consists of the line
+spanned by a rank-$m$ identity matrix in one
+sort, the arrays are just arbitrary matrices
+of scalar multiples of $I_m$. A least supply
+of equations can therefore require that
+\emph{every finite list} of vanishing tests
+factor simultaneously through this repeated
+identity. Knowing the rank of each linear
+combination is a weaker condition. We give
+an explicit separation after the construction.
+

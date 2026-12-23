@@ -1,0 +1,196 @@
+\section{A block having both the prescribed moments and two independent places}
+\label{ex:mmblocks}
+
+Let $K$ be finite dimensional, $d=\dim K\ge3$,
+with cyclic nilpotent $t$, $\|t\|<1$,
+a cyclic vector $x$ and a functional $f$ such
+that
+\[
+              f(t^i x)=m_i\quad(0\le i<d),\qquad m_{d-1}\ne0.
+\]
+Then $f,ft,\ldots,ft^{d-1}$ span $K^*$,
+by the nonzero last moment and triangularity.
+
+Take the function space \eqref{ex:mmHardy} in
+variables $z,u,v,y,w$ with radii
+$r,2,2,\kappa,2$, where $0<r<1$ and
+$0<\kappa\le1$. On the two copies of $K$ use
+\[
+   \pi F=\frac1{\sqrt2}\big(
+       F(t,1,0,t^2,0)x,\ F(t,0,1,t^2,1)x\big).
+ \tag{M15}\label{ex:mmpi}
+\]
+This is continuous even for very small
+$\kappa$. Only finitely many Taylor
+coefficients in $z,y$ are used and the
+scalar evaluations are interior. It is onto.
+For instance $u p(z)+v q(z)$ supplies
+$(p(t)x,q(t)x)/\sqrt2$. Write $J$ for
+the inclusion of $K\oplus K$ as the first
+summand of $(K\oplus K)\oplus\mathcal H$.
+Let $e=(x,x)/\sqrt2$ and
+$\varphi=(f,f)/\sqrt2$ on the two copies.
+
+For $\eta>0$ put the following Hilbert norm
+on $\mathcal H$ by taking its closed graph.
+\[
+           F\longmapsto (\pi F,\eta F),\qquad
+           \|F\|_g^2=\|\pi F\|^2+\eta^2\|F\|_{\mathcal H}^2.
+ \tag{M16}\label{ex:mmg}
+\]
+Fix a bound $C_0\ge1$ for the norm of the
+right inverse of $\pi$ just described,
+using the original function norm. Take
+$\eta$ so small that $(1+C_0)\eta<1/8$.
+We shall construct one polynomial tuple $h$,
+each component vanishing to order at least
+two, followed by arbitrarily large integers
+$D$. In iterating the construction we retain
+only $D$ with $m_{D-1}\ne0$. Use the quotient from
+Lemma~\ref{ex:mmmarginlemma} with norm
+\eqref{ex:mmg}. Realize it as $K_D$,
+the orthogonal complement in the graph of
+the subspace with $F_h=0\bmod z^D$.
+Let $P$ denote projection from the whole
+ambient space onto $K_D$.
+
+\begin{lemma}[Two uses of interpolation]
+\label{ex:mmchoose}
+For every $\sigma>0$ one can choose $h$
+so that for all sufficiently large $D$:
+\begin{enumerate}
+\item On the function space,
+\[
+       \|\Lambda_D(F_h)-\varphi(\pi F)\|_{\mathcal H^*}
+              \le \sigma+\sum_{i\ge d}|m_i|r^{-i}.
+ \tag{M17}\label{ex:mmpure}
+\]
+\item On the kernel $F_h=0\bmod z^D$ one
+has $\|\pi F\|\le \eta^2\|F\|_{\mathcal H}$.
+Hence
+\[
+             \|(I-P)J\|\le (1+C_0)\eta,\qquad
+             \|E-J\|\le 2(1+C_0)\eta
+ \tag{M18}\label{ex:mmpolar}
+\]
+for the polar isometry
+$E=PJ(J^*PJ)^{-1/2}:K\oplus K\to K_D$.
+\item For the maps $V^\pm$ given by the
+components of $\sqrt2 E^*$, the first condition
+of Lemma~\ref{ex:mmbranch} holds with
+$\mu_D=B^{-D}$, for some $B>1$ independent
+of $D$, provided $(1+C_0)\eta$ is sufficiently
+small by an absolute constant.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Consider the functional
+\[
+     \Psi(F)=\varphi(\pi F)+
+                 \sum_{i\ge d}m_i [z^i]F(z,0,0,0,0).
+\]
+It satisfies \eqref{ex:mmcompat} by the
+prescribed old moments. The second term is
+the only compulsory tail. It vanishes on
+every multiple of $u$ or $v$.
+
+\paragraph{Keep a test for the first copy.}
+First omit $w$ and use the restriction of
+$\Psi$ to functions independent of $w$.
+By Theorem~\ref{ex:mminterp} with initial
+tuple zero and $M_0=2$, choose polynomials
+$h^0$ in the three auxiliary places and
+then $L$ large enough that
+\[
+ \Lambda_L\big((u z^k F)(z,h^0(z),0)\big)
+             \ \simeq\ \varphi\big(\pi(u z^k F)\big)
+                  \quad(0\le k<d)
+\]
+to arbitrarily high accuracy in the dual
+norm. Here $F$ may use $w$ since we first
+set $w=0$ and the right side uses only the
+first copy. The multiplication operators
+by $u z^k$ are bounded. The right sides are
+$f t^k$ applied to the first component
+$\pi_- F$, divided by $\sqrt2$.
+These readings recover that component by
+a fixed finite linear inverse. Thus we can
+and do arrange
+\[
+     \|\pi_- F\|\le
+         C_1\max_{0\le i<L}|[z^i]F(z,h^0(z),0)|
+                                +\eta^2\|F\|_{\mathcal H}
+ \tag{M19}\label{ex:mmfirst}
+\]
+for some finite $C_1$.
+
+\paragraph{Keep a different test for the second copy.}
+Apply Theorem~\ref{ex:mminterp} in all four
+auxiliary places with $b=(h^0,0)$ and
+$M_0=L+2$. Obtain $h$ preserving
+\eqref{ex:mmfirst} and with $h_w$ divisible
+by $z^{L+2}$. Require the error of
+$\Lambda_D(F_h)$ from $\Psi$ to be less
+than $\sigma$, and as much smaller as needed
+in the following test. Use the readings
+of $u z^k F$ and $v z^k F$ for $0\le k<d$.
+Their values under $\Psi$ recover both
+components of $\pi F$ by fixed finite inverses,
+again without the compulsory tail. If $F_h$
+vanishes through degree $D-1$, the same is
+true after these multiplications. Thus
+the desired bound on the kernel follows
+by choosing the error small enough. This
+also proves \eqref{ex:mmpure} by the elementary
+bound on the pure coefficients.
+
+For the projection estimate, a unit vector
+in $J(K\oplus K)$ is within $C_0\eta$ of the
+graph by the right inverse. Its projection
+onto the removed kernel has norm at most
+$\eta$, since a graph unit vector there has
+$\|F\|_{\mathcal H}\le1/\eta$.
+This gives the first bound in \eqref{ex:mmpolar}.
+The second follows since the polar
+isometry of $PJ$ is within $\|(I-P)J\|$
+of $PJ$, by its singular values.
+
+\paragraph{A margin for all sufficiently large quotients.}
+Let $\xi,\omega\in K_D$ have norms at most
+two and $\|V^-\xi\|,\|V^+\omega\|\ge1/2$.
+By \eqref{ex:mmpolar} their indicated
+components in the ambient copies of $K$
+have norms at least $1/4$ when
+$(1+C_0)\eta$ is small enough. For the
+minimum graph representative $F$ of $\xi$,
+\eqref{ex:mmfirst} therefore gives a fixed
+positive lower bound on the largest of
+the first $L$ coefficients of $F_h$.
+Indeed $\eta^2\|F\|_{\mathcal H}\le2\eta$.
+
+Take a unit vector $b$ of $K$ with
+$|\langle J(0,b),\omega\rangle|\ge1/4$.
+Choose $p$ of degree below $d$ with
+$p(t)x=\sqrt2 b$. The function $w p(z)$
+has exactly the required image $(0,b)$
+under $\pi$, and its norm is at most $C_0$,
+since it just replaces $v$ by $w$ in the
+right inverse. Its graph vector thus pairs
+with $\omega$ to modulus at least $1/4-2C_0\eta$.
+Projection onto $K_D$ preserves this pairing.
+In the quotient the test vector is
+$h_w(S_D)p(S_D)x_D$ with $x_D$ the class
+of one. The polynomial here is supported
+in degrees from $L+2$ through a fixed $H$,
+and its coefficients are bounded independently
+of $D,b$. It follows that some
+$|\langle S_D^i x_D,\omega\rangle|$ in
+this interval has a fixed positive lower
+bound. Thus \eqref{ex:mmearly} holds uniformly.
+The compressed coordinate multiplication
+$S_D$ is a contraction, since it is induced
+by $(t\oplus t)\oplus M_z$ on the graph.
+Apply Lemma~\ref{ex:mmmarginlemma} and
+multiply the resulting power by a scalar
+of modulus one. This proves the last assertion.
+\end{proof}

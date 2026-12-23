@@ -1,0 +1,171 @@
+\section{The projective geometry left by two or more equations}
+\label{ex:opprojects}
+
+We give two tests of how much the extra
+specification in \eqref{ex:opjoint} buys.
+
+\subsection{Even all the ranks of a pencil can agree}
+
+In one sort prescribe the two lines spanned
+by $I_2$ and $I_3$ as two separate specifications.
+Take the algebra supplied by Theorem
+\ref{ex:oparraytheorem}. Its rank record is
+$\{0,2,3,4,\ldots\}$. Consider the two
+two-dimensional specifications in size four
+\[
+       \operatorname{span}\{I_4,J_2\oplus J_2\},
+       \qquad
+       \operatorname{span}\{I_4,J_3\oplus J_1\},
+ \tag{JO22}\label{ex:opjordan}
+\]
+with $J_s$ a nilpotent Jordan block of
+size $s$. Every combination has the same
+rank in the two lists. The rank is four when
+the coefficient of the identity is nonzero
+and two on the other nonzero combinations.
+The first embeds by using a two-by-two array
+of the first line.
+
+For the second, the image of $I_4$ would have
+rank four, so in \eqref{ex:oprect} its rank
+must be contributed entirely by the first
+line. All transformed matrices have images
+and adjoint images contained in those of the
+transformed identity, by injectivity in
+\eqref{ex:opembed}. Thus the entire second
+pencil would live on the same two copies
+of a two-dimensional space. On the common
+image, composing its transformed second
+matrix with the inverse of its transformed
+identity from the common adjoint image gives
+an operator similar to $J_3\oplus J_1$. But
+every operator obtained in this way has the
+form $B\otimes I_2$ in suitable bases, and
+so has each Jordan block with even multiplicity.
+This is impossible. Adding the second pencil
+as an extra requirement is allowed and does
+not change the rank record.
+
+\subsection{Prescribing a finite catalogue of configurations}
+
+Let $P$ be a set of $k$ distinct points in
+the projective space of linear forms on
+$\mathbb C^t$, represented by forms
+$p_1,\ldots,p_k$. Assume $t\ge2$, $k\ge t+2$,
+and any $t$ of the forms independent. Use
+the single specification
+\[
+                L(P)=\{\operatorname{diag}
+                     (p_1(z),\ldots,p_k(z)):z\in\mathbb C^t\}.
+ \tag{JO23}\label{ex:opconfig}
+\]
+Changing representatives, order or projective
+coordinates preserves the realization question.
+The smallest nonzero rank is $k-t+1$.
+
+\begin{theorem}[A projective catalogue inside one practice]
+\label{ex:opcatalogue}
+For fixed $k,t$ as above, prescribe any finite
+or countable set of these configurations up to projective
+equivalence. There is a unital weak operator
+closed transitive algebra on one Hilbert space
+for which the realized specifications
+\eqref{ex:opconfig} are exactly the indicated
+classes among all such configurations.
+The single-test rank record may be fixed at
+$\{0,2,3,4,\ldots\}$ throughout, even as the chosen
+countable catalogue varies.
+\end{theorem}
+\begin{proof}
+Include the lines of $I_2,I_3$. We prove that
+if $L(P)$ embeds in arrays from these and
+specified $L(Q)$, then $P$ must be projectively
+equivalent to one of those $Q$. The assertion follows by Theorem~\ref{ex:oparraytheorem}.
+
+Write $D(z)=\operatorname{diag}(p_j(z))$.
+After the proposed injections the matrices
+are $F(z)=U D(z)V^*$. Choose $z_0$ with
+all $p_j(z_0)$ nonzero. All images are in
+$\operatorname{im}U$ and all adjoint images
+in $\operatorname{im}V$, with equality for
+$z_0$. Restrict $F(z_0)$ from the latter
+space to the former. Then
+\[
+                   F(z) F(z_0)^{-1}
+           \ \sim\ \operatorname{diag}
+                    \bigl(p_j(z)/p_j(z_0)\bigr)
+\]
+on the former space, by the same similarity
+for all $z$. For a generic $z$ these eigenvalues
+are distinct.
+
+Read $F(z)$ by array, and within each array
+order the coordinates of its diagonal entries
+first. This makes $F(z)$ block diagonal, with
+rectangular blocks allowed. The image and
+adjoint image at $z_0$ split accordingly,
+so the displayed normalized operators respect
+the splitting. Each block uses a disjoint
+subset of the $k$ common eigenlines by the
+simple spectrum. In particular an array from
+$I_2$ or $I_3$ cannot contribute, since it
+would repeat a nonempty block. For a block
+using $s$ lines, its entries as functions of
+$z$ lie in the span of the corresponding
+$s$ forms. This follows first for the normalized
+operators by diagonalizing and then by multiplying
+back by $F(z_0)$. The sum of the $s$ over
+all blocks is $k$.
+
+Choose a contributing array from $Q$.
+It has $k$ blocks, one for each point $q$ of
+$Q$, and their matrix-valued linear forms
+$F_q(z)$ depend linearly on the representative
+$q$. Indeed each position in the array is
+obtained by a linear map of $z$ into $L(Q)$.
+If $c$ of the $k$ blocks vanish identically,
+then $c<t$ by general position. All $F_q$
+in this array span a space of dimension at
+most $t-c$.
+
+Suppose $c>0$. Select $t-c+1$ nonzero blocks
+using altogether at most $t$ eigenlines.
+To see that this is possible, each of the
+$k-c$ nonzero blocks uses at least one line.
+If all sizes are one the claim follows since
+$c\ge1$. Otherwise omit a largest block of
+size at least two and any further
+$k-t-2$ blocks. This leaves the desired number
+and omits at least $k-t$ lines. By general
+position of $P$, the spans of the forms
+used by the selected blocks are independent
+as a direct sum. Hence the selected nonzero
+matrix-valued forms are linearly independent,
+contradicting the bound $t-c$.
+
+It follows that all $k$ blocks contribute,
+each using one line, and there is no other
+contributing array. Write
+$F_q(z)=p_{\pi(q)}(z) B_q$ with $B_q\ne0$.
+A single linear functional on the common
+rectangular matrix space can be chosen
+nonzero on all $B_q$. Applying it gives
+a linear map taking each $q$ to the corresponding
+$p_{\pi(q)}$ up to scale. Since these span
+dimension $t$ the map is invertible. This
+proves the claim.
+\end{proof}
+
+For $t=2,k=4$ take the forms
+$u,v,u+v,u+\lambda v$ with $\lambda\ne0,1$.
+Projective equivalence allows the six familiar
+cross-ratio values, with coincidences at the
+special parameters. Thus a continuum of
+different practices are distinguished by the
+relative places of four terms. In each one,
+testing what can happen to a single list of
+any length gives the same answer to the
+universal transitivity question. The separation
+comes from requiring two equations with the
+\emph{same} lists at both ends.
+

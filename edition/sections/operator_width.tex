@@ -1,0 +1,194 @@
+\section{An entire lattice first determined at one width}
+\label{ex:opwidth}
+
+So far we have asked which specifications
+can occur somewhere. Now retain the vectors
+on which the tests are made. A different
+inverse theorem results.
+
+For a linear space of acts $\mathcal S$ write
+\[
+ \operatorname{Ref}_j(\mathcal S)=
+    \{T:(T x_1,\ldots,T x_j)\in
+       \overline{\{(A x_1,\ldots,A x_j):A\in\mathcal S\}}
+                            \text{ for every } (x_l)\}.
+ \tag{JO92}\label{ex:opref}
+\]
+This is the classical $j$-reflexive hull.
+By the orthogonal separation argument for
+the finite-rank test, it consists of the
+operators passing every located vanishing
+equation for $\mathcal S$ of rank at most $j$.
+For a unital algebra these tests are equivalently
+preservation of all closed invariant subspaces
+of the $j$th diagonal power. Indeed use the
+closed orbit span of each tuple for one
+direction and apply the definition to each
+vector of an invariant subspace for the other.
+For background on the finite-rank test see
+\cite{ex:opazoff,ex:opspace}.
+
+\begin{theorem}[Sharp width for every intermediate space]
+\label{ex:opwidththm}
+In Theorem~\ref{ex:opunivthm} one can
+simultaneously arrange that for \emph{every}
+ultraweakly closed linear space
+$\mathcal B\subseteq B(G)$ the corresponding
+$\mathcal S=\rho^{-1}(\mathcal B)$ satisfies
+\[
+         \operatorname{Ref}_j(\mathcal S)=
+           \begin{cases}
+                B(G\otimes K),&1\le j<m,\\
+                \mathcal S,&j\ge m .
+           \end{cases}
+ \tag{JO93}\label{ex:opjump}
+\]
+All these spaces still agree on every affirmative
+specification with unlocated frames.
+\end{theorem}
+
+\begin{proof}
+Use the choices in Theorem~\ref{ex:opcontractthm}
+for the nonunital construction of Proposition
+\ref{ex:opscalar}. Then $\mathcal J$ is determined
+by the $D_n$. On the finite stages each $D_n$
+is the space of matrices
+\[
+                         X_n(M\otimes I_m)Y_n^*
+\]
+with arbitrary rectangular $M$, using the
+order of positions in \eqref{ex:opstagearrays}.
+The matrices of rank one in the $M$ position
+span the whole rectangular space. In particular
+$\mathcal J$ is $m$-reflexive.
+
+The algebra $\mathcal P=\mathcal J+\mathbb C1$
+is determined by all $D_n$ restricted to
+trace zero. Indeed use the trace-one test
+$Z_0$ of \eqref{ex:opcharacter} on the
+original tuple, which belongs to every $D_n$.
+For any operator passing the restricted
+tests subtract $\operatorname{tr}(T Z_0)1$
+from it. The difference passes all $D_n$.
+On each rectangular space of $M$ the trace
+restriction is a single linear condition,
+possibly vacuous. The kernel of a scalar
+functional on rectangular matrices is spanned
+by its rank-one members, with empty span
+permitted. By separate invertible changes
+of coordinates reduce the functional to a
+sum of the first $r$ diagonal entries. Matrix
+units outside those entries suffice together
+with differences of the indicated diagonal
+units. For $i\ne j\le r$ use
+$(e_i+e_j)(e_i-e_j)^{\mathsf T}$ and the
+off-diagonal units to obtain the difference.
+This proves $m$-reflexivity of $\mathcal P$.
+
+To exclude an operator outside $\mathcal D$,
+test a block which is outside $\mathcal P$.
+The rank cost is still at most $m$. Within
+$\mathcal D$, failure of membership in
+$\mathcal S$ is detected by one trace class
+functional separating $\rho(T)$ from
+$\mathcal B$ by ultraweak closedness.
+Equation~\eqref{ex:optraceprice} reads it
+with rank $m$ upstairs. Both tests vanish
+on $\mathcal S$. This proves the second
+line of \eqref{ex:opjump}. For the first,
+$\mathcal I$ already gives transitivity
+on independent lists of length less than
+$m$. On dependent lists all the necessary
+linear dependences are respected by every
+bounded operator. The affirmative record
+is squeezed between those of the two
+endpoints.
+\end{proof}
+
+For the unital intermediate algebras this
+says that the whole lattice of prescribed
+ultraweakly closed algebras can be read in
+the actual invariant subspaces at width $m$.
+In all smaller widths there is just the
+system of invariant subspaces for all bounded
+operators. If we forget the locations of the
+frames again, even unlimited width and any
+number of simultaneous affirmative tests
+lose the difference.
+
+\subsection{A test that cannot be read at any finite width downstairs}
+
+For infinite-dimensional $G$ take a trace
+class $Z$ of infinite rank. Its kernel as a
+functional on $B(G)$ is ultraweakly closed
+and weak operator dense. Indeed any finite
+trace test vanishing on the kernel would
+be a scalar multiple of $Z$ by linear
+algebra, hence zero. This example concerns
+linear spaces. There is an algebra version.
+On $G\oplus G$ use the matrices
+\[
+       \begin{pmatrix}
+               a1&T\\0&b1
+       \end{pmatrix},
+             \qquad a,b\in\mathbb C,\quad
+                         \operatorname{tr}(T Z)=0 .
+\]
+Multiplication keeps the upper right block
+in the indicated kernel. At every finite
+width the actual answer downstairs is the
+same as with unrestricted upper right block.
+Upstairs the two unital transitive algebras
+are distinguished at exactly $m$. The change
+of means has converted an infinite comparison
+into a finite one without turning it into
+an easier comparison at any smaller price.
+
+
+\subsection{The amount of failure is retained}
+
+For $T$ in the ambient $\mathcal D$, one can
+read even the distance to $\mathcal S$ at
+the stated width. This works at every finite
+matrix level with the \emph{same} width.
+For $r\ge1$ let $T\in\operatorname{Mat}_r(\mathcal D)$,
+acting on the direct sum of $r$ copies. Then
+\[
+\begin{split}
+   \operatorname{dist}(T,\operatorname{Mat}_r(\mathcal S))
+    &=\operatorname{dist}(\rho^{(r)}T,
+                                      \operatorname{Mat}_r(\mathcal B))\\
+    &=\sup\big\{|\operatorname{tr}(T W)|:
+        W\in\operatorname{Mat}_r(\mathcal S)^\circ,\quad
+                     \|W\|_1\le1,\quad\operatorname{rank}W\le m\big\}.
+\end{split}
+ \tag{JO94}\label{ex:opdistance}
+\]
+The first equality follows by contractivity
+and lifting any difference by the isometric
+section. For the second the ultraweakly closed
+subspace in the quotient is the annihilator
+of its trace class preannihilator. By
+Hahn--Banach the distance is the supremum
+over the unit ball of that preannihilator.
+Apply \eqref{ex:optraceprice} with the $r$
+copies grouped into the $G$ factor. Every
+test lifts at exactly its norm, with rank
+at most $m$. The reverse inequality holds
+for every test of norm at most one.
+
+In particular the directed gaps
+between two such spaces
+are retained, with the same assertion at
+all matrix levels. Here the gap uses distance
+to the other \emph{space}. More explicitly,
+\[
+       \sup_{\substack{T\in\mathcal S_1\\\|T\|\le1}}
+                       \operatorname{dist}(T,\mathcal S_2)
+      =\sup_{\substack{B\in\mathcal B_1\\\|B\|\le1}}
+                       \operatorname{dist}(B,\mathcal B_2)
+\]
+by lifting the quotient unit ball with the
+section. No assertion of attainment of
+the suprema is needed.
+

@@ -1,0 +1,116 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{eidetics}
+\hypersetup{pdftitle={Eidetics. A commutative topologically simple radical Banach algebra},
+ pdfauthor={OpenAI Codex, for Jason Gray's review}}
+\renewcommand{\editiondate}{December 15, 2026}
+\begin{document}
+\renewcommand{\partnamehere}{Closed ideals}
+\starteidetics{A commutative topologically simple radical Banach algebra}
+ {Can every nonzero element generate a dense principal ideal if each element has spectral radius zero?}
+ {From the working volume \emph{Gathering and distinction}.\\
+  Research continuation by OpenAI Codex, pending independent review.}
+\section*{Abstract}
+We construct a commutative Banach algebra on a
+space isomorphic to $c_0$. Every nonzero element
+multiplies injectively with dense range and
+one element generates the algebra topologically.
+For every $m\ge2$ one can prescribe in advance
+an arbitrarily small positive upper bound on
+the norm of every $m$-fold product of unit vectors,
+simultaneously for all $m$. The proof addresses the closed ideal problem.
+A Lean 4.36 proof checks the existence of the product
+and the closed ideal and spectral conclusions.
+In a variant, every nonzero series from any prescribed
+countable union of compact coefficient families gives a
+generator at a common dense set of inputs. A dense
+proper subalgebra of generators together with zero
+contains a complemented copy of $c_0$. Even for
+polynomial generators there is no uniform degree
+for returning to a small ball by powers starting
+at the square. For the same construction we prove by
+interpolation that nongenerators too are dense. We construct proper closed subalgebras
+with separating finite nilpotent quotients.
+One contains a second complemented copy of
+$c_0$ and embeds in formal power series
+in countably many variables.
+
+An independent check of the strengthened interpolation
+argument gives a general obstruction from summably
+stable polynomial observations. The formal obstruction
+survives completion in the regular multiplier norm.
+Changing the product by a bounded multiplier preserves
+ideal simplicity and transports generators exactly:
+$G(A_T)=T^{-1}G(A)$. Thus a nonzero ideal of generators
+would settle Q13 after changing the multiplication.
+We construct a complete radical Banach source of
+generators with a noncompact inclusion, but prove that
+its compact regular action prevents it from receiving
+such an ideal. More generally, countable choices of
+Banach receiving spaces and positive powers either
+capture only a meagre set or yield one bounded lift
+of an entire product map. In Section~\ref{ex:weighted} we exclude
+every such multiplier change on the two-copy
+interpolation towers. Any countable intersection
+of nonzero ideals contains a closed copy of
+$c_0$ of simultaneous nongenerators for any
+countable list of changes. The question for
+other Banach algebras remains open.
+
+We then construct a nuclear Fréchet algebra
+in which every nonzero element generates the
+whole by its positive powers. Read (2005)
+answered \.{Z}elazko's topological Problem~1
+with incomplete normed examples.
+Between successive Banach completions every
+nonzero element becomes a generator one level
+down, and one can choose exactly which levels
+have proper nonzero closed ideals. Both generators
+and nongenerators can be dense at every level.
+The Banach closed subalgebra question remains
+open here.
+The unitization is an integral domain with
+an inaccessible nonmaximal closed prime.
+We examine a contrary claim, including the
+intersection of a chain of nonclosed primes.
+
+A second construction gives a dense ideal with
+two prices. Its first completion is topologically
+nilpotent. Its completion in the operator norm
+has a contractive approximate identity. Both
+algebras are topologically simple and radical.
+In Section~\ref{ex:graphjets} we choose the graph
+schedule so that every polynomial multiplier
+still admits nongenerators. One complemented
+copy of $c_0$ defeats the distinguished target
+at all sufficiently high accuracies.
+Section~\ref{ex:branchmain} removes the scheduling
+restriction and covers every analytic function
+of the generator as multiplier, including with
+strictly alternating steps.
+
+At each step a single truncated polynomial
+algebra nearly realizes two independently acting
+copies of the preceding algebra. A second norm
+controls how far the copies can be separated.
+The finite separation constants may tend to
+zero at arbitrary speed. Each is charged only
+for errors made \emph{after} it is known.
+\contentspage
+\input{sections/simple.tex}
+\clearpage
+\section*{Two analytic lemmas}
+\addcontentsline{toc}{section}{Two analytic lemmas used for the last construction}
+These lemmas from \emph{When one trial recovers
+the commutant} supply the single-copy steps in
+Theorem~\ref{ex:siai}. They concern a nonconstant
+holomorphic germ $h$ with $h(0)=0$ and rationally
+independent real times $\lambda_j$, $1\le j\le k$.
+In the application here $k=1$, $\lambda_1=1$
+and $h(x)=\log(1+x)$.
+\input{sections/trials_graph.tex}
+\essay{trials_product}
+\startrefs
+\input{../build/simple-refs.tex}
+\finishrefs
+\end{document}
+

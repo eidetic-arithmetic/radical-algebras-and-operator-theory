@@ -1,0 +1,179 @@
+\section{Where can the first joint obstruction occur?}
+\label{ex:opquestion}
+
+Suppose every nonzero vector can be moved
+arbitrarily close to any proposed result. Now
+present two independent vectors. Will the
+same act take both where we want them to go?
+Suppose we have established that it will,
+for every such pair and every pair of results.
+Have we earned the right to ask for a third?
+For a fourth?
+
+The word \emph{same} matters twice. One operator
+must be used throughout a list. And the supply
+of operators has to remain available after
+any finite number of compositions. If we just
+delete a linear combination from a space of
+matrices we can arrange a failure at a particular
+length. The deleted distinction may be made again
+by two of the remaining matrices in succession.
+
+We work on a complex separable infinite-dimensional
+Hilbert space $H$. A unital subalgebra
+$\mathcal A\subseteq B(H)$ is called
+\emph{$k$-transitive} here if for any independent
+$x_1,\ldots,x_k$ and any $z_1,\ldots,z_k$,
+\[
+          \inf_{T\in\mathcal A}
+             \max_{1\le j\le k}\|T x_j-z_j\|=0.
+ \tag{JO1}\label{ex:opmoves}
+\]
+This is topological transitivity on lists.
+At one place it says precisely that the only
+common closed invariant subspaces are zero
+and the whole space. At all finite lengths
+together it gives density for the strong
+operator topology, that is, pointwise norm
+approximation of every bounded operator.
+
+\begin{theorem}[An arbitrary first failure]
+\label{ex:opfirst}
+For every $m\ge2$ there is a unital, weak
+operator closed algebra on $H$ which is
+$(m-1)$-transitive and is not $m$-transitive.
+One may require, in addition, that the finite
+ranks of the operators $Z$ satisfying
+\[
+                       \operatorname{tr}(T Z)=0
+                          \qquad(T\in\mathcal A)
+ \tag{JO2}\label{ex:opann}
+\]
+be precisely $0,m,2m,3m,\ldots$.
+\end{theorem}
+
+The second assertion says more about an
+obstruction than the first. Once there is
+a failure at $m$ we can of course fail at
+$m+1$ by repeating the old test and ignoring
+the extra entry. But in this example no
+vanishing test at $m+1$ can use all its
+entries independently at both ends. Indeed
+writing $Z=\sum_j x_j y_j^*$ with both
+lists independent makes its rank exactly
+the number of terms. Our scalar product
+is linear in the first variable and
+$x y^*$ denotes $v\mapsto\langle v,y\rangle x$.
+
+\subsection{Why the first failure matters}
+
+Arveson's density argument tests transitivity
+on successively longer lists
+\cite{ex:oparveson,ex:opclose}. At the first
+step an obstruction can be the graph of a
+nonscalar closed operator commuting with the
+whole algebra. A bounded operator of this
+kind already rules out two-transitivity.
+Indeed agreement on $x$ then obliges agreement
+on its image. This device by itself cannot
+produce the later failures.
+
+Two recent constructions change the starting
+point. OpenAI \cite{ex:opopen} gives a proper
+strongly closed transitive commutant, using
+operators which transport invariant tails
+backwards between different fibres. Claude
+\cite{ex:opclaude} gives a single bounded operator
+with no nontrivial closed invariant subspace.
+Its polynomial algebra therefore supplies
+transitivity on individual vectors and it
+commutes with a nonscalar operator. Both
+constructions thus reach the first failure at
+two. Claude describes the influence of the
+first construction through Xie's account
+\cite{ex:opxie}.
+
+We use the division of a finite-stage construction
+into separation and propagation from
+\cite[Lemma~3.2 and Section~5]{ex:opclaude}.
+See also Nayak \cite[Section~4]{ex:opnayak}
+for the separation of that argument from the
+particular nilpotents used there. The change
+is in what an extension must give. One end
+will admit almost all tuples orthogonal to the
+old tests. The other will admit almost all tests
+orthogonal to the old tuples. We will be able
+to pass operators between these ends while
+preserving every stipulated vanishing. The
+proof below includes the limiting argument.
+It requires neither recent existence theorem
+as a hypothesis.
+
+\subsection{The inverse question for several kinds of input}
+
+Let $I$ be a nonempty finite or countable
+set of sorts. Give sort $i$ its own copy $H_i$
+of $H$. One act is a tuple $T=(T_i)_{i\in I}$
+of bounded operators. Products and sums of acts
+are componentwise. We use the product of the
+strong operator topologies, or of the weak
+operator topologies where indicated. All
+questions mention only finitely many sorts.
+
+For a set of acts $\mathcal P$ write
+$\mathcal P^\circ$ for the space of finitely
+supported tuples $Z$ of finite-rank operators
+such that
+\[
+             \langle T,Z\rangle_{\rm tr}
+               :=\sum_i\operatorname{tr}(T_i Z_i)=0
+                            \qquad(T\in\mathcal P).
+\]
+Define its \emph{rank record} by
+\[
+           \mathcal R(\mathcal P)
+              =\{(\operatorname{rank}Z_i)_i:Z\in\mathcal P^\circ\}
+                        \subseteq\mathbb N_0^{(I)} .
+ \tag{JO3}\label{ex:oprankrecord}
+\]
+Here the superscript means finite support.
+The important restriction is that the ranks
+are for \emph{one equation}, in which the same
+act has to be used on every sort. Separate
+equations in each sort would have a different
+meaning.
+
+\begin{theorem}[All possible rank records]
+\label{ex:opmain}
+For a unital algebra of acts transitive
+separately in each sort the possible rank
+records are exactly the additive submonoids
+$M\subseteq\mathbb N_0^{(I)}$ containing
+zero and no unit vector $e_i$. Each occurs
+for a weak operator closed unital algebra.
+Moreover one can choose inside that algebra
+an increasing union of finite-dimensional
+nilpotent algebras with the identical rank
+record.
+\end{theorem}
+
+In one sort take $M=m\mathbb N_0$ to obtain
+Theorem~\ref{ex:opfirst} by the finite-rank
+test below. In two sorts one can for example
+prescribe the monoid generated by
+$(j,1)$ for $j$ in an \emph{arbitrary} subset
+of the positive integers. On each sort alone
+every finite list can be moved freely. With
+just one independent test on the second sort
+the exact numbers of independent terms that
+can occur on the first side form precisely
+the prescribed subset. This distinction survives
+even for sets with the same smallest member.
+
+A further question is whether linear combinations
+were indispensable for the acts themselves.
+Theorem~\ref{ex:optwo} will obtain all these
+records from positive words in two operators,
+with actual words giving the simultaneous
+approximations.
+

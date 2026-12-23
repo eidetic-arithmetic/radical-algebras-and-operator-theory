@@ -1,0 +1,192 @@
+\section{Exactly the analytic catalogues}
+\label{ex:opanalytic}
+
+\begin{theorem}[The catalogue theorem]
+\label{ex:opanalyticthm}
+Fix $t\ge2$ and $k\ge t+2$. A catalogue of
+projective configurations of $k$ points in
+general position in dimension $t-1$ can be
+the exact list of realizations of
+\eqref{ex:opconfig} on a separable Hilbert
+space if and only if its inverse image in
+$\Omega$ is analytic.
+
+In every positive case one can use a unital
+weak operator closed transitive algebra on
+a separable infinite-dimensional complex
+Hilbert space. One can hold the single-test
+rank record fixed at $\{0,2,3,4,\ldots\}$
+and use just the positive words in two
+operators as in Theorem~\ref{ex:optwo}.
+\end{theorem}
+\begin{proof}
+Necessity is Proposition~\ref{ex:opdescriptive}.
+An empty catalogue is given by the two
+identity lines and Theorem~\ref{ex:opcatalogue}.
+For a nonempty one use the stages of Section
+\ref{ex:opbranch}. Exhaust $\Omega$ by
+increasing compact sets $F_n$. Before taking
+the step from $n$ use Proposition
+\ref{ex:opfitprop} with $F_n$, and take
+$0<\theta_n\le1$ as there. Use tolerances
+\[
+       \epsilon_n\le\theta_n/(64n),\qquad
+       \delta_n\le 2^{-n-8}\min_{l\le n}
+                                  \theta_l/(lt)
+ \tag{JO58}\label{ex:opanalyticcost}
+\]
+in Lemma~\ref{ex:optreeextension}. Require
+also $\eta_n/c_n\le1/n$. These choices have
+no dependence on later stages. Complete the
+spaces and take the weak operator closure
+of the unital hull of the increasing union
+of algebras, as in Section~\ref{ex:oplimit}.
+The Hilbert space is separable. Every prescribed
+label gives its required realization already
+by the two initial tuples, whose images
+continue to obey their equations. The lines
+of the two identities persist as well.
+
+\paragraph{One approximation at each large stage.}
+Suppose a pencil, either from $\Omega$ or
+the scalar test, is realized in the limit.
+Fix its injections $A,H$. We claim that
+for all sufficiently large $n$ there are
+injections $A_n,H_n$ at $K_n$ approaching
+these two in norm as $n\to\infty$, for which
+the coefficients of the pencil are all
+within $\theta_n$ of $D_n$.
+
+Here are details because the stage spaces
+are infinite dimensional. Compress the two
+fixed lists to $K_N$, $N\ge n+1$. Take all
+branches down to $n+1$ as in
+\eqref{ex:opaveraging}. For at least half,
+the resulting lists differ by $o(1)$ from
+the projections to $K_n$, embedded at
+$n+1$, with the bound uniform over $N$.
+Indeed the expectation of the sum of squared
+errors is bounded by the sum of squared
+tails after $n$ of the original finite lists.
+Take twice that upper bound for the good
+branches. All the resulting coefficient
+matrices have trace norm at most $n$ on those
+branches for $n$ large. The last cross extraction
+using $\sqrt2\,P_-$ on inputs and $\sqrt2\,P_+$
+on tests still gives lists within $o(1)$ of
+the originals, now on $K_n$. They meet the
+singular value bounds of Proposition
+\ref{ex:opfitprop} for $n$ large.
+
+Suppose no good branch works, for fixed
+such $n$ and arbitrarily large $N$. At least
+one coefficient on each good branch after
+cross extraction has distance at least
+$\theta_n$ from $D_n$. Trace class duality
+and Hahn--Banach give a contraction in
+$D_n^\perp$ pairing with that coefficient
+with real part at least $\theta_n$.
+The ideal cross block therefore gives
+$\theta_n/2$ before the extraction. The
+cross error costs at most $n\epsilon_n$ and
+division by $1+\epsilon_n$ gives a contraction
+in $E_{n+1}$ with real part at least
+$\theta_n/4$.
+
+Select a common coefficient on a fraction
+at least $1/(2t)$ of all branches, using zero
+on the others. The proof of \eqref{ex:opmerge}
+uses just the independent diagonal estimate,
+so it still applies. It gives real part at
+least
+\[
+                     \theta_n/(8t)
+                            -n\sum_{j>n}\delta_j
+\]
+on this coefficient compressed to $K_N$.
+This is bounded below by a positive number
+independent of $N$. Extending the contraction
+to the limit costs $o(1)$ as $N\to\infty$
+with $n$ fixed, by trace norm convergence
+of these finitely many compressions. This
+contradicts the realization. Taking a successful
+branch proves the claim.
+
+\paragraph{Making the choices agree.}
+Apply Proposition~\ref{ex:opfitprop} to
+these injections for all large $n$. The unit
+tuples $u(n)$ obtained there have a convergent
+subsequence. Their components belong to
+$\operatorname{im} A_n$, and $A_n$ converge
+to one injection from a fixed finite-dimensional
+space. Thus the coordinates of these tuples
+in those frames are bounded and we can take
+a subsequence of the coordinates. By
+Proposition~\ref{ex:opkeep} pass further
+to a limit label $x\in B$. Its configuration
+has $\gamma(Q(x))>0$. Continuity rules out
+alternative 1 along this subsequence for
+all large $n$. In particular the scalar test
+was impossible. For a configuration the second
+alternative gives $\omega(Q(x))\in[P]$.
+This is an actual member of the prescribed
+catalogue by invariance.
+
+We have excluded rank one, giving transitivity.
+Addition of the two initial ranks thus supplies
+all the claimed ranks. In applying Section
+\ref{ex:opwords} one can now take a countable
+strongly dense subset of the unit ball of
+the resulting algebra as labels of the added
+arrows. The strong operator topology on a
+bounded ball is second countable on a separable
+Hilbert space, by testing on a countable dense
+sequence. The proof after \eqref{ex:opembed}
+gives preservation of all the specifications
+under amplification. Finally vanishing on
+positive words is equivalent to vanishing on
+their strong closure by continuity on finite
+lists.
+\end{proof}
+
+\subsection{What four points alone can record}
+
+For $t=2,k=4$ one can put any analytic
+$A\subset(0,1)$ into the answer to the single
+question whether \eqref{ex:opconfig} is
+realized for
+\[
+                    u,\quad v,\quad u+v,\quad
+                             u+\tfrac{2+\lambda}{6}v
+                         \qquad (0<\lambda<1).
+\]
+Indeed the last coefficient runs in $(1/3,1/2)$,
+where two different values never lie in the
+same six-element cross-ratio orbit. The union
+of the finite translates of the indicated
+image of $A$ is analytic. Apply the theorem.
+
+In particular one may use a complete analytic
+set, so that the answer fails to be Borel.
+For a direct interpretation take the classical
+space of trees on the natural numbers, a
+closed subset of the space of bit sequences
+after enumeration of the possible nodes.
+Its set of trees with an infinite branch is
+complete analytic \cite{ex:opkechris}.
+Embed the space in $(0,1)$ by a scaled ternary
+Cantor expansion. For the resulting \emph{fixed}
+pair of operators, existence of an infinite
+branch is equivalent to the possibility of
+choosing four independent inputs and four
+independent tests so that two equations hold
+for every positive word.
+
+Only two equations are asked of the means.
+The operators have to be the same through
+every repetition and the vectors the same
+through both equations. Even with all the
+single-equation ranks prescribed in advance,
+the resulting yes or no can have the full
+complexity of projection of a closed set.
+

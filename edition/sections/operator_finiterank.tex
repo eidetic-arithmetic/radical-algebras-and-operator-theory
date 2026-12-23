@@ -1,0 +1,155 @@
+\section{Why an unbounded price list can still be finite on every test}
+\label{ex:opfiniterank}
+
+Let $\Gamma_k$ be the additive and downward
+closure of the labels present by stage $k$.
+In particular for each fixed $r$ the set of
+$s$ with $(r,s)\in\Gamma_k$ is finite.
+Denote by $P_k$ the projection on the $k$th
+stage in $K$, also tensored by the identity
+on any multiplicity.
+
+\begin{lemma}[A finite source of the entire comparison]
+\label{ex:opfiniteranklemma}
+One can choose the tolerances so that the
+following holds for any separable $G$. Suppose
+$W$ on $G\otimes K$ has finite rank $r$ and
+each of its blocks in a basis of $G$ annihilates
+$\mathcal J$. If
+\[
+           \|(1-P_k)u\|\le\tfrac15\|u\|
+                     \quad(u\in\operatorname{im}W),
+ \tag{JO103}\label{ex:opcolourangle}
+\]
+then the family $L_i(W)$ given by
+\eqref{ex:opcolourtrace} has finite support and
+finite ranks, and
+\[
+             (r,(\operatorname{rank}L_i(W))_i)\in\Gamma_k .
+ \tag{JO104}\label{ex:opcolourprefix}
+\]
+Such a $k$ always exists. The result with the
+adjoint image in place of the image also holds.
+\end{lemma}
+
+\begin{proof}
+We first give the finite-stage test. For $n\ge k$
+suppose all the blocks of $Z$ on $\mathbb C^h\otimes K_n$
+lie in $D_n$ and the bound \eqref{ex:opcolourangle}
+holds with $1/3$ in place of $1/5$. Every label
+born after $k$ has $B_\lambda=0$ in
+\eqref{ex:opcoloursum}. Here is the needed
+modification of Lemma~\ref{ex:opangle}.
+At birth $t>k$ all the original entries are
+fresh. Each tuple $w$ from level $k$ lies in
+$R^\perp$ at $t$. The graph $g_-(w)$ at $t+1$
+belongs to $S_0$ there. It stays in the kernel
+at all later stages by \eqref{ex:opcolstep}.
+Thus the projection of any unit such $w$ onto
+the current $S_0$ has norm at least $1/2$,
+as in \eqref{ex:opanglelower}. This estimate
+persists under tensoring by $\mathbb C^h$.
+Every tuple in $\mathbb C^h\otimes R$ is
+therefore at least half its norm away from
+the $k$th space. At birth the same distance
+bound holds by freshness.
+
+For each column of $B_\lambda$ collect the
+$d$ corresponding columns of the left two
+factors of \eqref{ex:opcoloursum}. They belong
+to $\operatorname{im}Z$ by surjectivity of the
+last factor. Together they form just such a tuple
+in $\mathbb C^h\otimes R$. The two bounds force
+it to be zero. This proves the assertion by
+injectivity. By \eqref{ex:opcolourbound} the
+pair of ranks belongs to $\Gamma_k$. The adjoint
+argument uses $g_+$.
+
+\paragraph{Excluding all other answers.}
+At stage $n$, use $h,k,r\le n$, with $r>0$,
+and matrices $Z$ of trace norm at most two,
+rank $r$, least positive singular value at
+least $1/n$ and the bound $1/3$ on the image
+or adjoint image. For each vector $s$ supported
+on the finitely many present colours with
+entries at most $h$ and $(r,s)\notin\Gamma_k$,
+require
+\[
+              \sigma_{s_i}(L_i(Z))\ge1/n
+                         \qquad(s_i>0)
+\]
+with singular values in decreasing order.
+These are finitely many compact families.
+For instance the image condition means
+$\|(1-P_k)Z v\|\le\|Z v\|/3$ for every $v$.
+If all blocks were in $D_n$, downward closure
+and the finite-stage test would give the forbidden
+pair. Thus some block has a pairing of real
+part at least $\mu_n>0$ with a contraction
+in $D_n^\perp$, with one $\mu_n\le1$ by compactness.
+Combine these tests with the usual exclusions
+of Proposition~\ref{ex:opomit} for the arrays,
+taking the smaller separation and the larger
+list bound $h_n$, here at least $n^2$. For the
+arrays the original list can even be taken
+finite. Indeed the possible widths form an
+additive submonoid $M$ of $\mathbb N_0$. Taking
+the smallest positive element and the smallest
+in each occurring residue class modulo it generates
+$M$. Each corresponding identity line embeds
+in arrays of the given lines, and conversely all
+given lines embed in arrays of this finite list.
+Use the compact exhaustion by elimination as in
+Theorem~\ref{ex:oplocaltheorem}. With the same
+tolerances as in Proposition~\ref{ex:opomit}
+and $\epsilon_n\le 2^{-n}$ all the exclusions
+can be made together.
+
+For a fixed $W$ on $\mathbb C^h\otimes K$
+use now $1/4$ on the image. Normalize to trace
+norm one, the zero case being immediate. A
+violation is witnessed by a finite vector $s$
+of lower bounds on ranks, since the fibre of
+$\Gamma_k$ is finite. On sufficiently large
+stages its colours are present and all the
+required positive singular values are bounded
+away from zero. In detail take the branches from
+$N$ down to $n+1$ in \eqref{ex:opaveraging},
+tensored with $1_h$, then use the cross extraction
+\eqref{ex:optestcross}. On at least half the
+branches the result is within $o(1)$ in trace
+norm of $W$ as $n\to\infty$, uniformly for
+$N>n$. This follows by applying the averaging
+bound to the difference from $P_n W P_n$.
+Before the cross extraction the trace norm
+is at most two on the same branches for large $n$.
+The extracted rank cannot increase and the
+positive singular values persist. Thus the image
+bound $1/4$ gives $1/3$, by continuity of image
+projections at fixed rank with a positive gap.
+Also $L_i$ contracts trace norm, by testing on
+$A\otimes Q_i$ for contractions $A$. The extracted
+matrices belong to the compact tests for all
+large $n$.
+
+Fix such an $n$. A common block works on a
+fraction at least $1/(2h_n)$ of all branches.
+Equations \eqref{ex:opreach} and \eqref{ex:opmerge}
+give a pairing with that block of the compression
+to $N$ of real part at least
+$\mu_n/(8h_n)-2\sum_{l>n}\delta_l>0$.
+Passing to the full block costs $o(1)$ as
+$N\to\infty$ with $n$ fixed. This contradicts
+annihilation of $\mathcal J$. The identical
+proof works for the adjoint image.
+
+Finally for infinite $G$ the $L_i(W)$ are trace
+class by the same trace norm bound, or by partial
+trace. Compress $G$ to its first $h$ coordinates.
+For large $h$ the rank of $W$ persists and
+$1/5$ gives $1/4$ on the compressed image.
+Every finite vector of rank lower bounds for
+the $L_i(W)$ persists for sufficiently large $h$.
+All such vectors therefore lie in the same
+finite fibre of $\Gamma_k$. This proves the lemma.
+\end{proof}

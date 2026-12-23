@@ -1,0 +1,111 @@
+\section{Building one operator for all the trials}
+\label{ex:trtower}
+
+Start on a three-dimensional $K_1$ with a
+single nilpotent shift block $t_1$ of norm
+$1/4$. Form an increasing sequence
+$K_m$ with blocks $t_m$ by using alternately
+Lemma~\ref{ex:trsplit} and
+Lemma~\ref{ex:trsubstitute}. Identify the
+spaces by their isometries $E$. Write $H$
+for the Hilbert completion of the union and
+$P_m$ for orthogonal projection onto $K_m$.
+Denote extension of an operator at a step by
+repetition on all slots in the first case and
+by zero on the complement in the second.
+These extensions preserve norms, products
+and adjoints, and make the old space reducing.
+They extend a fixed operator at level $m$ to
+an operator on $H$, denoted by a hat.
+
+For a polynomial $p$, $p(\widehat t_m)$
+agrees with $p(t_m)$ on $K_m$ and
+\[
+                  \|p(\widehat t_m)\|=\|p(t_m)\|.
+ \tag{OT8}\label{ex:trpolynorm}
+\]
+Indeed every additional scalar summand has
+value $p(0)$, an eigenvalue of $p(t_m)$.
+When $p(0)=0$ this is simply the hat
+extension of $p(t_m)$. The same norm identity
+holds for germs at zero by truncation at the
+nilpotency order.
+
+\paragraph{The requests.}
+Use each finite independent list in the
+statement and each allowed set $N$, including
+the full sequence. For targets take every list
+of polynomials $p_j$ with coefficients in
+$\mathbb Q+i\mathbb Q$. Schedule every such
+request infinitely often on the single-place
+steps. At the step $m\to m+1$ ask for
+\eqref{ex:trfinite} with $b_j=p_j(t_m)$,
+errors less than $2^{-m}$ and $n\ge m$.
+The error in $S$ can simultaneously be made
+as small as needed for other purposes.
+
+\paragraph{The tolerances.}
+Set $\mu_1=1$. Assign to the arrival at
+level $m$ its $\mu_m\le1$ from
+Lemma~\ref{ex:trsplit} or one for a single
+place. At the step from level $m$ require
+the error of approximating acts on the end
+slots, or on the one place, by a member of
+$\mathcal I_1(t_{m+1})$ to be less than
+\[
+           \beta_m=2^{-m-6}\min_{i\le m}\mu_i .
+ \tag{OT9}\label{ex:trspliterrors}
+\]
+Both lemmas allow this, independently of the
+dimension of the next space.
+
+Here are the additional requirements on the
+norm changes of the blocks. After $K_m,t_m$
+are fixed, choose $\rho_m>0$ so small that
+each of the following statements holds.
+Write $d_m=\dim K_m$.
+\begin{enumerate}
+\item A contraction $X$ within $\rho_m$ of
+$\widehat t_m$ has
+$\|X^{d_m}\|<2^{-m d_m}$. For every
+polynomial $p$ of degree below $d_m$ with
+$\|p(t_m)\|\le1$, we have
+$\|p(X)-p(\widehat t_m)\|<2^{-m}$.
+\item Any contraction $Y$ on $K_m$ with
+$\|[Y,t_m]\|\le 2\rho_m$ lies within $2^{-m}$
+of a contractive polynomial in $t_m$.
+\item For a trial obtained on arrival at $m$,
+each of its fixed functions
+$g_j(z)=\zeta_j^n\exp(n\lambda_j h(z))$
+satisfies
+$\|g_j(X)-g_j(\widehat t_m)\|<2^{-m}$
+for $X$ as in item 1.
+\end{enumerate}
+All choices can be made using only current
+data. For item 1 the polynomial coefficients
+are bounded by cyclicity in finite dimension.
+For item 2 use compactness and the fact that a
+commuting map is determined by its value on
+the cyclic vector, hence is a polynomial.
+For item 3 take $s$ less than the convergence
+radius of a given Taylor series. Requiring
+$\|X^{d_m}\|<s^{d_m}$ gives
+$\|X^l\|\le C_{m,s}s^l$ by division into
+blocks of size $d_m$. The series converges
+uniformly there, so continuity at the nilpotent
+suffices, with $n$ now fixed.
+
+Require the norm change at the step from $m$
+to be strictly less than
+$2^{-m-3}\min(1,\rho_1,\ldots,\rho_m)$.
+The new block is compared to the stated
+extension of the old one, so this controls
+$\|\widehat t_{m+1}-\widehat t_m\|$. Thus the
+limit $T$ exists in norm, is a strict
+contraction, and lies within every corresponding
+$\rho_m$ of $\widehat t_m$. It is quasinilpotent
+by item 1 and the spectral radius formula.
+All the selected trials remain valid with a
+further vanishing error, even on the complement
+for the upper norm bounds, by item 3 and
+\eqref{ex:trpolynorm}.
